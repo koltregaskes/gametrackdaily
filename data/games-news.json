@@ -1,11 +1,209 @@
 {
-  "generated": "2026-11-27T14:21:18.000Z",
+  "generated": "2026-11-28T14:07:37.000Z",
   "feeds": [
     {
       "id": "gaming",
       "title": "Gaming News",
-      "generatedAt": "2026-11-27T14:21:18.000Z",
+      "generatedAt": "2026-11-28T14:07:37.000Z",
       "items": [
+        {
+          "title": "Team Ninja producer says the Nioh studio uses AI 'to streamline certain workflows', but insists 'deciding how to craft the game and what makes it enjoyable must be done by humans'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/game-development/team-ninja-producer-says-the-nioh-studio-uses-ai-to-streamline-certain-workflows-but-insists-deciding-how-to-craft-the-game-and-what-makes-it-enjoyable-must-be-done-by-humans/",
+          "summary": "\"Using AI itself should never be the goal.\"",
+          "publishedAt": "2026-11-28T14:07:37.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "A purported remake of The Simpsons: Hit & Run may have been scrapped, after a developer says their project was part of 'a gaggle of cancellations'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/a-purported-remake-of-the-simpsons-hit-and-run-may-have-been-scrapped-after-a-developer-says-their-project-was-part-of-a-gaggle-of-cancellations/",
+          "summary": "\"If you don't make the game, you can't make the money.\"",
+          "publishedAt": "2026-11-28T12:24:39.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The cancelled Doom 4 was 'actually a fun game', according to a former id Software developer, but it had one big problem",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/the-cancelled-doom-4-was-actually-a-fun-game-according-to-a-former-id-software-developer-but-it-had-one-big-problem/",
+          "summary": "\"The problem is always that it's not Doom.\"",
+          "publishedAt": "2026-11-28T10:52:25.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Cyber Monday gaming mouse deals 2026",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/gaming-mice/cyber-monday-gaming-mouse-deals/",
+          "summary": "I'm done with Black Friday, bring on the Cyber Monday mouse deals!",
+          "publishedAt": "2026-11-28T10:10:17.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "What are we all playing this weekend?",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-410",
+          "summary": "RPS' regular ritual of sharing the games we&rsquo;re playing this weekend has taken a slightly unsettling turn, now that this year&rsquo;s Advent Calendar Guessing Game is up and running and victory-hungry game taste estimators &ndash; you know who you are! &ndash; have begun combing them for hints at our Gee-Oh-Tee-Why picks. It feels like we&rsquo;re being watched . Which, if you&rsquo;re wondering how that differs from our usual state of being read , is colder, and a little bit chalkier. Still, maybe I can throw some of 'em off. Gosh, wasn&rsquo;t I Am Jesus Christ a banger? April&rsquo;s b",
+          "publishedAt": "2026-11-28T10:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The better version of the wireless headset I love is $40 off right now",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/the-better-version-of-the-wireless-headset-i-love-is-usd40-off-right-now/",
+          "summary": "I don't see much talk about Sony's new-ish gaming cans, but they're quite good.",
+          "publishedAt": "2026-11-28T00:01:20.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The canonical USB microphone is still great, and now a total steal for $70",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/the-canonical-usb-microphone-is-still-great-and-now-a-total-steal-for-usd70/",
+          "summary": "The Blue Yeti is a household name in microphones for a reason.",
+          "publishedAt": "2026-11-27T23:00:01.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "All I want for Christmas is plastic crap based on Armored Core",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/all-i-want-for-christmas-is-plastic-crap-based-on-armored-core/",
+          "summary": "It's called \"gunpla\" mom.",
+          "publishedAt": "2026-11-27T22:24:20.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Skate is dropping seasons and season passes in favor of 'regular, agile content updates'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/sports/skate-is-dropping-seasons-and-season-passes-in-favor-of-regular-agile-content-updates/",
+          "summary": "The fifth season of Skate will be its last as developer Full Circle looks to try something new.",
+          "publishedAt": "2026-11-27T22:13:12.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "I went completely cordless and for $185 you can get better prices on better products than I did with these Black Friday PC peripheral deals",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/i-went-completely-cordless-and-for-usd185-you-can-get-better-prices-on-better-products-than-i-did-with-these-black-friday-pc-peripheral-deals/",
+          "summary": "I finally went 100% wireless this year and you can get your desk looking equally fresh at a fraction of the cost this weekend.",
+          "publishedAt": "2026-11-27T20:57:32.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "After falling in love with PS5 haptic feedback in GTA 6, I'm eyeing these Black Friday deals on DualSense controllers",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/controllers/after-falling-in-love-with-ps5-haptic-feedback-in-gta-6-im-eyeing-these-black-friday-deals-on-dualsense-controllers/",
+          "summary": "Adaptive triggers are my new best friends.",
+          "publishedAt": "2026-11-27T19:40:21.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Good coffee is one of our last comforts in a cruel universe, which is why I'm tempted by this Black Friday coffee grinder deal",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/good-coffee-is-one-of-our-last-comforts-in-a-cruel-universe-which-is-why-im-tempted-by-this-black-friday-coffee-grinder-deal/",
+          "summary": "The PC in PC Gamer stands for \"pourover coffee.\"",
+          "publishedAt": "2026-11-27T18:23:33.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Hollow Knight: Silksong &#8211; Sea of Sorrow Official Launch Trailer",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/videos/hollow-knight-silksong-sea-of-sorrow-official-launch-trailer/",
+          "summary": "Voyage above and beneath a vast forgotten sea in Hollow Knight: Silksong's first giant expansion, releasing free for all players on December 11, 2026!",
+          "publishedAt": "2026-11-27T18:02:08.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The PC specs for Mass Effect-like RPG Exodus are basically bearable for a blockbuster space opera in 2026",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-pc-specs-for-mass-effect-like-rpg-exodus-are-basically-bearable-for-a-blockbuster-space-opera-in-2026",
+          "summary": "Between Matthew McConaughey , the flesh cathedrals , the space bears , FemJun and the tragedy of Biggs \"The Bolt\" Keil , the pre-release reveals for Mass Effect -like space RPG Exodus have been a real emotional rollercoaster. It's almost disappointing to learn that the recommended PC system specs are just sort of&hellip; fine. Broadly within expectations, by 2026 standards, anyway. Read more",
+          "publishedAt": "2026-11-27T17:30:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "All Meditation Spots In GTA 6",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-meditation-spot-locations-guide/",
+          "summary": "Sometimes, you just want to step away and relax from all the hustle and bustle in Grand Theft Auto 6 . By “hustle,” we mean ransacking the vaults of banks, and by “bustle,” we mean running over hundreds of people with trucks. So, why not head to the wilderness in search of Meditation Spots? You might even find inner peace while you’re at it. In This Article How Meditation Spots work in Grand Theft Auto 6 Meditation Spots in Mariana County Meditation Spot #1: Intro to Meditation Meditation Spot #2: Smooth Sand Meditation Meditation Spots in Kelly County Meditation Spot #3: Swamp Meditation Medi",
+          "publishedAt": "2026-11-27T17:17:48.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Rumoured Simpsons: Hit & Run remake could be dead in the water, as New Radical Games devs suggest their unannounced game's been cancelled",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/rumoured-simpsons-hit-run-remake-could-be-dead-in-the-water-as-new-radical-games-devs-suggest-their-unannounced-games-been-cancelled",
+          "summary": "Earlier this year, New Radical Games rocked up on the scene . A successor to Simpsons: Hit & Run and Prototype studio Radical Entertainment, with original Radical co-founder Ian Wilkinson as CEO, New Radical looked to be trying to trade on some of that pedigree. So, naturally, when Simpsons creator Matt Groening seemed to indicate during a panel that Hit & Run could be making some sort of return, remake speculation began churning. Sadly, whatever New Radical were working on, it looks like that game's been cancelled. Read more",
+          "publishedAt": "2026-11-27T17:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "How To Play Tennis And All Court Locations In GTA 6",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/how-to-play-tennis-and-all-court-locations-in-gta-6/",
+          "summary": "Tennis was one of the most beloved minigames from Grand Theft Auto 5, and by all indications, it appeared that Rockstar Games was bringing it back for GTA 6 . However, players are dozens of hours into the game by this point, and the tennis minigame has still eluded everyone. While there are plenty of golf courses and racing challenges for players to participate in, no tennis icon appears in GTA 6. However, there are several fully fleshed-out tennis courts spread across Leonida, so what exactly is going on with the tennis minigame? In This Article Can you play tennis in GTA 6? All tennis court ",
+          "publishedAt": "2026-11-27T16:57:05.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Silksong is getting a free expansion in 2 weeks",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/silksong-is-getting-a-free-expansion-its-first-content-update-since-launch-in-2-weeks/",
+          "summary": "Sea of Sorrow looks rad.",
+          "publishedAt": "2026-11-27T16:31:53.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Warhammer 40,000: Dawn of War 4 gets a model painter demo, so you can make a mess of your Orks, Necrons, Space Marines and AdMech before they even hit the battlefield",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4-gets-a-model-painter-demo-so-you-can-make-a-mess-of-your-orks-necrons-space-marines-and-admech-before-they-even-hit-the-battlefield",
+          "summary": "In the grim darkness of the week before the release of Warhammer 40,000: Dawn of War 4 , developers King Art and publishers Deep Silver have released a demo model painter. It's your chance to pre-emptively run a brush over units from the new strategy game's four major factions &ndash; Orks, Adeptus Mechanicus, Necrons and Space Marines. The Imperial Guard are in the game too, but mostly as a tutorial army. What a slap in the face for the Imperium's vanilla humans. Deep Silver are calling it \"the most powerful Painter in Dawn of War history\", which doesn't seem all that dashing a boast given th",
+          "publishedAt": "2026-11-27T16:31:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Go fishing and fire Hornet out of a cannon in Silksong's December-bound Sea of Sorrow expansion, which Team Cherry say is \"unlike anything we’ve done before\"",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/go-fishing-and-fire-hornet-out-of-a-cannon-in-silksongs-december-bound-sea-of-sorrow-expansion-which-team-cherry-say-is-unlike-anything-weve-done-before",
+          "summary": "Honest to goodness news for Hollow Knight: Silksong expansion Sea of Sorrow ? That I didn&rsquo;t invent in a dream ? Scarcely believable, yet entirely true. The watery DLC is releasing on December 11th 2026, a scant two weeks from now, and as with original Hollow Knight 's expansions it&rsquo;ll be free to those who own the base game. There&rsquo;s also a new trailer, showing some of the gunpowder-jumping and fishy boss-battling Hornet will get up to while exploring those sorrowful seas. Read more",
+          "publishedAt": "2026-11-27T15:58:10.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Keep the lighthouse on and the villagers obedient in Glagstone, an eerie island city-builder with Macintosh-style graphics",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/keep-the-lighthouse-on-and-the-villagers-obedient-in-glagstone-an-eerie-island-city-builder-with-macintosh-style-graphics",
+          "summary": "Glagstone's \"1-bit\" aesthetic is a homage to Macintosh games of the late 1980s, cut with elements of art deco, Expressionism and film noir, but it looks like that mainly because it began life on lo-fi indie handheld Playdate . In transplanting this eerie, story-driven city-builder to Steam, developers Valerii Krasnoselskii and Evgenii Kirichenko have fleshed out the tasty throwback art and shored up connections between the game's management and story layers, while leaving the crux of the experience untouched: you are the newly appointed governor of a remote northern island, contested by rival ",
+          "publishedAt": "2026-11-27T15:22:50.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Hollow Knight: Silksong&#8217;s First Major Expansion Arrives December 11, And It&#8217;s Free",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/hollow-knight-silksongs-first-major-expansion-is-a-free-trip-under-the-sea/",
+          "summary": "Hollow Knight: Silksong developer Team Cherry has shown a first look at the upcoming Sea of Sorrow expansion. The first major--and free--expansion for Silksong takes players to a new aquatic region, with new areas to explore and new tools to master. You won't have to wait too long to play it either, as it's out on December 11. Team Cherry describes the expansion as a grand tale of high-seas adventure, full of new characters, items, and bosses. https://www.youtube.com/watch?v=7hj4g173FhM And in case that trailer isn't enough, here's a gallery of in-game screenshots for Sea of Sorrow: The Cherry",
+          "publishedAt": "2026-11-27T15:13:19.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "Make the PC gamer in your life very happy with the best Black Friday gift ideas under $50",
           "source": "PC Gamer",
@@ -77,211 +275,13 @@
           "publishedAt": "2026-11-27T11:27:40.000Z",
           "tag": "News",
           "_example": false
-        },
-        {
-          "title": "How To Get A Helicopter In GTA 6",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/how-to-get-a-helicopter-in-gta-6/",
-          "summary": "You’ll spend so many hours driving across the state of Leonida in Grand Theft Auto 6 , that your feet will start to ache in the real world. But there are still other modes of travel that you can try out. And, yes, you can take to the skies as well on board a helicopter. In This Article Helicopter spawns in Grand Theft Auto 6 Early-game option: Buckingham Maverick Military helicopters in GTA 6 Amphibious helicopters Rooftop helipads in Vice City Helicopter spawns in Grand Theft Auto 6 As of the time of this writing, there’s no clear way to permanently own a helicopter in GTA 6. These vehicles c",
-          "publishedAt": "2026-11-27T11:14:27.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "How To Steal And Register Cars With Advanced Trackers In GTA 6",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-advanced-trackers-steal-register-cars/",
-          "summary": "Grand Theft Auto 6 has a massive world, and you can be sure that there are thousands of vehicles driving across the countryside at any given point in time. While the vast majority can be hijacked without worries--well, aside from cops that might see you--a select few have anti-theft devices that make them an unbearable hassle. Thankfully, there are ways to steal vehicles with Advanced Trackers. Advanced Trackers: How exactly do they work? The Advanced Trackers in GTA 6 can be seen if you scan most high-end vehicles like sports cars and luxury cars. Basically, if it looks expensive and sells fo",
-          "publishedAt": "2026-11-27T11:12:27.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "All GTA 6 Book Swap Locations",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/all-gta-6-book-swap-locations/",
-          "summary": "Those who grew up in the 80s and 90s would remember things known as gamebooks, the precursors to modern-day role-playing and narrative-driven games. You might recall the Choose Your Own Adventure series and R.L. Stine’s Give Yourself Goosebumps, which presented you with choices, making you turn page after page to see the outcome. Further back, we had classics like the Sorcery series and The Warlock of Firetop Mountain--co-written by authors Steve Jackson and Ian Livingstone, who coincidentally also founded Games Workshop (yes, the very company that owns Warhammer). Grand Theft Auto 6 pays homa",
-          "publishedAt": "2026-11-27T11:08:23.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "GTA 6 Has Massive Underground Caves Worth Diving Into",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-selkie-hole-underwater-cave-tunnel/",
-          "summary": "Take a break from all the car chases and crimes in Grand Theft Auto 6 , and relax in the quaint Emerald Springs resort. Oh, what's that? Is there something interesting nearby? Yes, it looks like a tourist attraction, the Selkie Hole, is worth a look. Perhaps there are hidden rewards that await you in the depths of the underwater cave. In This Article Where to find the Selkie Hole in Grand Theft Auto 6 The blue pools Cave diving for rewards and following the ropes More tunnels and meteorites Potential for more secrets: The Hollow Earth theory Where to find the Selkie Hole in Grand Theft Auto 6 ",
-          "publishedAt": "2026-11-27T11:02:04.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Xbox Game Pass Kicks Off December With Horror, Cozy Adventures, And More",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/xbox-game-pass-kicks-off-december-with-horror-cozy-adventures-and-more/",
-          "summary": "One last month of 2026 brings two more waves of Xbox Game Pass titles to close out the year. Subscribers can once again look forward to some new arrivals in the Xbox Game Pass library, ranging from gruesome co-op action to wholesome adventures featuring helpful mice on a mission. These announcements typically come in two waves, with a sneak peek split between them, so while this list isn’t complete yet, we do know what you can expect in the first half of December. As usual, we’ll update this page once Xbox reveals the full lineup for this first batch. For now, you can look forward to an eclect",
-          "publishedAt": "2026-11-27T10:58:44.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "All NoFlusher Tags In GTA 6",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/all-noflusher-tags-in-gta-6/",
-          "summary": "Grand Theft Auto 6 has several moments that rely heavily on over-the-top silliness. One, in particular, involves poo. Specifically, it’s about a group of individuals who do not want people to waste their, uh, waste, for fear of cloning and other sinister machinations. So, when you’re ready, it’s time to meet the gang and collect the NoFlusher Tags. In This Article The NoFlusher narrative arcs in Grand Theft Auto 6 NoFlusher tag locations NoFlusher Tag #1 NoFlusher Tag #2 NoFlusher Tag #3 NoFlusher Tag #4 NoFlusher Tag #5 NoFlusher Tag #6 NoFlusher Tag #7 NoFlusher Tag #8 NoFlusher Tag #9 NoFlu",
-          "publishedAt": "2026-11-27T10:56:55.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Where To Find All 1010 Murals In GTA 6 To Get A Free Car And Garage",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-1010-murals-grotti-cheetah/",
-          "summary": "Around halfway through Grand Theft Auto 6 ’s campaign, you’ll reach Vice City. You’ll spend several hours just tackling missions and gathering collectibles. While you’re at it, we encourage you to look for the 1010 Murals as well. That’s because this activity is somewhat missable and the rewards--the ‘95 Grotti Cheetah and a free garage--are things you definitely want. In This Article 1010 Murals activity requirement and mechanics Map: 1010 Murals in Vice City Mural #1: Compliance Theater Mural #2: Extraction Service Mural #3: Loophole Architecture Mural #4: You Signed the Terms and Conditions",
-          "publishedAt": "2026-11-27T10:49:50.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Witcher 3 Remastered patch has lighting fixes, sign nerfs, and gets rid of a nasty werewolf bug",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/witcher-3-remastered-patch-has-lighting-fixes-sign-nerfs-and-gets-rid-of-a-nasty-werewolf-bug/",
-          "summary": "Turns out they weren't meant to be that hard to kill after all.",
-          "publishedAt": "2026-11-27T04:27:55.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Microsoft announces it's deprecating the Telnet client in Windows, giving me a sudden flashback to when I used to use Telnet",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/windows/microsoft-announces-its-deprecating-the-telnet-client-in-windows-giving-me-a-sudden-flashback-to-when-i-used-to-use-telnet/",
-          "summary": "Just think what you'll be able to do with those extra 156 KB they're freeing up.",
-          "publishedAt": "2026-11-27T01:39:07.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Vermintide 2 mod tools get a public release, and the game's 90% off on Steam too",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/vermintide-2-mod-tools-get-a-public-release-and-the-games-90-percent-off-on-steam-too/",
-          "summary": "Holy Sigmar, bless this ravaged body.",
-          "publishedAt": "2026-11-27T01:28:24.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "'Blizzard I'm looking at you': Path of Exile 2 boss criticizes 'truly terrible' game announcements that hold the juiciest details until the end",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/blizzard-im-looking-at-you-path-of-exile-2-boss-criticizes-truly-terrible-game-announcements-that-hold-the-juiciest-details-until-the-end/",
-          "summary": "Grinding Gear Games' Jonathan Rogers urges devs to lead with their best stuff.",
-          "publishedAt": "2026-11-26T23:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Dark fantasy and sudoku fuse together in unholy matrimony in Dungoku, a dungeon crawling twist on the classic puzzle game",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/dark-fantasy-and-sudoku-fuse-together-in-unholy-matrimony-in-dungoku-a-dungeon-crawling-twist-on-the-classic-puzzle-game",
-          "summary": "Maths is not my strong suit, I make no secret of this, so when I come face to face with something like sudoku I will admit to recoiling in fear at having to confront this issue. Numbers don't make sense to me at the best of times, and now I have to figure out the specific placements of them whereby each number can only be used once per section, and each column and row have to all contain numbers one through nine? Terrifying! No, thanks, I'd much rather do the exact same thing but with, I don't know, skeletons and ghouls and the like. Which, conveniently, is more or less what Dungoku offers, a ",
-          "publishedAt": "2026-11-26T22:50:40.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Dawn of War 4's campaigns differ based on your choices: 'which character you choose and what decisions you make with them lead down different experiences of an overlapping story'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rts/dawn-of-war-4s-campaigns-differ-based-on-your-choices-which-character-you-choose-and-what-decisions-you-make-with-them-lead-down-different-experiences-of-an-overlapping-story/",
-          "summary": "Dawn of War 4 writer John French lays out how it works.",
-          "publishedAt": "2026-11-26T22:30:59.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Microsoft's Github posts message celebrating efforts to port PlayStation 5 version of Grand Theft Auto 6 to PC, then quickly deletes it",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/microsofts-github-posts-message-celebrating-efforts-to-port-playstation-5-version-of-grand-theft-auto-6-to-pc-then-quickly-deletes-it/",
-          "summary": "Guess who just got yelled at?",
-          "publishedAt": "2026-11-26T22:29:06.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "WoW: Forever min-maxers are upset that its 40-player PvP mode now actually requires PvP to win",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-min-maxers-are-upset-that-its-40-player-pvp-mode-now-actually-requires-pvp-to-win/",
-          "summary": "Blizzard's latest patch prevents Alterac Valley from being a glorified reputation farm.",
-          "publishedAt": "2026-11-26T22:05:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Your mothership is a giant pinball machine and your ball is its defence system in Appulse, a top-down roguelite shooter that's out now",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/your-mothership-is-a-giant-pinball-machine-and-your-ball-is-its-defence-system-in-appulse-a-top-down-roguelite-shooter-thats-out-now",
-          "summary": "Pinball remains such an intoxicating game because it's one where you have to constantly be on your toes. As the tiny metal sphere bats about the place, it's down to you to hit it at just the right time so as to keep racking up points upon points. It's a game of skill as much as it is luck. It is also incredibly silly, which is why I'm so tickled by Appulse, a sci-fi pinball roguelite top-down shooter that launched today wherein your ball is actually the main defence system on your spaceship. Read more",
-          "publishedAt": "2026-11-26T21:31:10.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Steam isn't doing 'an official Black Friday fest,' but it does have a page with hundreds of discounts and 'Black Friday' splashed across the top so you might want to check it out anyway",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/steam-isnt-doing-an-official-black-friday-fest-but-it-does-have-a-page-with-hundreds-of-discounts-and-black-friday-splashed-across-the-top-so-you-might-want-to-check-it-out-anyway/",
-          "summary": "Updates to Steam's 'Discounts and Events' page are now live, and Valve wants to show them off.",
-          "publishedAt": "2026-11-26T20:20:02.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "HARK THE GHOUL is a Victorian gothic dungeon crawler RPG that features a trench-coat-wearing rat man who wants to sell you rats a la counterfeit watches",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/hark-the-ghoul-is-a-victorian-gothic-dungeon-crawler-rpg-that-features-a-trench-coat-wearing-rat-man-who-wants-to-sell-you-rats-a-la-counterfeit-watches",
-          "summary": "I'm a simple person. I see an anthropomorphic rat man who opens up his trench coat that is filled with regular rats in the same manner as one would with counterfeit watches in a trailer for a video game, I add it to my wishlist. There really isn't much I need in life, but that certainly fulfills those needs. And it's exactly what HARK THE GHOUL is offering, an action-adventure, dungeon crawler RPG set in a weird and nasty Victorian gothic city with an emphasis on free exploration. Read more",
-          "publishedAt": "2026-11-26T18:53:30.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Dev team who delayed their game a year to avoid Silksong says they won't do it again for whatever Team Cherry announces tomorrow: 'This time we're staying put'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/dev-team-who-delayed-their-game-a-year-to-avoid-silksong-says-they-wont-do-it-again-for-whatever-team-cherry-announces-tomorrow-this-time-were-staying-put/",
-          "summary": "Aeternum Game Studios does have a question, though: \"Is it just us, or does the universe have it in for us?\"",
-          "publishedAt": "2026-11-26T18:31:22.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Warhammer 40,000: Space Marine 2's latest updates introduces a Weekly Clash mode that shakes up PvP with some constricting modifiers",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/warhammer-40000-space-marine-2s-latest-updates-introduces-a-weekly-clash-mode-that-shakes-up-pvp-with-some-constricting-modifiers",
-          "summary": "In as booming a monster truck rally commentator voice as you can imagine: ARE YOU READY TO GET DECIMATED??? Yes? Yippee! Because I've got some good news for you. The latest update for Warhammer 40,000: Space Marine 2 is here, appropriately dubbed the Decimation update, which adds in a new mode and more. Read more",
-          "publishedAt": "2026-11-26T17:58:30.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Black Friday SSD deals 2026",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/black-friday-ssd-deals/",
-          "summary": "The big day is here, surely someone wants to give us a big ol' SSD deal...",
-          "publishedAt": "2026-11-26T17:33:16.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The Witcher 3 Remastered's latest patch takes aim at mods nicking all of Geralt's possessions, disappearing buildings and an outbreak of \"overly bright red\" NPC leg areas",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-witcher-3-remastereds-latest-patch-takes-aim-at-mods-nicking-all-of-geralts-possessions-disappearing-buildings-and-an-outbreak-of-overly-bright-red-npc-leg-areas",
-          "summary": "The Witcher 3 Remastered continues to recieve tweaks ahead of the Songs of the Past expansion arriving next year to whisk Gerry from the River off on a fresh adventure. Following some bloomin' improvements in October , its latest patch does a bunch of skill and mutation balancing, alongside further technical tweaks and fixes for some funky bugs. Read more",
-          "publishedAt": "2026-11-26T17:00:00.000Z",
-          "tag": "News",
-          "_example": false
         }
       ]
     },
     {
       "id": "review",
       "title": "Reviews",
-      "generatedAt": "2026-11-27T14:21:18.000Z",
+      "generatedAt": "2026-11-28T14:07:37.000Z",
       "items": [
         {
           "title": "Tanuki: Pon’s Summer review – an adorable raccoon mends the world, one parcel at a time",
@@ -351,13 +351,13 @@
     {
       "id": "preview",
       "title": "Previews",
-      "generatedAt": "2026-11-27T14:21:18.000Z",
+      "generatedAt": "2026-11-28T14:07:37.000Z",
       "items": []
     },
     {
       "id": "dev",
       "title": "Game Dev",
-      "generatedAt": "2026-11-27T14:21:18.000Z",
+      "generatedAt": "2026-11-28T14:07:37.000Z",
       "items": [
         {
           "title": "Opinion: Grand Theft Auto VI and World of Warcraft: Forever show that mundanity is having a moment",
@@ -392,33 +392,6 @@
           "url": "https://www.gamedeveloper.com/programming/devs-can-now-utilize-high-end-ambient-occlusion-technique-seen-in-eve-frontier",
           "summary": "CORTAO, a personal programming project by Fenris Creations developer Daniel Isheden, is being used for EVE: Frontier, and maybe your next game.",
           "publishedAt": "2026-11-23T15:10:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Grand Theft Auto VI is now the biggest video game launch in history",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/grand-theft-auto-vi-is-officially-the-biggest-video-game-launch-ever",
-          "summary": "Day-one retails sales for Grand Theft Auto VI crossed $3.79 billion, and Take-Two sold 32.5 million copies before the game even released.",
-          "publishedAt": "2026-11-20T21:50:59.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Ubisoft misses forecast and bets big on AI development",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/ubisoft-misses-forecast-and-bets-big-on-ai-development",
-          "summary": "The French publisher plunges on first-half year earnings, though has a few bright spots in its portfolio.",
-          "publishedAt": "2026-11-20T18:37:58.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Is Control Resonant's protagonist a 'sad wet man?' ft. Mikael Kasurinen",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/design/is-control-resonant-s-protagonist-a-sad-wet-man-ft-mikael-kasurinen",
-          "summary": "We're chatting with creative director Mikael Kasurinen about the process of making the challenging development decisions behind Control Resonant.",
-          "publishedAt": "2026-11-20T15:14:40.000Z",
           "tag": "News",
           "_example": false
         }
