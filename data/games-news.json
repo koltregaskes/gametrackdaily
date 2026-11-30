@@ -1,11 +1,245 @@
 {
-  "generated": "2026-11-29T13:43:47.000Z",
+  "generated": "2026-11-30T16:55:06.000Z",
   "feeds": [
     {
       "id": "gaming",
       "title": "Gaming News",
-      "generatedAt": "2026-11-29T13:43:47.000Z",
+      "generatedAt": "2026-11-30T16:55:06.000Z",
       "items": [
+        {
+          "title": "Arc Raiders Is Bringing Back PvE In A New Way Very Soon",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/arc-raiders-is-bringing-back-pve-in-a-new-way-very-soon/",
+          "summary": "For the past couple of months, Embark has been looking for a way to implement a dedicated PvE mode into its extraction shooter Arc Raiders. We've now learned that PvE will be connected to a map condition called Ceasefire, which will be added to the game in its December 8 update. In a lengthy blog post , executive producer Aleksander Grøndal detailed what players did and didn't like about Arc Raiders' previous PvE testing. While people liked the chiller vibes and lack of gear loss, there were still issues with griefing, a lack of compelling loot, and the fact that it made playing standard Arc R",
+          "publishedAt": "2026-11-30T16:09:39.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "RuneScape Dev Urges Players To Change Passwords After Holiday Data Breach",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/runescape-dev-urges-players-to-change-passwords-after-holiday-data-breach/",
+          "summary": "While everyone was full of turkey after the Thanksgiving holiday, developer Jagex was working to contain a data breach that exposed the emails and (potentially) passwords of RuneScape players. On November 28, Jagex confirmed that the login servers for both RuneScape and Old School RuneScape went offline due to \"unauthorised access\" to its systems. In a notice posted to the game's official website , the team said that email addresses, \"hashed password[s], which [are] basically an encryption that is very hard to decode into a legible version of your actual password,\" and authenticator token info",
+          "publishedAt": "2026-11-30T16:08:03.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Warhammer 40,000: Dawn of War 4 review – The best RTS since StarCraft 2",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rts/warhammer-40-000-dawn-of-war-4-review/",
+          "summary": "King Art's four-way war is sublime.",
+          "publishedAt": "2026-11-30T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Pokemon Dev’s New Action-RPG Is Cheaper Than Ever, And Now’s The Time To Try It",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/pokemon-devs-new-action-rpg-is-cheaper-than-ever-and-nows-the-time-to-try-it/",
+          "summary": "As a gamer for over 23 years and counting, I’m used to seeing Game Freak as the Pokemon developer—I’m sure you probably feel the same. So when Beast of Reincarnation was revealed, I was both confused and intrigued, and when it launched, I was pleasantly surprised. Just months after its release, it’s now cheaper than ever, but you only have a few days to grab it at this price. I’m not going to say that it’s one of the best RPGs ever made and that you should buy it for that reason—it’s not even one of the best this year. However, what it lacks in a good story and enemy variety, it more than make",
+          "publishedAt": "2026-11-30T14:59:52.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "GTA 6&#8217;s New Patch May Have Killed An Xbox 60fps Trick",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-new-patch-may-have-killed-an-xbox-60fps-trick/",
+          "summary": "Grand Theft Auto 6 runs smoothly most of the time, but like any game with so many moving parts, it does have a few issues. This week’s new GTA 6 01.003.000 update takes aim at them, but the bad news is that it also addresses some of the fun exploits that players had discovered, including how to glitch your way into first-person mode and possibly the frame rate hack on Xbox Series X|S. By default, GTA 6 is capped at 30fps on PS5 Pro, PS5, and Xbox Series X|S, but as Xbox players discovered, you can reach 60fps if you don't mind going through a slightly complicated process. The new GTA 6 patch m",
+          "publishedAt": "2026-11-30T14:16:53.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Should you help Mattia or not in GTA 6?",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-help-mattia-vc-baby/",
+          "summary": "Forgive and forget or hold a grudge.",
+          "publishedAt": "2026-11-30T13:51:48.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Should you call Valentina or wait in GTA 6?",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-call-valentina-or-wait/",
+          "summary": "Push for the deal to be concluded or bide your time.",
+          "publishedAt": "2026-11-30T13:42:55.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Here's the Dawn of War 4 release time for your region",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/strategy/dawn-of-war-4-release-date-launch-times/",
+          "summary": "Return to Kronos 20 years later.",
+          "publishedAt": "2026-11-30T13:32:54.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "\"Nobody's forcing anybody to build anything they don't want to\", Bethesda exec says in latest attempt to suggest everything's hunky dory amid Xbox's layoff-heavy overhaul",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/nobodys-forcing-anybody-to-build-anything-they-dont-want-to-bethesda-exec-says-in-latest-attempt-to-suggest-everythings-hunky-dory-amid-xboxs-layoff-heavy-overhaul",
+          "summary": "Everything's fine. It's all cool. You really should relax. \"Nobody's forcing anybody to build anything they don't want to\". Some of these are things you might feasibly say to a person if you were, for example pointing a gun at them and gesturing towards some unassembled flat pack furniture. One of them is a thing Bethesda president Jill Braff recently said amid mass layoffs across Xbox, which have thus far seen Microsoft's gaming division part ways with a bunch of studios and deliberately focus the efforts of those which remain - largely in diminished forms - around a smaller handful of big ga",
+          "publishedAt": "2026-11-30T13:30:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "This week in PC games: Dawn of War 4, Nightdive's Thief remaster, Rayman Legends Retold and a potentially murderous birthday party",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/this-week-in-pc-games-dawn-of-war-4-nightdives-thief-remaster-rayman-legends-retold-and-a-potentially-murderous-birthday-party",
+          "summary": "As we enter December, it has become apparent that no, tiny nubs of plasticky chocolate pinched out of a cardboard slab do not provide the Maw with adequate nourishment. Sorry, Mr. Cadbury, we tried but... well, in you go. What&rsquo;s that? Stop screaming, man. Games? In the stomach acid? Why, of course. It&rsquo;s been an entire week so it&rsquo;d slipped my mind that- oh, do hush up. That acid is an all-natural product. Read more",
+          "publishedAt": "2026-11-30T12:43:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Everything New In Aniimo Season 2: Echoes of the Singing Sea",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/everything-new-in-aniimo-season-2-echoes-of-the-singing-sea/",
+          "summary": "Aniimo 's Season 2 update \"Echoes of the Singing Sea\" arrives on December 10, bringing plenty of additional content to the free-to-play creature catcher. This major update will include new map regions and story, winter holiday events, and dozens more Aniimo to collect. Among the new creatures listed for Season 2 is the game's second legendary Aniimo. In this guide, we'll highlight everything you can expect for Season 2: Echoes of the Singing Sea. New Aniimo Some of the Aniimo teased for Season 2 Of course, one of the biggest highlights of Season 2: Echoes of the Singing Sea is the massive list",
+          "publishedAt": "2026-11-30T12:28:20.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Skyrim lead says players hardly ever play the bad guy, but it would be fatal not to give them the option anyway",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-elder-scrolls/skyrim-lead-says-players-hardly-ever-play-the-bad-guy-but-it-would-be-fatal-not-to-give-them-the-option-anyway/",
+          "summary": "I could. I might. I probably will.",
+          "publishedAt": "2026-11-30T12:13:44.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "GTA 6 Has Just Achieved Something Else No Other Video Game Has Ever Done",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-has-just-achieved-something-else-no-other-video-game-has-ever-done/",
+          "summary": "Grand Theft Auto 6 has been breaking records since it launched earlier this month, and now the game can add a coveted world first to its list of accolades. The official GTA 6 soundtrack isn't just the first video game album to break into the Billboard 200 top 20; it's also the first video game soundtrack to hit No. 1 for the week ending November 26. According to Billboard and independent data provider Luminate, the 34-track GTA 6 album was a huge hit upon release. Available for digital streaming and purchase on CD and vinyl, the album had the largest week ever by units, album sales, and song s",
+          "publishedAt": "2026-11-30T12:07:47.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "GTA 6 FOMO Is Sending PC Players Back To Red Dead Redemption 2",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-fomo-is-sending-pc-players-back-to-red-dead-redemption-2/",
+          "summary": "A GTA 6 PC port hasn't been officially announced yet, but for now, players on that platform are filling the void by flocking to Red Dead Redemption 2. The game has seen a surge in players since last week, and on Steam, it just hit a new peak concurrent-player record. According to SteamDB , Red Dead Redemption had 105,033 concurrent players on November 28, beating its previous February 2025 record of 99,993 concurrent players. Since the game is also available through the Epic Games Store, that overall number is likely even higher. So what's causing the surge in players? There are numerous facto",
+          "publishedAt": "2026-11-30T11:11:29.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Book Nook is the perfect cozy game to play as the winter nights start to roll in",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/puzzle/book-nook-is-the-perfect-cozy-game-to-play-as-the-winter-nights-start-to-roll-in/",
+          "summary": "Just leave me with some warm lighting and crafts.",
+          "publishedAt": "2026-11-30T11:09:12.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "One Of GTA 6&#8217;s Coolest Motorcycles Is Free And Just Hanging Around",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/one-of-gta-6-coolest-motorcycles-is-free-and-just-hanging-around/",
+          "summary": "Motorcycles in GTA 6 are awesome , and there's no shortage of options. You can hop on a scooter, grab a chopper, or tempt fate with something that belongs on a MotoGP circuit, but if you're after a unique set of wheels, you can get an eye-catching motorcycle for free. Just make sure you have a gun and a steady aim for this quick detour, and you'll soon be cruising on the Nagasaki Hung Carbon RS. Where to find the Nagasaki Hung Carbon RS in GTA 6 Head north of Belville into Leonard Country, and look for a tree off the beaten path. Consult our maps above for the exact location. How to free the N",
+          "publishedAt": "2026-11-30T10:54:58.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "RuneScape devs Jagex suffer data breach, recommend players change passwords and watch out for phishing",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/runescape-devs-jagex-suffer-data-breach-recommend-players-change-passwords-and-watch-out-for-phishing",
+          "summary": "RuneScape developers Jagex have confirmed a data breach which potentially saw players' email addresses, hashed passwords, and authenticator token information accessed by an unauthorised third-party. The studio said they've \"contained the situation\", but are urging players to update their login info while watching out for phishing attempts. Read more",
+          "publishedAt": "2026-11-30T10:24:30.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "How To Get A Perfect Run In The Cartel Heist In GTA 6",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-cartel-heist-perfect-run/",
+          "summary": "From robbing storeowners to escaping the police with an ATM in tow, all the crimes you’ve committed thus far in Grand Theft Auto 6 culminate in one of the most tense sequences in the game. The Cartel Heist, the concluding mission of chapter 3, tasks you with breaking into the syndicate-owned Sinfrontera National Bank. There are multiple objectives and pre-requisites, and one mistake can prevent you from getting that perfect run. We’ve got all the details for you here, but bear in mind that there are a few minor spoilers , too. In This Article The Cartel Heist: Mission preparations for the perf",
+          "publishedAt": "2026-11-30T10:08:40.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Make the PC gamer in your life very happy with the best Cyber Monday gift ideas under $50",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/make-the-pc-gamer-in-your-life-very-happy-with-the-best-cyber-monday-gift-ideas-under-usd50/",
+          "summary": "The PC gamer in your life could be you, that's okay, too.",
+          "publishedAt": "2026-11-30T08:28:09.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "I wouldn't hold my breath for The Elder Scrolls 6: Sentinel, but Todd Howard says, 'We are creating a lot of it at a really good clip, playing the game every day'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/",
+          "summary": "\"Here's the experience we want, do we feel we're getting it?\"",
+          "publishedAt": "2026-11-30T01:23:19.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "As Obsidian is bounced from its planned Avowed sequel over to Fallout, Bethesda's president says, 'Nobody's forcing anybody to build anything they don't want to build'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/",
+          "summary": "But the internet told me Todd Howard said, \"Make New Vegas 2 or we shoot this dog.\"",
+          "publishedAt": "2026-11-30T00:23:33.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Rockstar 'completely rewrote' GTA 6's vehicle simulation and it's why flying planes is harder than ever before",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
+          "summary": "Is it realism or is it hard mode?",
+          "publishedAt": "2026-11-29T23:16:08.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
+          "summary": "Forget Jason and Lucia, it's Arthur and Charles' time now.",
+          "publishedAt": "2026-11-29T19:46:57.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Queen's Domain's one-of-a-kind soundtrack came from a first-time composer",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/queens-domains-one-of-a-kind-soundtrack-came-from-a-first-time-composer/",
+          "summary": "Nailed it in one.",
+          "publishedAt": "2026-11-29T17:54:50.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Prokop Jirsa, lead designer on Kingdom Come: Deliverance 2, talks us through the games on his PC and reveals the MMO that had a surprising influence on Warhorse's RPG: 'I really hate filler content with a passion'.",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/prokop-jirsa-lead-designer-on-kingdom-come-deliverance-2-talks-us-through-the-games-on-his-pc-and-reveals-the-mmo-that-had-a-surprising-influence-on-warhorses-rpg-i-really-hate-filler-content-with-a-passion/",
+          "summary": "\"I just feel that games are long enough nowadays.\"",
+          "publishedAt": "2026-11-29T17:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "WoW: Forever's 1-60 journey is wonderful, but it'll need to get its endgame itemisation right to be completely whole",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-1-60-journey-is-wonderful-but-itll-need-to-get-its-endgame-itemisation-right-to-be-completely-whole/",
+          "summary": "You can cut the tension up here with a knife.",
+          "publishedAt": "2026-11-29T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "John Romero is thrilled by what id Software is currently doing with Doom, but he'd like to see Quake get some love too: 'That's a really good IP. You don't want to throw it away.'",
           "source": "PC Gamer",
@@ -41,247 +275,13 @@
           "publishedAt": "2026-11-29T11:00:00.000Z",
           "tag": "News",
           "_example": false
-        },
-        {
-          "title": "Grand Theft Auto 6 took so long to make partly because of all the different ways Jason and Lucia can hold stuff: 'It was a massive pain'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
-          "summary": "\"We made three versions for all item interactions\".",
-          "publishedAt": "2026-11-29T10:49:23.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, but was canned in favor of a different Star Wars game, which was then also canceled",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
-          "summary": "Make sense?",
-          "publishedAt": "2026-11-29T03:38:38.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/",
-          "summary": "Making the alien despawn by glitching it through a wall doesn't count.",
-          "publishedAt": "2026-11-29T01:22:19.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Subnautica 2 will be getting its first big update next week, introducing a leviathan that's too big for comfort, an amphibious mech suit and more",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/subnautica-2-will-be-getting-its-first-big-update-next-week-introducing-a-leviathan-thats-too-big-for-comfort-an-amphibious-mech-suit-and-more",
-          "summary": "Another Subnautica 2 update is on the way! You've likely seen bits and pieces of it teased here and there, notably the new mech suit that's a revamp of the first game's prawn suit, but a new trailer and showcase has shown off the update in a bit more detail, even giving it a name and release date. Read more",
-          "publishedAt": "2026-11-28T22:52:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "While you wait for the next Deltarune chapter, check out Of The World, an otherworldly and dreamy Zelda-ish romp from lead Undertale artist Temmie Chang",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/while-you-wait-for-the-next-deltarune-chapter-check-out-of-the-world-an-otherworldly-and-dreamy-zelda-ish-romp-from-lead-undertale-artist-temmie-chang",
-          "summary": "A certain Toby Fox is obviously a bit of a trickster in many ways, at least certainly when it comes to how he dishes out the story for Deltarune to his own devs . But while he's obviously instrumental in both Undertale and Deltarune , without an artist to back him up, well, there'd be no such game. Many of you deeply embedded in those games' respective fandoms will likely already be very familiar with their lead artist, Temmie Chang, but for those who aren't, her work outside of them is worth checking out too. In particular, her own game that just released called Of The World (which, yes, Fox ",
-          "publishedAt": "2026-11-28T21:26:40.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
-          "summary": "Rockstar North co-studio head Rob Nelson said it was designed for players who choose to engage with it.",
-          "publishedAt": "2026-11-28T20:46:21.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "\"EA's always wanted everything to be a live service\": BioWare vet Mark Darrah on EA treating the Mass Effect dev as \"just an afterthought\"",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/eas-always-wanted-everything-to-be-a-live-service-bioware-vet-mark-darrah-on-ea-treating-the-mass-effect-dev-as-just-an-afterthought",
-          "summary": "BioWare are obviously predominantly known and loved for their single-player RPG output, given that that's where their origins lie and they found their greatest strengths amongst the likes of Mass Effect and Dragon Age . Of course, they've also worked on some big series like Star Wars, and it's for that reason, and the fact they were specifically working on a Star Wars MMO, that BioWare vet Mark Darrah thinks EA decided to acquire the studio. Read more",
-          "publishedAt": "2026-11-28T18:53:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "GTA 6 money glitch earns you $1M in 5 minutes, but it's so easy it'll probably be fixed soon",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
-          "summary": "Try it while you can.",
-          "publishedAt": "2026-11-28T18:29:10.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "How To Unlock Permanent Health, Stamina, And Focus Buffs In GTA 6",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-permanent-health-stamina-focus-increase-boosts/",
-          "summary": "Activities in Grand Theft Auto 6 tend to be rewarding in more ways than one. Some give you cash, vehicles, and weapons, while others net you new cosmetic options. Likewise, there are those that further improve your characters’ stats and capabilities. Here are several methods to permanently increase your health, stamina, and focus in the game. In This Article The daily grind: Exercising and going to the gym Focus increase: Shirley’s Rum Focus increase: Project Rumba/Brainwashed Health increase: Circles of Hell Stamina increase: Kyle’s Hazardous Materials Stamina increase: The Final Flush The da",
-          "publishedAt": "2026-11-28T18:26:01.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "All Luxury Watches In GTA 6",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-luxury-watches-guide/",
-          "summary": "You’ll barely feel the passage of time while playing Grand Theft Auto 6 . One moment it’s still early evening and you decide to do a couple of missions. The next it’s already noon and you forgot to eat breakfast. With gameplay so engaging, you might as well collect luxury watches so that, at the very least, your characters look more dashing while exploring Leonida. Note that finding all luxury watches in GTA 6 unlocks a pretty nifty cheat that allows you move forward or pause time. In This Article Luxury Watches in Mariana County Mariana County: Key Lento and Watson Bay Luxury Watch #1: Novak ",
-          "publishedAt": "2026-11-28T18:23:35.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "All Secret Tattoos From Magazines In GTA 6",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-magazine-tattoos-guide/",
-          "summary": "Tattoos are an empowering form of self-expression, and you can choose from various options to make your characters look more badass in Grand Theft Auto 6 . Dozens of parlors dot towns and cities in the game and there are also several unlockables. These items known as Magazine Tattoos need to be scanned using the WAiNK app. In This Article Magazine Tattoo in Mariana County: The Freedom Raft Magazine Tattoos in Kelly County Magazine Tattoo #1: Glide or Die Hovercraft Magazine Tattoo #2: Circles of Hell Skull Magazine Tattoo #3: Home Street Home Magazine Tattoo #4: The Bridge to Enlightenment Mag",
-          "publishedAt": "2026-11-28T18:19:11.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Every GTA game that never came to PC, ranked",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/every-gta-game-that-never-came-to-pc-ranked/",
-          "summary": "4K 120fps port of GTA 2 for Game Boy Color when?",
-          "publishedAt": "2026-11-28T18:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Warframe is ready to welcome you to its second solar system, as its big free Tau update gets an early December release date",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/warframe-is-ready-to-welcome-you-to-its-second-solar-system-as-its-big-free-tau-update-gets-an-early-december-release-date",
-          "summary": "Warframe continues to be a game that whenever I hear it's getting a new anything I just think, \"wow, that thing's still going!\" Not in a \"why would anyone play this\" kind of way, in a just simply being pleased to see an occasionally striking game retain and even successfully grow an audience in this age where everything else is dying a horrific death way. And today I am once again thinking, \"wow, that thing's still going,\" as a release date has been confirmed for Tau, a massive, free new update that brings a second solar system to the sci-fi shooter . Read more",
-          "publishedAt": "2026-11-28T17:47:50.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "This RTX 5070 gaming laptop just dropped in price again for Cyber Monday – Ryzen 7, 1 TB SSD, and 16 GB of DDR5",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/gaming-laptops/forget-the-turkey-the-best-thing-on-your-plate-this-thanksgiving-is-this-rtx-5070-laptop-for-just-usd1-299/",
-          "summary": "It's actually cheaper now than it was over Black Friday.",
-          "publishedAt": "2026-11-28T17:37:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Do you think 3-4 hour long MMO dungeons should make a comeback?",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/mmo/do-you-think-3-4-hour-long-mmo-dungeons-should-make-a-comeback/",
-          "summary": "After 4 hours in Blackrock Depths, I'm not sure anymore.",
-          "publishedAt": "2026-11-28T17:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "GTA 6 has successfully done what only one other game has ever managed: a good nightclub",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-has-successfully-done-what-only-one-other-game-has-ever-managed-a-good-nightclub/",
-          "summary": "I'm obsessed with Leonida's nightlife.",
-          "publishedAt": "2026-11-28T16:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "How To Unlock More Hair And Makeup For Jason And Lucia In GTA 6 &#8211; Magazine Styles Guide",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-magazine-styles-jason-lucia/",
-          "summary": "Jason and Lucia are often on the run in Grand Theft Auto 6 , but that doesn’t mean they can’t pull a Mangione and look good while they’re at it. Yes, your characters can be dashing and glamorous as they rise to the top of the criminal underworld. However, you still need to gather collectibles--Jason Magazine Styles and Lucia Magazine Styles--if you wish to unlock more options for their hair and makeup. In This Article Jason and Lucia Magazine Styles in Mariana County Jason Magazine Style #1: Square Goatee (Facial Hair) Jason Magazine Style #2: Red-braided Cornrows Topknot (Hairstyle) Lucia Mag",
-          "publishedAt": "2026-11-28T15:40:27.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Queen's Domain review: The finest metroidvania ever made",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/queens-domain-review/",
-          "summary": "50 hours, four endings, and 52 achievements of pure videogames.",
-          "publishedAt": "2026-11-28T15:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The Imagine Dragons capture-the-flag game, Last Flag, is one of the most innovative shooters of 2026 and deserved better",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/third-person-shooter/the-imagine-dragons-capture-the-flag-game-last-flag-is-one-of-the-most-innovative-shooters-of-2026-and-deserved-better/",
-          "summary": "Night Street Games' team-based shooter may not be perfect, but it is pretty clever.",
-          "publishedAt": "2026-11-28T15:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Team Ninja producer says the Nioh studio uses AI 'to streamline certain workflows', but insists 'deciding how to craft the game and what makes it enjoyable must be done by humans'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/game-development/team-ninja-producer-says-the-nioh-studio-uses-ai-to-streamline-certain-workflows-but-insists-deciding-how-to-craft-the-game-and-what-makes-it-enjoyable-must-be-done-by-humans/",
-          "summary": "\"Using AI itself should never be the goal.\"",
-          "publishedAt": "2026-11-28T14:07:37.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "A purported remake of The Simpsons: Hit & Run may have been scrapped, after a developer says their project was part of 'a gaggle of cancellations'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/a-purported-remake-of-the-simpsons-hit-and-run-may-have-been-scrapped-after-a-developer-says-their-project-was-part-of-a-gaggle-of-cancellations/",
-          "summary": "\"If you don't make the game, you can't make the money.\"",
-          "publishedAt": "2026-11-28T12:24:39.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The cancelled Doom 4 was 'actually a fun game', according to a former id Software developer, but it had one big problem",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/the-cancelled-doom-4-was-actually-a-fun-game-according-to-a-former-id-software-developer-but-it-had-one-big-problem/",
-          "summary": "\"The problem is always that it's not Doom.\"",
-          "publishedAt": "2026-11-28T10:52:25.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Cyber Monday gaming mouse deals 2026",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/gaming-mice/cyber-monday-gaming-mouse-deals/",
-          "summary": "I'm done with Black Friday, bring on the Cyber Monday mouse deals!",
-          "publishedAt": "2026-11-28T10:10:17.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "What are we all playing this weekend?",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-410",
-          "summary": "RPS' regular ritual of sharing the games we&rsquo;re playing this weekend has taken a slightly unsettling turn, now that this year&rsquo;s Advent Calendar Guessing Game is up and running and victory-hungry game taste estimators &ndash; you know who you are! &ndash; have begun combing them for hints at our Gee-Oh-Tee-Why picks. It feels like we&rsquo;re being watched . Which, if you&rsquo;re wondering how that differs from our usual state of being read , is colder, and a little bit chalkier. Still, maybe I can throw some of 'em off. Gosh, wasn&rsquo;t I Am Jesus Christ a banger? April&rsquo;s b",
-          "publishedAt": "2026-11-28T10:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The canonical USB microphone is still great, and now a total steal for $70",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/the-canonical-usb-microphone-is-still-great-and-now-a-total-steal-for-usd70/",
-          "summary": "The Blue Yeti is a household name in microphones for a reason.",
-          "publishedAt": "2026-11-27T23:00:01.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "All I want for Christmas is plastic crap based on Armored Core",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/all-i-want-for-christmas-is-plastic-crap-based-on-armored-core/",
-          "summary": "It's called \"gunpla\" mom.",
-          "publishedAt": "2026-11-27T22:24:20.000Z",
-          "tag": "News",
-          "_example": false
         }
       ]
     },
     {
       "id": "review",
       "title": "Reviews",
-      "generatedAt": "2026-11-29T13:43:47.000Z",
+      "generatedAt": "2026-11-30T16:55:06.000Z",
       "items": [
         {
           "title": "Tanuki: Pon’s Summer review – an adorable raccoon mends the world, one parcel at a time",
@@ -351,14 +351,23 @@
     {
       "id": "preview",
       "title": "Previews",
-      "generatedAt": "2026-11-29T13:43:47.000Z",
+      "generatedAt": "2026-11-30T16:55:06.000Z",
       "items": []
     },
     {
       "id": "dev",
       "title": "Game Dev",
-      "generatedAt": "2026-11-29T13:43:47.000Z",
+      "generatedAt": "2026-11-30T16:55:06.000Z",
       "items": [
+        {
+          "title": "Rockstar employees share thoughts on unsuccessful union recognition vote",
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides",
+          "summary": "Rockstar employees who voted “nay” on union recognition expressed frustration over IWGB statements about their employer.",
+          "publishedAt": "2026-11-30T16:55:06.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "Opinion: Grand Theft Auto VI and World of Warcraft: Forever show that mundanity is having a moment",
           "source": "Game Developer",
@@ -383,15 +392,6 @@
           "url": "https://www.gamedeveloper.com/programming/unreal-engine-6-to-remove-blueprints-and-actor-gameplay-framework-from-the-beginning",
           "summary": "Until recently Epic had maintained that both features would initially remain options in Unreal Engine with plans to wind down the features over time, but now Blueprints and the Actor Gameplay Framework have been dropped in favor of support for AI driven tools.",
           "publishedAt": "2026-11-23T19:50:33.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Devs can now utilize the high-end ambient occlusion technique seen in EVE: Frontier",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/programming/devs-can-now-utilize-high-end-ambient-occlusion-technique-seen-in-eve-frontier",
-          "summary": "CORTAO, a personal programming project by Fenris Creations developer Daniel Isheden, is being used for EVE: Frontier, and maybe your next game.",
-          "publishedAt": "2026-11-23T15:10:00.000Z",
           "tag": "News",
           "_example": false
         }
