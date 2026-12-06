@@ -1,5 +1,6 @@
 {
   "files": [
+    "about.html",
     "app.js",
     "assets/civicrise.svg",
     "assets/games/civicrise.svg",
@@ -9,6 +10,7 @@
     "assets/games/starfall-protocol.svg",
     "assets/games/swarmbreaker.svg",
     "assets/games/turbo-vector.svg",
+    "assets/goatcounter.js",
     "assets/mandate-2029.svg",
     "assets/neon-district.svg",
     "assets/redline-horizon.svg",

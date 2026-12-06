@@ -131,7 +131,7 @@ svg {
   background: var(--brand);
   color: #0a0a0c;
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -180,7 +180,7 @@ main[tabindex="-1"]:focus {
   background: var(--bg);
   white-space: nowrap;
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.22em;
   text-transform: uppercase;
@@ -254,7 +254,7 @@ main[tabindex="-1"]:focus {
   padding: 4px 6px;
   border: 1.5px solid var(--brand);
   color: var(--brand);
-  font-size: 10px;
+  font-size: 12px;
   line-height: 1;
 }
 
@@ -287,7 +287,7 @@ main[tabindex="-1"]:focus {
   border-right: 2px solid var(--ink);
   color: var(--ink-2);
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.22em;
   text-transform: uppercase;
@@ -324,7 +324,7 @@ main[tabindex="-1"]:focus {
   background: var(--brand);
   color: #0a0a0c;
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.22em;
   text-transform: uppercase;
@@ -358,7 +358,7 @@ main[tabindex="-1"]:focus {
 .eyebrow {
   color: var(--ink-3);
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.22em;
   text-transform: uppercase;
@@ -419,7 +419,7 @@ main[tabindex="-1"]:focus {
   background: transparent;
   color: var(--ink);
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.22em;
   line-height: 1.1;
@@ -446,7 +446,7 @@ main[tabindex="-1"]:focus {
 .btn--small {
   min-height: 34px;
   padding: 8px 12px;
-  font-size: 10px;
+  font-size: 12px;
 }
 
 .arrow {
@@ -488,7 +488,7 @@ main[tabindex="-1"]:focus {
   color: #0a0a0c;
   padding: 4px 8px;
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.2em;
 }
@@ -503,7 +503,7 @@ main[tabindex="-1"]:focus {
   background: rgba(244, 239, 231, 0.04);
   color: var(--ink);
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -533,7 +533,7 @@ main[tabindex="-1"]:focus {
   align-items: center;
   color: var(--ink);
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.16em;
   line-height: 1;
@@ -579,7 +579,7 @@ main[tabindex="-1"]:focus {
   gap: 5px;
   color: var(--ink-3);
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 12px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
@@ -653,7 +653,7 @@ main[tabindex="-1"]:focus {
   color: #0a0a0c;
   padding: 4px 8px;
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.22em;
   text-transform: uppercase;
@@ -734,7 +734,7 @@ main[tabindex="-1"]:focus {
   gap: 7px;
   color: var(--ink-3);
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -773,7 +773,7 @@ main[tabindex="-1"]:focus {
   border: 2px solid var(--brand);
   color: var(--brand);
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: 0;
   text-align: center;
@@ -827,7 +827,7 @@ main[tabindex="-1"]:focus {
   background: var(--brand);
   color: #0a0a0c;
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: 0;
   text-transform: uppercase;
@@ -878,7 +878,7 @@ main[tabindex="-1"]:focus {
 
 .game-plate__meta .eyebrow {
   min-width: 0;
-  font-size: 9px;
+  font-size: 12px;
   letter-spacing: 0;
   line-height: 1.35;
 }
@@ -893,7 +893,7 @@ main[tabindex="-1"]:focus {
 
 .game-plate__category {
   color: var(--brand);
-  font-size: 9px;
+  font-size: 12px;
   letter-spacing: 0;
 }
 
@@ -995,7 +995,7 @@ main[tabindex="-1"]:focus {
   place-items: center;
   color: var(--bg);
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.2em;
 }
@@ -1010,6 +1010,12 @@ main[tabindex="-1"]:focus {
   background: var(--bg-2);
 }
 
+.date-block--undated {
+  font: 700 12px/1.35 var(--mono);
+  padding: 10px;
+  text-align: center;
+}
+
 .date-block__day {
   font-size: 32px;
   line-height: 1;
@@ -1019,7 +1025,7 @@ main[tabindex="-1"]:focus {
   margin-top: 4px;
   color: var(--platform, var(--brand));
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: 0.18em;
 }
 
@@ -1099,7 +1105,7 @@ main[tabindex="-1"]:focus {
   padding: 10px 14px;
   color: var(--ink);
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.2em;
   text-transform: uppercase;
@@ -1121,7 +1127,7 @@ main[tabindex="-1"]:focus {
   border: 2px solid currentColor;
   color: var(--filter, var(--ink));
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.18em;
   text-transform: uppercase;
@@ -1142,7 +1148,7 @@ main[tabindex="-1"]:focus {
   border: 1.5px dashed var(--line-strong);
   color: var(--ink-3);
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.14em;
   line-height: 1.5;
   text-transform: uppercase;
@@ -1220,7 +1226,7 @@ main[tabindex="-1"]:focus {
   bottom: 4px;
   color: var(--ink-3);
   font-family: var(--mono);
-  font-size: 8px;
+  font-size: 12px;
   letter-spacing: 0.18em;
 }
 
@@ -1240,7 +1246,7 @@ main[tabindex="-1"]:focus {
   margin: 0;
   color: var(--ink-3);
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.16em;
   line-height: 1.5;
   text-transform: uppercase;
@@ -1393,7 +1399,19 @@ main[tabindex="-1"]:focus {
 
 @media (max-width: 1120px) {
   .nav {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .nav__links {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    flex-wrap: wrap;
+    border-top: 2px solid var(--ink);
+  }
+
+  .nav__right {
+    grid-column: 2;
+    grid-row: 1;
   }
 
   .nav__brand,
@@ -1404,13 +1422,6 @@ main[tabindex="-1"]:focus {
   .nav__live {
     border-left: 0;
     border-right: 0;
-  }
-
-  .nav__links,
-  .nav__right {
-    max-width: 100%;
-    overflow-x: auto;
-    border-top: 2px solid var(--ink);
   }
 
   .hero-grid {
@@ -1474,6 +1485,17 @@ main[tabindex="-1"]:focus {
     grid-template-columns: 10px 1fr;
   }
 
+  .release-row {
+    grid-template-columns: 38px minmax(0, 1fr);
+  }
+
+  .release-row > .stripe-cell {
+    grid-row: 1 / span 5;
+    align-items: start;
+    padding-top: 20px;
+    letter-spacing: 0.02em;
+  }
+
   .release-row > .cell,
   .news-row > .cell,
   .event-row > .cell,
@@ -1528,7 +1550,7 @@ main[tabindex="-1"]:focus {
   }
 
   .marquee {
-    font-size: 10px;
+    font-size: 12px;
   }
 
   .nav__brand,
@@ -1537,15 +1559,38 @@ main[tabindex="-1"]:focus {
   .nav__live {
     min-height: 48px;
     padding: 12px 14px;
-    font-size: 10px;
+    font-size: 12px;
+  }
+
+  .nav__links {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .nav__link {
+    justify-content: center;
+    padding-inline: 4px;
+    letter-spacing: 0.04em;
   }
 
   .nav__monogram {
     display: none;
   }
 
+  .nav__brand {
+    grid-template-columns: minmax(0, 1fr);
+    padding-inline: 8px;
+  }
+
   .nav__wordmark {
     font-size: 12px;
+  }
+
+  .nav__utility,
+  .nav__live {
+    padding-inline: 8px;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
   }
 
   .hero {
@@ -1679,6 +1724,15 @@ main[tabindex="-1"]:focus {
     width: 100%;
   }
 
+  .filter-row .filter-button {
+    width: auto;
+    flex: 1 1 25%;
+  }
+
+  [data-page="events"] .hero-title {
+    font-size: clamp(2.6rem, 14vw, 4.8rem);
+  }
+
   .segmented {
     width: 100%;
   }
@@ -1716,4 +1770,37 @@ main[tabindex="-1"]:focus {
   .marquee__track {
     animation: none !important;
   }
+}
+
+[data-lineup-status]:empty,
+[data-home-updates]:empty {
+  display: none;
+}
+
+.next-event {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+}
+
+@media (max-width: 720px) {
+  .next-event {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .next-event > .cell {
+    border-left: 0;
+  }
+}
+
+.lineup-archive {
+  display: none;
+}
+
+[data-page="home"] .game-index:has([data-lineup-freshness]) .lineup-archive {
+  display: block;
+}
+
+[data-page="home"] .game-index:has([data-lineup-freshness]) :is(.game-toolbar, .game-grid) {
+  display: none;
 }

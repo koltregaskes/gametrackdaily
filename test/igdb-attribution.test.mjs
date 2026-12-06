@@ -7,19 +7,18 @@ const app = fs.readFileSync('app.js', 'utf8');
 const ctx = vm.createContext({URL, document: {addEventListener() {}}, fetch: async url => ({ok: true, json: async () => JSON.parse(fs.readFileSync(url, 'utf8'))})});
 vm.runInContext(app.replace(/\}\)\(\);\s*$/, 'globalThis.api = {loadData, normaliseRelease, releaseRow, releaseCard, vsCell, renderHome, renderReleases, renderGames, footer, normaliseNews, newsRow};})();'), ctx);
 
-test('release rows, grid cards and home cards retain linked sources and provenance', () => {
+test('release rows, grid cards and home cards retain public attribution and omit internal provenance', () => {
   const release = ctx.api.normaliseRelease({title: 'A game', platforms: ['PC'], source: 'IGDB', trackingState: 'live-api', sourceUrl: 'https://www.igdb.com/games/a-game', igdbUrl: 'https://www.igdb.com/g/a-game', officialUrl: 'https://example.com/game', releaseWindow: '2027'});
   for (const render of [ctx.api.releaseRow, ctx.api.releaseCard, item => ctx.api.vsCell(item, 'L')]) {
     const html = render(release);
     assert.match(html, /Source: <a[^>]+href="https:\/\/www.igdb.com\/games\/a-game"[^>]*>IGDB<\/a>/);
-    assert.match(html, /provenance: live-api/);
-    assert.match(html, /recorded window: 2027/);
-    assert.match(html, /href="https:\/\/www.igdb.com\/g\/a-game"/);
+    assert.doesNotMatch(html, /provenance|live-api|recorded window/i);
     assert.match(html, /href="https:\/\/example.com\/game"/);
   }
   const wanted = ctx.api.normaliseRelease({title: '<script>', source: 'Wanted List: Games', trackingState: 'wanted', igdbUrl: 'https://www.igdb.com/g/3jfg'});
-  assert.match(ctx.api.releaseRow(wanted), /Source: Wanted List: Games; provenance: wanted/);
-  assert.match(ctx.api.releaseRow(wanted), />IGDB record<\/a>/);
+  assert.doesNotMatch(ctx.api.releaseRow(wanted), /wanted|provenance/i);
+  assert.match(ctx.api.releaseRow(wanted), />IGDB<\/a>/);
+  assert.match(ctx.api.releaseRow(wanted), /Date to be announced/);
   const unsafe = ctx.api.normaliseRelease({...wanted, sourceUrl: 'javascript:alert(1)', officialUrl: 'https://user:pass@example.com/'});
   assert.doesNotMatch(ctx.api.releaseCard(unsafe), /href="(?:javascript:|https:\/\/user:pass)/);
 });
@@ -31,7 +30,7 @@ test('persistent credit covers Releases, Calendar, Home and Games, including an 
   }
   assert.match(ctx.api.renderReleases({...data, releases: [], undated: []}), /data-igdb-credit/);
   for (const release of data.releases) {
-    assert.match(ctx.api.releaseRow(release), /Source: <a[^>]*>IGDB<\/a>; provenance: live-api/);
+    assert.match(ctx.api.releaseRow(release), /Source: <a[^>]*>IGDB<\/a>/);
   }
   assert.doesNotMatch(ctx.api.footer(), /partner(?:ship)?/i);
 });
@@ -45,7 +44,7 @@ test('Releases and Calendar show IGDB credit together with the original source t
     assert.match(html, /data-release-freshness="unverified"/);
     assert.match(html, /this data may be out of date/);
     assert.match(html, /data-igdb-credit>Release data provided by/);
-    assert.match(html, /Source: <a[^>]*>IGDB<\/a>; provenance: live-api/);
+    assert.match(html, /Source: <a[^>]*>IGDB<\/a>/);
   }
 });
 
