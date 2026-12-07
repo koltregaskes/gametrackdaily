@@ -1,278 +1,278 @@
 {
-  "generated": "2026-12-06T13:03:57.000Z",
+  "generated": "2026-12-07T16:49:29.000Z",
   "feeds": [
     {
       "id": "gaming",
       "title": "Gaming News",
-      "generatedAt": "2026-12-06T13:03:57.000Z",
+      "generatedAt": "2026-12-07T16:49:29.000Z",
       "items": [
         {
-          "title": "Tabletop Simulator creator declares the game uses 'zero AI assets', after its massive 2.0 update arouses suspicion from the community",
+          "title": "Guns Of Eschaton review: A game world whose systems keep stacking, and whose intrigue keeps growing",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-creator-declares-the-game-uses-zero-ai-assets-after-its-massive-2-0-update-arouses-suspicion-from-the-community/",
-          "summary": "\"Everything you see, touch and play was made by talented human hands.\"",
-          "publishedAt": "2026-12-06T13:03:57.000Z",
+          "url": "https://www.pcgamer.com/games/fps/guns-of-eschaton-review/",
+          "summary": "Impossible at first glance, but reveals hidden depths along the way.",
+          "publishedAt": "2026-12-07T16:49:29.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Delving through databases has never been as fascinating as in TR-49, Inkle's evocative codebreaking puzzler",
+          "title": "How Rockstar Made GTA 6’s Public Transit System",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/how-rockstar-made-gta-6s-public-transit-system/",
+          "summary": "Cars, planes, boats, bicycles, kayaks, mobility scooters, motorcycles, and electric scooters. There are so many ways to get around Leonida, but in a game all about stealing cars it’s surprising just how detailed and functional Leonida’s public transportation network is. Open world games tend to use public transit as set dressing or simple fast travel points. There are exceptions like, well, other Rockstar games, but I’ve never played a game that’s taken such an authentic approach with its municipal services as GTA 6 . Even with a near-limitless budget, including a feature like this is baffling",
+          "publishedAt": "2026-12-07T16:29:04.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Carly Rae Jepsen Drives Hilariously Badly In GTA 6 To Her Own Song, And I Love It",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/carly-rae-jepsen-drives-hilariously-badly-in-gta-6-to-her-own-song-and-i-love-it/",
+          "summary": "There are these beautiful moments in GTA 6 when you're doing something cool--like landing a sick jump or making a speedy getaway--and the right song plays at the right time. That's exactly what happened with Canadian pop singer Carly Rae Jepsen, who posted a video of herself driving jet skis and racing sports cars in Rockstar Games' latest open-world crime sim while her own song blasts in the background. Jepsen posted a reel to her official Instagram page on December 5 of the moment when her 2015 dance-pop single \"Run Away with Me\" soundtracked the scene. During \"Day Release,\" the 16th main mi",
+          "publishedAt": "2026-12-07T16:18:36.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "GTA 6: Everything You Should Do Before Finishing Chapter 4",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-everything-you-should-do-before-finishing-chapter-4/",
+          "summary": "The finish line is in sight with GTA 6 , but before you hop into the game's fifth and final chapter, you might want to take care of some unfinished business. You can miss a fair number of items if you don't keep an eye out for them, and while they aren't essential to completing GTA 6's story, they're still worth grabbing. Here's everything that you need to do before you close the book on Chapter 4. In case you missed it, here's a closer look at everything you need to do before finishing Chapter 2 and Chapter 3 in GTA 6. Grand Theft Auto 6: Chapter 4 mission list In Chapter 4, your point-of-no-",
+          "publishedAt": "2026-12-07T16:16:04.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Hell Let Loose: Vietnam gets a 2.0 update with new guns, a new map and new weather to make its large-scale warfare harder than ever before",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/hell-let-loose-vietnam-gets-a-2-0-update-with-new-guns-a-new-map-and-new-weather-to-make-its-large-scale-warfare-harder-than-ever-before/",
+          "summary": "Contrary to widespread claims, life is not necessarily better when wetter.",
+          "publishedAt": "2026-12-07T16:08:29.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "TSMC's CEO publicly roasts equipment suppliers over chip shortage: 'We have invited all our equipment vendors to come here because they did not give us enough tools. That's why we cannot create enough wafers'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/tsmcs-ceo-publicly-roasts-equipment-suppliers-over-chip-shortage-we-have-invited-all-our-equipment-vendors-to-come-here-because-they-did-not-give-us-enough-tools-thats-why-we-cannot-create-enough-wafers/",
+          "summary": "'We continue to expand our capacity and actually, they continue to be short of delivery.'",
+          "publishedAt": "2026-12-07T15:42:45.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Bethesda Invites Man With Cancer To Play Elder Scrolls 6 After Fearing He Wouldn&#8217;t Live Long Enough To Play It",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/bethesda-invites-man-with-cancer-to-play-elder-scrolls-6-after-fearing-he-wouldnt-live-long-enough-to-play-it/",
+          "summary": "Bethesda invited a man with a rare form of cancer to its offices in Maryland to play an early version of The Elder Scrolls 6: Sentinel and meet game director Todd Howard after he feared he wouldn't live long enough to play it. Reddit user kingvince1512 shared a nice photo from his trip and some behind-the-scenes details about his experience playing an early version of the hugely anticipated RPG. \"It was AMAZING, and I had such a good time. I know a lot of the complaints have been that, 'Maybe they don’t care about the game,' but this team of people really take pride in and love the stuff they’",
+          "publishedAt": "2026-12-07T15:33:48.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Most Exciting New And Upcoming Board Games",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/the-most-exciting-new-and-upcoming-board-games/",
+          "summary": "As far as places to find the best new and upcoming board games, Spiel 2026 was where to find them. It was, perhaps, the biggest one yet, according to the friends I went with and everyone I spoke to who had attended previous events. This was my first time attending Europe’s premier board-game convention, with eight massive halls packed with vendors ranging from the largest players in the world, such as Asmodee, Hasbro, and Ravensburger, to smaller publishers of all shapes and sizes. It was fantastic fun, and I caught up with familiar faces, tried a whole bunch of unreleased, playtest-stage boar",
+          "publishedAt": "2026-12-07T14:38:57.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Epic Games Boss Doubles Down On AI Use In Fortnite Amid Growing Backlash And Record Player Numbers",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/epic-games-boss-doubles-down-on-ai-use-in-fortnite-amid-growing-backlash-and-record-player-numbers/",
+          "summary": "Epic Games CEO Tim Sweeney has responded to a rumor that the Fortnite studio is planning to change its pro-AI stance for game development, saying that's not true whatsoever. He made these comments as more people speak out to voice their displeasure with Epic's stance on AI. At the same time, Fortnite just hit an all-time peak concurrent player count on December 5. Sweeney said on social media, \"No, we're not\" changing the company's policies on AI. He added , \"Epic is all-in on AI, as we've said many times in recent months. Anything we can make better and faster with AI, we'll do it.\" Sweeney h",
+          "publishedAt": "2026-12-07T14:05:19.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Skyrim mod Sjolthryn adds a Morrowindy new island to Solstheim and tasks you with unpicking the mysterious fate of a missing House Redoran expedition",
           "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/delving-through-databases-has-never-been-as-fascinating-as-in-tr-49-inkles-evocative-codebreaking-puzzler",
-          "summary": "C , at' b t r. W -- w ye . B hi oda''''s o0r a uz - ra e g me a i3 ng t th rooo x ar v s y d uc an n ng i c d s. [click click click click] A...V...0...6. [click] [vrrrrrrrrrrrrr] Cor, that's better. What was- oh, yes. Behind today&rsquo;s door is a puzzle-narrative game about piecing together broken text archives by deducing and punching in codes. It&rsquo;s TR-49 ! Read more",
-          "publishedAt": "2026-12-06T12:00:00.000Z",
+          "url": "https://www.rockpapershotgun.com/skyrim-mod-sjolthryn-adds-a-morrowindy-new-island-to-solstheim-and-tasks-you-with-unpicking-the-mysterious-fate-of-a-missing-house-redoran-expedition",
+          "summary": "The latest mod to take on the task of tempting me to fire up Skyrim again, despite my best efforts to play other games, involves an adventure on a mysterious island near Dragonborn expansion setting Solstheim. Both the mod and the new island it adds to Bethesda's RPG/land of a million mods are called Sjolthryn. This scenic isle's home to wandering corpses and is the place where an expedition organised by the Dunmer House Redoran met a mysterious end. Read more",
+          "publishedAt": "2026-12-07T13:30:00.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/",
-          "summary": "\"You can actually call yourself on the phone. It’s very weird.\"",
-          "publishedAt": "2026-12-06T11:39:09.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The Sunday Papers",
+          "title": "This week in PC games: sail Silksong's Sea of Sorrow, play a plant in Caves of Qud: Diaspora, and sharpshoot with six hands in Guns of Eschaton",
           "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-sunday-papers-839",
-          "summary": "Sundays are for chopping up and responsibly disposing of the company credit card that you&rsquo;ve had for two years but never actually used, because some of us are independent spirits who can pay for our own continental breakfasts, thank you very much. Also the expenses system is very complicated and frightening. While I do some googling to find out of credit card negligence is at all considered a form of credit card fraud, why don&rsquo;t you entertain yourselves with some game- and not-game-related readables from this past week? Read more",
-          "publishedAt": "2026-12-06T10:00:00.000Z",
+          "url": "https://www.rockpapershotgun.com/this-week-in-pc-games-sail-silksongs-sea-of-sorrow-play-a-plant-in-caves-of-qud-diaspora-and-sharpshoot-with-six-hands-in-guns-of-eschaton",
+          "summary": "Happy this week, all! It's my great pleasure to report that we've started a new megaproject to seal off the Maw, once and for all. It's basically a massive zip fastener, with teeth 50 metres tall, each fashioned from an alloy of meteoritic iron, moustachium and unicorn jelly. The zipper itself is a huge, pan-dimensional scarab beetle named Percy. Once the structure is complete, we will entice Percy into closing the zip by placing a mountain of horseshit at the far end. We tend to have plenty of horseshit on offer, round these parts. Construction will be slow, for the teeth must be forged in at",
+          "publishedAt": "2026-12-07T13:05:00.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "All GTA 6 Collectible Cards In Lummox County",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-collectible-cards-lummox-county/",
-          "summary": "To be clear, not a single main mission in Grand Theft Auto 6 takes you to Lummox County. That might make you scratch your head seeing as it’s a huge chunk of the map. However, there’s still plenty of stuff to do, including several paranormal encounters to experience and mysteries to solve. And, of course, you should definitely be on the lookout for collectible cards. In This Article Collectible cards in Grayson Collectible card #1 Collectible card #2 Collectible card #3 Collectible card #4 Collectible card #5 Collectible card #6 Collectible card #7 Collectible card #8 Collectible cards in Bona",
-          "publishedAt": "2026-12-06T05:22:16.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "All GTA 6 Collectible Cards In Leonard County",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-collectible-cards-leonard-county-belville-waning-sands/",
-          "summary": "Most of your time in Grand Theft Auto 6 will be spent in areas like Key Lento and Port Gellhorn, as well as the massive sprawl that is Vice City. However, a select few missions will take you to Leonard County in the northeast. There, you’ll find even more collectible cards to add to your overall tally. In This Article Collectible cards in Belville Collectible card #1 Collectible card #2 Collectible card #3 Collectible card #4 Collectible card #5 Collectible card #6 Collectible card #7 Collectible card #8 Collectible card #9 Collectible card #10 Collectible card #11 Collectible card #12 Collect",
-          "publishedAt": "2026-12-06T05:19:56.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "How To Solve The Four Horses Monument Puzzle In GTA 6",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-four-horses-monument-leonidan-supremacy/",
-          "summary": "Grand Theft Auto 6 is full of cryptic hints and elaborate mysteries. That’s to be expected given all the secrets we’ve seen in the series. This time, though, we’re looking at something that might be this game’s equivalent of Mount Chiliad, with an arc that takes you all across Leonida in search of hidden details. We’re talking, of course, about the Four Horses Monument. We’ve got the solution for you right here, but be forewarned of a few spoilers , too. In This Article Part 1: Where to find the Four Horses Monument The lightning strikes, the fire burns, and the hunt begins Four Horses monumen",
-          "publishedAt": "2026-12-06T05:17:40.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "All Underwater Burg Facility Locations In GTA 6",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-underweater-burg-facilities-habs/",
-          "summary": "You’ll find a ton of cool stuff as you explore Leonida in Grand Theft Auto 6 . However, some secrets are actually far from land. Instead, you’ll discover them in the very depths of the ocean. These habs, known as Underwater Burg Facilities, hold clues as to the meteorite research that’s been happening all over the state. In This Article Underwater Burg Facilities: Environmental clues and Scuba Gear What to expect from Underwater Burg Facilities The first Underwater Burg Facility The second and third Underwater Burg Facilities The fourth and fifth Underwater Burg Facilities The poem from Zanda ",
-          "publishedAt": "2026-12-06T05:14:36.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
+          "title": "Maono PD200W review",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/",
-          "summary": "Which will make the people who hate Pierre happy.",
-          "publishedAt": "2026-12-06T02:39:00.000Z",
+          "url": "https://www.pcgamer.com/hardware/microphones/maono-pd200w-review/",
+          "summary": "Who knew a wireless mic could sound this good? Or be this reasonably priced?",
+          "publishedAt": "2026-12-07T12:45:58.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Jensen Huang said 'I don't know' and 'I do not recall' a total of 260 times during closed-door testimony",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/",
-          "summary": "That's 138 times he did not know something and 122 he did not recall.",
-          "publishedAt": "2026-12-06T00:14:51.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "All The Guns, Weapons, And Other Useful Items In Fortnite Infinite",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/all-the-guns-weapons-and-other-useful-items-in-fortnite-infinite/",
-          "summary": "Fortnite Chapter 8 , dubbed Infinite, is a whole new chapter, and that means we've got a whole new arsenal of guns, items and various wacky objects that we'll be able to use against our enemies on the new Barrier Bay map. Say goodbye to all the weapons you hated being killed by last season (we're looking at you, Usopp's Slingshot), and say hello to the weapons you'll be making Reddit complaint threads about this holiday season. We'll start with the \"various wacky objects.\" Marvel has a very heavy presence in the launch of Fortnite Infinite, since Season 1 coincides with Marvel's biggest movie ",
-          "publishedAt": "2026-12-05T22:28:43.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Let&#8217;s Take A Closer Look At The Fortnite Infinite Map",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/lets-take-a-closer-look-at-the-fortnite-infinite-map/",
-          "summary": "Fortnite Chapter 8 , aka Fortnite Infinite, introduces what may be the Battle Royale's most interesting map ever, Barrier Bay. Unlike every previous Fortnite map in Battle Royale, Blitz and Reload, Barrier Bay is not an island, but a coastal region that's been walled off from the rest of a larger continent for reasons that are unknown for now--Epic already teasing some sort of major reveal about this that will come later on. Let's take a look at what we're working with in Chapter 8: Fortnite Chapter 8's new map, Barrier Bay Epic promises that Barrier Bay, which is an entirely new map, is full ",
-          "publishedAt": "2026-12-05T22:25:55.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Thief: The Tarnished Mirror co-director says continuing the series is 'a privilege words can't describe'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/sim/thief-the-tarnished-mirror-co-director-says-continuing-the-series-is-a-privilege-words-cant-describe/",
-          "summary": "\"Never had I expected to, one day, contribute to adding new things to my favorite game of all time in an official capacity.\"",
-          "publishedAt": "2026-12-05T21:02:14.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Thief Remastered made surgical QoL changes to its most controversial levels, but the devs thought 'layout changes would have crossed the line'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/sim/thief-remastered-made-surgical-qol-changes-to-its-most-controversial-levels-but-the-devs-thought-layout-changes-would-have-crossed-the-line/",
-          "summary": "The lightest of touches.",
-          "publishedAt": "2026-12-05T20:46:28.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Meet Leonida Man, The Worst Thing To Happen To GTA 6",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/meet-leonida-man-the-worst-thing-to-happen-to-gta-6/",
-          "summary": "Several years ago, the GameSpot video team ran a series of Red Dead Redemption 2 Dirty Arty videos with one goal in mind: Turning Arthur Morgan into the grossest, vilest, most low-down piece of human garbage the world has ever seen. Fast-forward a few years, and while times may have changed, the urge to create a truly irredeemable video game protagonist hasn't, and GTA 6 has plenty of tools to help us on our mission to be proper bastards in Vice City. In the first episode of Leonida Man, join Jake Dekker and GameSpot alum Rob Handlery on their quest to sow chaos throughout the state of Leonida",
-          "publishedAt": "2026-12-05T19:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "How Quickly Can We Make Jason Irredeemable in GTA 6? &#8211; Leonida Man: Chapter 1",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/videos/how-quickly-can-we-make-jason-irredeemable-in-gta-6-leonida-man-chapter-1/",
-          "summary": "In the first episode of GameSpot's Leonid Man series, Jake and Rob return to put Jason Duvall from Grand Theft Auto VI through the paces. How awful can we make it in the opening hours of the game?",
-          "publishedAt": "2026-12-05T19:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "WoW: Forever's profession overhaul needs a lot more care before it exists as-promised",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-profession-overhaul-needs-a-lot-more-care-before-it-exists-as-promised/",
-          "summary": "Unfinished recipe.",
-          "publishedAt": "2026-12-05T18:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Deus Ex: Invisible War devs had to sacrifice 'huge, gigantic levels' just like the first game's when they realised how limited console tech was",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/sim/deus-ex-invisible-war-devs-had-to-sacrifice-huge-gigantic-levels-just-like-the-first-games-when-they-realised-how-limited-console-tech-was/",
-          "summary": "This is like the burning of the Library of Alexandria, to me.",
-          "publishedAt": "2026-12-05T18:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Wholesome Snack Direct 2026: Every Game Reveal And Announcement",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/wholesome-snack-direct-2026-every-game-reveal-and-announcement/",
-          "summary": "The weather outside? Frightful. The Wholesome Snack Direct? Delightful! With the end of the year fast approaching, it was time for one last video game showcase focused specifically on showing off upcoming titles with a cozy feel to them. https://youtube.com/live/6o4xwUlEGS8?feature=share The Wholesome Snack 2026 broadcast did just that, featuring 20+ games; if you missed the livestream, you can catch up on all the reveals below, from bird-watching mysteries to a massive update for the hit game Dressmaker.&nbsp; Haunted Attractions Inc. https://www.youtube.com/watch?v=b87EvCQ5aE4 Running a them",
-          "publishedAt": "2026-12-05T17:37:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Tiny Glade-inspired cozy building games are on the rise, judging by this year's Wholesome Snack",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/life-sim/tiny-glade-inspired-cozy-building-games-are-on-the-rise-judging-by-this-years-wholesome-snack/",
-          "summary": "This is going on my cozy gaming bingo card for next year.",
-          "publishedAt": "2026-12-05T17:35:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "How would Dan Houser have tackled GTA 6? American Caper offers one possible answer",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/how-would-dan-houser-have-tackled-gta-6-american-caper-offers-one-possible-answer/",
-          "summary": "The lead writer left Rockstar right before the pandemic, but his sensibility lives on in his comics.",
-          "publishedAt": "2026-12-05T17:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Everything New In Fortnite Infinite (Chapter 8)",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/everything-new-in-fortnite-infinite-chapter-8/",
-          "summary": "It's not just Fortnite Chapter 8, Epic says, but a \"new era\" entirely for Fortnite's Battle Royale. We could spend the rest of the year arguing about whether that's really true or just overblown marketingspeak--Fortnite changes so much so regularly as it is--but the point is that there are some big changes in Fortnite Infinite. For example: you can shoot while sprinting now! That's not one of the bigger changes, of course. Fortnite Infinite has gimmicks coming out the wazoo. But, at the same time, it is still Fortnite. We still have 100 players dropping into a big arena to battle it out--thoug",
-          "publishedAt": "2026-12-05T16:51:09.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The great RPG debate: Should we give crafting in RPGs the boot?",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/the-great-rpg-debate-should-we-give-crafting-in-rpgs-the-boot/",
-          "summary": "Or is crafting a +1 longsword a critical part of the adventure?",
-          "publishedAt": "2026-12-05T16:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Power Rangers fighting game Battle for the Grid is being pulled from Steam, while online services will end later this month",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fighting/power-rangers-fighting-game-battle-for-the-grid-is-being-pulled-from-steam-while-online-services-will-end-later-this-month/",
-          "summary": "Offline modes will still be playable for those who own nWay's fighter.",
-          "publishedAt": "2026-12-05T15:36:54.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Nightdive Studios wanted to integrate Thief's best mod into its superb remaster, but was stopped by Silent Hill sound effects: 'It was immediately not very feasible for us'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/sim/nightdive-studios-wanted-to-integrate-thiefs-best-mod-into-its-superb-remaster-but-was-stopped-by-silent-hill-sound-effects-it-was-immediately-not-very-feasible-for-us/",
-          "summary": "\"The next question was, well, could we approach them about creating something new?\"",
-          "publishedAt": "2026-12-05T13:53:04.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Crusader Kings 3 game director admits to using AI in writing its latest DLC, but claims the bigger problem is he didn't let anyone check the results: 'A portion of the events have writing that is significantly below our quality standards'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/strategy/crusader-kings-3-game-director-admits-to-using-ai-in-writing-its-latest-dlc-but-claims-the-bigger-problem-is-he-didnt-let-anyone-check-the-results-a-portion-of-the-events-have-writing-that-is-significantly-below-our-quality-standards/",
-          "summary": "\"My personal taste in writing is very close to how AI sounds.\"",
-          "publishedAt": "2026-12-05T12:39:45.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Thousand Hells is this year's most charming storyteller, with a bottomless bag of twists",
+          "title": "Tearing down Virtue and a Sledgehammer's dystopia is neither big nor clever, but it sure makes me feel better",
           "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/thousand-hells-is-this-years-most-charming-storyteller-with-a-bottomless-bag-of-twists",
-          "summary": "You're knocking back your third flagon of mead when the stranger slides onto the bench in front of you, a towering figure decked in scarlet fur, eyes glinting through a thicket of coarse white hair. One enormous gloved hand beckons the tavernkeeper to refill your cup. The other tosses a pouch of chocolate coins across the table. The stranger has a job for a person of your... talents. They want you to go steal a PC game they've taken a liking to. The catch: it's locked away in an underworld fortress, under the protection of a horned demon equipped with a mighty stick of birch. You lean back, fl",
-          "publishedAt": "2026-12-05T12:00:00.000Z",
+          "url": "https://www.rockpapershotgun.com/tearing-down-virtue-and-a-sledgehammers-dystopia-is-neither-big-nor-clever-but-it-sure-makes-me-feel-better",
+          "summary": "Another door? Stand aside, I&rsquo;ll handle this. Got this little beauty from Screwfix for twenty-five quid. Carbon steel, non-slip handle. Apparently it helps with unresolved feelings of betrayal and outcasting. For a door, though, just needs a little tap, and... well, look, now there&rsquo;s a much bigger door. Will leave you to it. It&rsquo;s Virtue and a Sledgehammer ! Read more",
+          "publishedAt": "2026-12-07T12:01:00.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Forget Starfighter, Star Wars: Galactic Racer Lets You Become An Action Star For Its Lowest Price Yet",
+          "title": "WoW: Forever has bugged talents that can be accessed via chat commands, because they're just tucked away 10,000 pixels off-screen",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-has-removed-bugged-talents-that-can-be-accessed-via-chat-commands-because-theyre-just-tucked-away-10-000-pixels-off-screen/",
+          "summary": "\"This is obviously not intended.\"",
+          "publishedAt": "2026-12-07T12:00:06.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Mortal Kombat&#8217;s Next Game Could Go In Four Very Different Directions",
           "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/forget-starfighter-star-wars-galactic-racer-lets-you-become-an-action-star-for-its-lowest-price-yet/",
-          "summary": "I’m a bit of a Star Wars nerd. No, not one who argues about which trilogy is best or whether the shows are good enough—I’ve just always loved the galaxy far, far away. It’s much bigger than the Skywalkers, and when it comes to the games, moving away from the iconic family has often proven to be for the better. For example, Star Wars: Galactic Racer is a sci-fi-loving racing fan’s dream, especially at a lower price than ever. It combines the adrenaline rush of the best racing games with roguelite mechanics that make each monumental race feel impactful. You play as Shade, a human racer who aims ",
-          "publishedAt": "2026-12-05T11:00:00.000Z",
+          "url": "https://www.gamespot.com/articles/mortal-kombat-next-game-could-go-in-four-very-different-directions/",
+          "summary": "NetherRealm Studios boss and Mortal Kombat co-creator Ed Boon has teased what's next for the fighting game franchise, shooting down rumors that the violent brawler could be rebooted again. In his initial post, Boon said the next Mortal Kombat will not be \" another reboot ,\" and in a follow-up, he added more clarification. \"Yikes! 2.1 million views and more speculation than clarity. My bad,\" Boon wrote online . \"For what it's worth, 'not another reboot' can mean a number of things.\" According to Boon, the next Mortal Kombat could continue the story of the current Mortal Kombat 1 timeline, retur",
+          "publishedAt": "2026-12-07T11:56:13.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "What are we all playing this weekend?",
+          "title": "Star Wars Galactic Racer's first major update, Speed Legends, adds two new podracers Sebulba merked in episode one and private multiplayer lobbies",
           "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-411",
-          "summary": "I&rsquo;m bringing WAWAPTW back to its roots: short intros. Here's the games we're playing. Read more",
-          "publishedAt": "2026-12-05T09:00:00.000Z",
+          "url": "https://www.rockpapershotgun.com/star-wars-galactic-racers-first-major-update-speed-legends-adds-two-new-podracers-sebulba-merked-in-episode-one-and-private-multiplayer-lobbies",
+          "summary": "It's first thing on a Monday morning and the first major Star Wars: Galactic Racer update is what's going scrib doon. Dubbed Speed Legends, the update adds two new playable podracers from that one race in the Phantom Menace, a bunch of new podracing scenarios, and private lobbies in multiplayer. Those three additions are all free, and there are also some extra craft from or inspired by the movies arriving as paid DLC. Read more",
+          "publishedAt": "2026-12-07T10:08:30.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "There’s A Fortune Teller In GTA 6 Who Knows All Your Secrets",
+          "title": "Co-op card game Arkham Horror is getting a digital edition that 'fully implements the award-winning tabletop game, card for card and ruling for ruling'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/",
+          "summary": "Yep, you can play it solo too.",
+          "publishedAt": "2026-12-07T01:41:42.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it or in it'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/",
+          "summary": "\"I know a lot of the complaints have been that 'Maybe they don't care about the game' but this team of people really take pride in and love the stuff they're making.\"",
+          "publishedAt": "2026-12-06T23:17:36.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Skarven is a Danish folkloric take on the turn of the millenium and Half-Life filled with nightmarish plant and giant, key-wielding horse men",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/skarven-is-a-danish-folkloric-take-on-the-turn-of-the-millenium-and-half-life-filled-with-nightmarish-plant-and-giant-key-wielding-horse-men",
+          "summary": "There is a borderline obsession with the idea of openness in games that I can occasionally find frustrating because the particularity of concentrated, linear design is something that really shouldn't be ignored. Don't get me wrong, I like having some options, I enjoy when a game decides to be a bit imsimy, I just also like having a notably curated experience. So, unsurprisingly, I'm quite fond of how Skarven is looking and sounding, a Half-Life inspired FPS set in an alternate Danish past filled with nasty plant beasties and an enticing mix of folklore and retro-futurism. Read more",
+          "publishedAt": "2026-12-06T22:58:30.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Who's Aller is a Y2K, furry take on the creature collector that takes an Into the Breach shaped hammer to Pokemon's turn-based combat",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/whos-aller-is-a-y2k-furry-take-on-the-creature-collector-that-takes-an-into-the-breach-shaped-hammer-to-pokemons-turn-based-combat",
+          "summary": "My number one rule when it comes to creature collectors is that I have to like the guys. Nothing else matters! Okay maybe the mechanics do a little bit, but they really are secondary to having guys that I actually want to spend time with. On a first look, Who's Aller might have some guys I could clown with, as well as some 2000s era, borderline Y2K vibes that I'm keen to see more of. Read more",
+          "publishedAt": "2026-12-06T21:27:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
+          "summary": "It's a weird time for enjoying games on the personal computer.",
+          "publishedAt": "2026-12-06T19:39:10.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "PlayerUnknown Productions are seemingly no more, having filed for bankruptcy mere months after ending development on Prologue: Go Wayback",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/playerunknown-productions-are-seemingly-no-more-having-filed-for-bankruptcy-mere-months-after-ending-development-on-prologue-go-wayback",
+          "summary": "Earlier this year, PlayerUnknown Productions, the studio behind Prologue: Go Wayback that was founded by PUBG creator Brendan \"PlayerUnknown\" Greene, laid off an unspecified amount of staff and confirmed that development was ending on the early access survival game. Now, apparently, the studio has filed for bankruptcy and seemingly shut down. Read more",
+          "publishedAt": "2026-12-06T18:53:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
+          "summary": "Neat.",
+          "publishedAt": "2026-12-06T18:27:58.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Forager: Kingdoms is an incremental city-building take on the survival idle original that has echoes of Farmville, of all games",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/forager-kingdoms-is-an-incremental-city-building-take-on-the-survival-idle-original-that-has-echoes-of-farmville-of-all-games",
+          "summary": "Whenever I see Forager I think, \"oh, the main guy from Fez jumped ship, did he?\" I'm being reductive here to be sure, especially because the former is a neat puzzler and the latter is a Zelda and Stardew Valley inspired idle game about wracking up resources to grow your base. And now the game is jumping from the second to the third dimension with Forager: Kingdoms, an incremental city-builder spinoff about doing much the same, only more from a god-like perspective. Read more",
+          "publishedAt": "2026-12-06T18:10:30.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "What's your go-to cosy gaming soundtrack for the winter months?",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/whats-your-go-to-cosy-gaming-soundtrack-for-the-winter-months/",
+          "summary": "The cold demands nostalgic videogame music.",
+          "publishedAt": "2026-12-06T18:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "My Favorite Part Of Marathon Is The Part I Used To Hate",
           "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-fortune-teller-psychic-rita-mystery/",
-          "summary": "Do you still remember Psycho Mantis from Metal Gear Solid? Although that game came out in 1998, the boss encounter against him remains memorable to this day. That's due to his surreal powers; he can predict your every move and even break the fourth wall by reading save files on your memory card.&nbsp; Grand Theft Auto 6 has a fortune teller or psychic NPC that’s somewhat similar. No, you won’t be fighting her as Jason or Lucia, but she does delve deeply into what you’ve experienced so far in the campaign. This includes mysteries and secrets that you’ve discovered so far. We’ve got the details ",
-          "publishedAt": "2026-12-05T01:02:32.000Z",
+          "url": "https://www.gamespot.com/articles/my-favorite-part-of-marathon-is-the-part-i-used-to-hate/",
+          "summary": "At this point, Bungie's Marathon will probably never become the next big thing like the studio that brought us Halo and Destiny probably hoped it would be, but when I look back at my favorite games of 2026, it stands out for several reasons.&nbsp; More than anything, its art direction is truly jaw-dropping.&nbsp; My colleague Diego Nicolás Argüello took the words right out of my mouth when he said he didn't know that \"video games could look like this .\" Though Control Resonant's visual highs are arguably the highest among 2026 games, Marathon earns a similar superlative: the most consistent an",
+          "publishedAt": "2026-12-06T17:30:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Crusader Kings 3's director admits to using AI to help write its latest DLC and concludes that the main problem is the writing was bad, not how it was written",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/crusader-kings-3s-director-admits-to-using-ai-to-help-write-its-latest-dlc-and-concludes-that-the-main-problem-is-the-writing-was-bad-not-how-it-was-written",
+          "summary": "You know what's really fun? Discovering a game has used genAI/LLMs in its development process! I lied, actually, it's miserable. In this particular case I'm talking about Crusader Kings 3 and, specifically, its most recent bit of DLC, Silk & Silver. Pop a quick glance over at the DLC's Steam page reviews you can find a litany of negative reviews levying accusations of it using AI for its writing. Accusations that the game's director, Alexander Oltner, has now confirmed to be true. Read more",
+          "publishedAt": "2026-12-06T17:00:20.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Andrew Hulshult, composer for Amid Evil, Dusk, and Doom, has almost 5,000 hours in Hunt: Showdown: 'I feel like I've corrupted most of the New Blood developers'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/andrew-hulshult-composer-for-amid-evil-dusk-and-doom-has-almost-5-000-hours-in-hunt-showdown-i-feel-like-ive-corrupted-most-of-the-new-blood-developers/",
+          "summary": "\"It just had this weird thing of: you get an experience every time you play a game, a story every time you play a game.\"",
+          "publishedAt": "2026-12-06T17:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Tar Trek is Subnautica 2's scariest chapter so far, but also its smartest",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/tar-trek-is-subnautica-2s-scariest-chapter-so-far-but-also-its-smartest/",
+          "summary": "If early access means well-designed updates like this, I'm all for it.",
+          "publishedAt": "2026-12-06T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Thief: The Dark Project Remastered benefited hugely from Nightdive's previous work on System Shock 2: 'Using the same team definitely made things quicker this time around'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/sim/thief-the-dark-project-remastered-benefited-hugely-from-nightdives-previous-work-on-system-shock-2-using-the-same-team-definitely-made-things-quicker-this-time-around/",
+          "summary": "\"We learned a lot about the fundamentals of the engine from System Shock 2.\"",
+          "publishedAt": "2026-12-06T15:04:07.000Z",
           "tag": "News",
           "_example": false
         }
@@ -281,7 +281,7 @@
     {
       "id": "review",
       "title": "Reviews",
-      "generatedAt": "2026-12-06T13:03:57.000Z",
+      "generatedAt": "2026-12-07T16:49:29.000Z",
       "items": [
         {
           "title": "Tanuki: Pon’s Summer review – an adorable raccoon mends the world, one parcel at a time",
@@ -351,13 +351,13 @@
     {
       "id": "preview",
       "title": "Previews",
-      "generatedAt": "2026-12-06T13:03:57.000Z",
+      "generatedAt": "2026-12-07T16:49:29.000Z",
       "items": []
     },
     {
       "id": "dev",
       "title": "Game Dev",
-      "generatedAt": "2026-12-06T13:03:57.000Z",
+      "generatedAt": "2026-12-07T16:49:29.000Z",
       "items": [
         {
           "title": "Developers using Godot Engine can now port to console without going through W4 Games",
@@ -482,15 +482,6 @@
           "url": "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century",
           "summary": "Despite active work and Tencent majority ownership, the studio filed for insolvency with German authorities.",
           "publishedAt": "2026-11-30T19:15:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Rockstar employees share thoughts on unsuccessful union recognition vote",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/rockstar-employees-vote-against-union-recognition-with-arguments-on-both-sides",
-          "summary": "Rockstar employees who voted “nay” on union recognition expressed frustration over IWGB statements about their employer.",
-          "publishedAt": "2026-11-30T16:55:06.000Z",
           "tag": "News",
           "_example": false
         }
