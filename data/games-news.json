@@ -1,278 +1,278 @@
 {
-  "generated": "2026-12-08T16:31:14.000Z",
+  "generated": "2026-12-09T19:00:00.000Z",
   "feeds": [
     {
       "id": "gaming",
       "title": "Gaming News",
-      "generatedAt": "2026-12-08T16:31:14.000Z",
+      "generatedAt": "2026-12-09T19:00:00.000Z",
       "items": [
         {
-          "title": "Things not expensive enough for you yet? Samsung has just the thing, with a reported 20% hike in DRAM prices – happy holidays, everyone",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/memory/things-not-expensive-enough-for-you-yet-samsung-has-just-the-thing-with-a-reported-20-percent-hike-in-dram-prices-happy-holidays-everyone/",
-          "summary": "Bah, humbug, and so on.",
-          "publishedAt": "2026-12-08T16:31:14.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Onimusha: Way of the Sword has sold 2 million copies within just 3 months, and the devs are astounded that 'so many of you are still playing'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/onimusha-way-of-the-sword-has-sold-2-million-copies-within-just-3-months-and-the-devs-are-astounded-that-so-many-of-you-are-still-playing/",
-          "summary": "Hopefully, we'll see some more wins this Thursday at The Game Awards.",
-          "publishedAt": "2026-12-08T16:05:05.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Halo Infinite Might Have Been A Failure, But At Least It Was Human",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/halo-infinite-might-have-been-a-failure-but-at-least-it-was-human/",
-          "summary": "Halo Infinite is celebrating its 5-year anniversary today, December 8, 2026. Below, we look at 343's swan song attempt to inject more emotion into Halo. When Halo Infinite begins, the war has already been lost. In an attempt to reboot the series at the beginning of our current console generation, 343 Industries had massive events of a theoretical Halo 6 occur off-screen. Humanity loses against The Banished, Cortana’s rogue state threatens the entire universe, and myriad other plot threads are swept under the rug never to be mentioned again.&nbsp; Master Chief wakes up six months after being am",
-          "publishedAt": "2026-12-08T16:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The War Thunder forums are soon to close, which I'm sure will definitely stop classified military documents being posted on the new Discord instead",
+          "title": "The makers of Monument Valley announce Hoot, an \"owl taxi service\" game set in magnificent French countryside, also feat. rat-burning",
           "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-war-thunder-forums-are-soon-to-close-which-im-sure-will-definitely-stop-classified-military-documents-being-posted-on-the-new-discord-instead",
-          "summary": "All funny things must come to an end, and after years of being the source of many a military document leak, the official War Thunder forums will soon be no more. In an announcement on the forum itself, community manager Stona_WT stated that \"now is the right time to move on\", clarifying that the forum will be switched to read-only on December 28th and deleted entirely on February 8th. Posts, comments, and messages will all be permanently removed. In place of the forum, Gaijin Entertainment will instead transfer War Thunder discussion to Discord. Read more",
-          "publishedAt": "2026-12-08T15:49:50.000Z",
+          "url": "https://www.rockpapershotgun.com/the-makers-of-monument-valley-announce-hoot-an-owl-taxi-service-game-set-in-magnificent-french-countryside-also-feat-rat-burning",
+          "summary": "It's a lovely day in the village, and you are a horrible owl. Although you don't mean to be horrible. You're just somewhat at the mercy of your own momentum, I think. Monument Valley developers Ustwo games have announced Hoot, a single player flight sim set in blissful French countryside, in which you run a strigine \"taxi service\" for woodland creatures. The trailer below puts me a little in mind of Aardman Animations' old Creature Comforts videos, but mostly, it reminds me of Pixar's Ratatouille , right down to the Tres Authentique voice-acting. Please watch! Read more",
+          "publishedAt": "2026-12-09T19:00:00.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Helldivers 2&#8217;s Latest Crisis Calls For Planetary Cannons And A Little Dune Flair",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/helldivers-2-latest-crisis-calls-for-planetary-cannons-and-a-little-dune-flair/",
-          "summary": "Things are looking dire in Helldivers 2 , as this week's Wings of Annihilation major update has brought the Automaton armies within striking distance of Super Earth. The planets of Vernen Wells, Bekvam III, and Marfark are under siege, primary population centers are taking heavy hits, and there are even reports of giant robot dogs running rampant through the streets. Fortunately, that's a problem that managed democracy and an overblown military budget can solve, because there's no kill like overkill in Helldivers 2. Currently, the Automaton armies have air superiority, with siege cruisers in l",
-          "publishedAt": "2026-12-08T15:48:20.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "How Long Is The New Fable? Dev Clarifies Comments About Length",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/how-long-is-the-new-fable-dev-clarifies-comments-about-length/",
-          "summary": "Forza Horizon developer Playground already stated that the main story in the new Fable should take about 15-20 hours to complete , and now the team has shed a little more light on what to expect in terms of how much time you may end up spending in the RPG. In a post on social media, the developer reiterated the main story length time , while also stating there is another 15-20 hours of side content for players. Beyond this, Playground said there are \"many other immersive gameplay elements\" in Fable that players can spend more time with. These elements include things like buying homes, becoming",
-          "publishedAt": "2026-12-08T15:34:38.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "This Left 4 Dead Spiritual Successor Might Be Back For More Blood",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/unexpected-sequel-inspired-by-left-4-dead-leaks-ahead-of-the-game-awards/",
-          "summary": "It appears Back 4 Blood --a spiritual successor of sorts to Left 4 Dead--is getting a sequel, as evidence for the unannounced game has arrived just before The Game Awards . A closed beta test for Back 4 Blood 2 appeared on SteamDB recently. Apparent artwork for the unannounced game has leaked as well, showing a group of soldiers descending from a helicopter into a mess of enemies. As for when Back 4 Blood 2 could be announced, if it is indeed real, that's anyone's guess. However, the timing here is notable given that The Game Awards are set to take place on December 10 with new game announceme",
-          "publishedAt": "2026-12-08T15:32:10.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Onimusha: Way Of The Sword Is One Of My Favorite Action Games Ever, And It’s Cheaper Than Ever",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/onimusha-way-of-the-sword-is-one-of-my-favorite-action-games-ever-and-its-cheaper-than-ever/",
-          "summary": "As someone who had no history with the series, I went into Onimusha: Way of the Sword with few expectations. Capcom’s been on a roll recently, so I had high hopes it would be equally brilliant, but for me it wasn’t like a new Resident Evil game or, whenever it may happen, Devil May Cry 6 (seriously, I’m waiting). However, it has quickly become one of my favorite action games of all time, and when it’s this cheap, you’d be foolish not to buy it. Despite being part of a series that last had a mainline entry two decades ago, it shouldn’t be any surprise that Capcom has made this for fans and newc",
-          "publishedAt": "2026-12-08T15:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Warframe's creative director is going to keep going sicko mode: 'Being decisive can sometimes be more important than making a perfect choice'",
+          "title": "Charles O'Rear, photographer who captured Windows XP's iconic 'Bliss' wallpaper, has died",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/third-person-shooter/warframes-creative-director-is-going-to-keep-going-sicko-mode-being-decisive-can-sometimes-be-more-important-than-making-a-perfect-choice/",
-          "summary": "As Warframe kicks off its new era, it's staying unapologetically weird.",
-          "publishedAt": "2026-12-08T15:00:00.000Z",
+          "url": "https://www.pcgamer.com/software/windows/charles-orear-photographer-who-captured-windows-xps-iconic-bliss-wallpaper-has-died/",
+          "summary": "\"Bliss\" is believed by some to be the most-viewed photograph of all time.",
+          "publishedAt": "2026-12-09T18:42:19.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "ANANTA &#8211; Official 8 Minute Gameplay Overview Trailer",
+          "title": "How To Get All Secret Romance Scenes In GTA 6",
           "source": "GameSpot",
-          "url": "https://www.gamespot.com/videos/ananta-official-8-minute-gameplay-overview-trailer/",
-          "summary": "You're about to embark on an epic adventure in Story Mode, with a variety of gameplay to discover. The cities of Nova and Lingyun are awaiting your arrival. ANANTA will launch globally on all platforms on January 15th, 2027.",
-          "publishedAt": "2026-12-08T14:50:29.000Z",
+          "url": "https://www.gamespot.com/articles/how-to-get-all-secret-romance-scenes-in-gta-6/",
+          "summary": "Throughout the story of Grand Theft Auto 6, Jason and Lucia will have several romantic scenes if you keep their relationship status at a high enough level. As long as the pair aren't considered \"broken up,\" you'll have the chance to engage in kissing and various other bedroom escapades . However, there are also some secret romance scenes between Jason and Lucia that can only be triggered by meeting certain requirements. We'll show you what those scenes are and how to see them in GTA 6 in the guide below. In This Article All secret Jason and Lucia romance scenes in GTA 6 &quot;Wanna head home?&",
+          "publishedAt": "2026-12-09T18:18:28.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Sonic The Hedgehog 4&#8217;s New Teaser Checks In On A Character You Might Have Forgotten About",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/sonic-the-hedgehog-4-trailer/",
-          "summary": "The first trailer for Sonic the Hedgehog 4 arrives on December 9, but before then, you can see a teaser below for what Dr. Robotnik's favorite syco- friend, Agent Stone, has been up to since his former employer was seemingly vaporized at the end of 2024's Sonic the Hedgehog 3. Even henchmen need steady work, and it looks like the final boss of gainful employment is none other than another video game movie alum, Nick Offerman--who doesn't bat an eyelid at anything, not even surprise teleportation beams. https://twitter.com/SonicMovie/status/2130301197357903918 Development on Sonic the Hedgehog ",
-          "publishedAt": "2026-12-08T14:35:53.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Ex-Blizzard CCO's studio shuts down after its first game's early access: 'We're clearly much better at making games than we are at marketing them'",
+          "title": "The Twin Peaks videogame is set in the '90s and it looks '90s as heck",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/ex-blizzard-ccos-studio-shuts-down-after-its-first-games-early-access-were-clearly-much-better-at-making-games-than-we-are-at-marketing-them/",
-          "summary": "\"The Arkheron servers will shut down on December 31.\"",
-          "publishedAt": "2026-12-08T14:35:39.000Z",
+          "url": "https://www.pcgamer.com/games/adventure/the-twin-peaks-videogame-is-set-in-the-90s-and-it-looks-90s-as-heck/",
+          "summary": "It is happening again.",
+          "publishedAt": "2026-12-09T17:56:40.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "You Can Unlock A Private Jet In GTA 6 And The Cops Won’t Even Mind",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-private-jet-cellerica-shamal-andy-missions/",
-          "summary": "More often than not, the moment you fly a plane in Grand Theft Auto 6 , you’ll earn wanted levels and have the cops and the air force right on your tail. However, there’s actually a way to own a private jet, one that repeatedly spawns so you can use it at your leisure. We’ve got all the details for you right in this guide, but be forewarned that there are a few minor spoilers . In This Article Cellerica and Andy Andy’s Cellerica mission list for Lucia How to make the Cellerica Shamal spawn in GTA 6 Where to find the Cellerica Shamal What makes the Cellerica Shamal good Cellerica and Andy To ge",
-          "publishedAt": "2026-12-08T14:26:05.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The Rhythm Of The Night Radio Song In GTA 6 Might Be Hiding More Secrets",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-rhythm-of-the-night-secrets-lyrics/",
-          "summary": "There are hundreds of tunes for you to listen to as you cruise around in Grand Theft Auto 6 . From Ariana Grande and Jennie to Metallica and Billy Idol, there's something to suit everyone’s taste in musical genres. Still, there’s one song that you might overlook, and it might hold the key to unlocking more of the game’s secrets. That song is none other than Rhythm of the Night, with lyrics that pertain to hidden roads, burning lighthouses, and cities beneath the ground. We have a few theories here, but be forewarned of spoilers , too. In This Article Rhythm of the Night and Circoloco Records R",
-          "publishedAt": "2026-12-08T14:25:51.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Square Enix Collective, the company's indie publishing arm that helped launch Powerwash Simulator, is relaunching for \"content originating beyond Japan\"",
+          "title": "Bethesda-sanctioned Fallout game about finding cats launches on Steam, unforgivably isn't called Fallout: Mew Vegas",
           "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/square-enix-collective-the-companys-indie-publishing-arm-that-helped-launch-powerwash-simulator-is-relaunching-for-content-originating-beyond-japan",
-          "summary": "After three years of dormancy, Square Enix are reviving their indie-focused international publishing arm, Square Enix Collective. Between 2013 and 2023, Square Enix Collective funded and published numerous projects, developed both inside and outside its native country. These efforts resulted in the launches of games like the visual novel Tokyo Dark , RPG/sim Moonlighter , the somewhat ill-fated Battalion 1944 , and its most well-known offering, FuturLab's Powerwash Simulator (a partnership which also resulted in the very cool Final Fantasy VII crossover ). It's been a while since the division'",
-          "publishedAt": "2026-12-08T14:19:40.000Z",
+          "url": "https://www.rockpapershotgun.com/bethesda-sanctioned-fallout-game-about-finding-cats-launches-on-steam-unforgivably-isnt-called-fallout-mew-vegas-1",
+          "summary": "A Bethesda-sanctioned Fallout spin-off game about finding cats hidden in various wasteland scenes has arrived on Steam, having been produced via a collaboration between the Microsoft-owned behemoth and feline-focused hidden-object adventure makers Devcats. It's called A Wasteland Full of Cats, and is about spotting rogue moggies nestled in the corners of various Fallout locations, from Megaton to New Vegas. Read more",
+          "publishedAt": "2026-12-09T17:30:00.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Aspyr's KOTOR remake purportedly shown in leaked screens and, yup, looks like KOTOR to me",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/aspyrs-kotor-remake-purportedly-shown-in-leaked-screens-and-yup-looks-like-kotor-to-me/",
-          "summary": "HK-47: check. Bastila: check.",
-          "publishedAt": "2026-12-08T14:08:42.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "We're finally getting a blind ability in Overwatch after a decade and some failed attempts: 'It felt right for this hero'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/were-finally-getting-a-blind-ability-in-overwatch-after-a-decade-and-some-failed-attempts-it-felt-right-for-this-hero/",
-          "summary": "This is going to get messy.",
-          "publishedAt": "2026-12-08T14:08:35.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Former Blizzard Executive’s New Game Arkheron Is Shutting Down After Just 35 Days",
+          "title": "Twin Peaks: The Game Is A Damn Fine Retro-Horror Announcement",
           "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/former-blizzard-executives-new-game-arkheron-is-shutting-down-after-just-35-days/",
-          "summary": "Arkheron , the isometric hero action PvP game from former Blizzard executive Rob Pardo and his team at Bonfire Studios, is shutting down after just 35 days. The developer itself, which previously raised $80 million, is closing up shop. For anyone just catching up, Arkheron is an isometric battle royale-style game where 15 teams of three fight to ascend a mysterious tower. GameSpot found its gameplay formula to be fun and compelling . In a blog post written by Pardo, he thanked the people who played and supported Arkheron since it launched into early access on November 27 for PC, PS5, and Xbox ",
-          "publishedAt": "2026-12-08T14:03:24.000Z",
+          "url": "https://www.gamespot.com/articles/twin-peaks-the-game-is-a-damn-fine-retro-horror-announcement/",
+          "summary": "The latest Day of the Devs showcase has been full of amazing-looking upcoming indie games, but perhaps none is more exciting than Twin Peaks: The Game. Yes, the influential horror series is finally getting a video game adaptation beyond a gimmicky VR experience . Twin Peaks: The Game is developed by Observer Interactive, published by PM Studios, and approved by David Lynch's estate and Paramount. There's no word or confirmation of approval from Mark Frost, Twin Peak's other co-creator. It's set in the 25-year gap between the show's second and third seasons, following a trapped Dale Cooper as h",
+          "publishedAt": "2026-12-09T17:18:19.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "My Boyfriend Is Playing GTA 6 Wrong, And It&#8217;s Making Me Want To Commit Real Crimes",
+          "title": "A Longtime Mass Effect Fan Is Now Writing Amazon’s TV Adaptation",
           "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/my-boyfriend-is-playing-gta-6-wrong-and-its-making-me-want-to-commit-real-crimes/",
-          "summary": "Watching my boyfriend play Grand Theft Auto 6 has been one of the most stressful experiences of my life. It's not because he's bad at it, although the number of cars he's turned into mangled piles of scrap metal is difficult to justify. My problem is that he doesn't understand how much of Leonida he's missing out on. He has no chill whatsoever. Every situation is approached with maximum violence in mind. There's no such thing as a calm robbery--he storms in, weapons aimed, dead shopkeepers left and right, alarms blaring, and a three-star police chase follows shortly thereafter. There are no sc",
-          "publishedAt": "2026-12-08T13:21:35.000Z",
+          "url": "https://www.gamespot.com/articles/a-longtime-mass-effect-fan-is-now-writing-amazons-tv-adaptation/",
+          "summary": "A Mass Effect TV series is in development at Prime Video, and we’ve learned another detail. According to Variety , Greg Rucka, a comic book veteran known for his work on Superman, Batman, and Wonder Woman, and the writer of the movie The Old Guard, is currently working on the Mass Effect show. Rucka has been campaigning to work on Mass Effect for a long time, and passionately. In 2013, Rucka told Kotaku , \"I'd cut a throat to get into the Mass Effect and Dragon Age universes, frankly.\" A Mass Effect TV show is now in the works. Mass Effect isn't Rucka's only video game project, as he's also on",
+          "publishedAt": "2026-12-09T17:16:07.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "GTA 6&#8217;s New Update Fixes Several Mission-Breaking Bugs And Other Issues",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-new-update-fixes-several-mission-breaking-bugs-and-other-issues/",
-          "summary": "As impressive as GTA 6 is out of the box, an open-world game this size isn't without a few glitches. Since launch, developer Rockstar Games has issued several major updates, and today's GTA 6 patch targets issues affecting missions and general gameplay. Chapter 3's The Cartel Heist had a bug that caused explosive bags to go missing from the van if you died during the mission, but that issue has now been resolved. Another problem addressed is the Fully Catered mission, as completing it could cause a game crash. An issue in the Power Play mission that prevented players from photographing the obj",
-          "publishedAt": "2026-12-08T13:09:57.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "5 Years Later, Halo Infinite&#8217;s Unfulfilled Potential Is Even Sadder",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/5-years-later-halo-infinites-unfulfilled-potential-is-even-sadder/",
-          "summary": "Halo Infinite is celebrating its 5-year anniversary today, December 8, 2026. Below, we reflect on how its shortcomings presaged the tumultuous Xbox generation. When it was first announced, Halo Infinite was supposed to launch alongside Xbox’s next-gen console and shepherd the franchise into an era of live-service gaming. What we received launched in pieces a year after the Xbox Series X|S’s launch and failed to ship multiple promised features in a timely fashion. It was the only title ever made on the Slipspace Engine, and now Halo is under the stewardship of an entirely different studio . As ",
-          "publishedAt": "2026-12-08T13:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Helldivers 2's Wings of Annihilation major update launches an Automaton armada assault with new missions, enemies and embiggened megacities",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/helldivers-2s-wings-of-annihilation-major-update-launches-an-automaton-armada-assault-with-new-missions-enemies-and-embiggened-megacities",
-          "summary": "A new major update has kicked Helldivers 2 's galactic war into high gear again, this time by unleashing waves of Automaton ships in a fresh robo-offensive. The bots have new enemies among them and ships you'll have to take out in new missions set in megacities, which've been made bigger and more destructible than the shooter 's urban areas used to be. Read more",
-          "publishedAt": "2026-12-08T13:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Linus Torvalds' one-line Linux Wi-Fi driver fix means 'wireless no longer needs a manual restart when the firmware goes tits up'",
+          "title": "You use this 3D-printed mouse with your foot, and I know it's for people with mobility issues but I really wanna try this in Counter-Strike",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/networking/linus-torvalds-one-line-linux-wi-fi-driver-fix-means-wireless-no-longer-needs-a-manual-restart-when-the-firmware-goes-tits-up/",
-          "summary": "If your Linux laptop's Wi-Fi keeps falling over, we may have a fix.",
-          "publishedAt": "2026-12-08T12:45:36.000Z",
+          "url": "https://www.pcgamer.com/hardware/gaming-mice/you-use-this-3d-printed-mouse-with-your-foot-and-i-know-its-for-people-with-mobility-issues-but-i-really-wanna-try-this-in-counter-strike/",
+          "summary": "It's called the FreeStep.",
+          "publishedAt": "2026-12-09T17:14:17.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Portal 2 and other multiplayer Source 1 games affected by remote code execution exploit, with Portal 2's co-op disabled entirely for now",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/portal-2-and-other-multiplayer-source-1-games-affected-by-remote-code-execution-exploit-with-portal-2s-co-op-disabled-entirely-for-now",
-          "summary": "It seems there'll be no routine testing done by Atlas or P-body for the time being, as Portal 2 's co-op matchmaking has been disabled by Valve in an yesterday's sudden update . The patch notes list the reasoning as being for \"Security fixes and improvements\", but offers scant detail otherwise. The actual cause appears to be a vulnerability to remote code execution exploits, which have been reported by players in the past few days, and can allow malware to be distributed by bad actors via online services. As a full fix seems to have not been found yet, Valve has taken the easier option to simp",
-          "publishedAt": "2026-12-08T12:35:20.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "A PSU brand has reportedly been fined by the Chinese government for faking power efficiency certificates",
+          "title": "Battle Net has collected the last 30 years of your stats, which is how I found out I've pushed the payload in Overwatch 181,923 meters, the equivalent of 20.6 Mount Everests",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/power-supplies/a-psu-brand-has-reportedly-been-fined-by-the-chinese-government-for-faking-power-efficiency-certificates/",
-          "summary": "Turns out you can save a lot of money by just not getting certificates.",
-          "publishedAt": "2026-12-08T12:34:05.000Z",
+          "url": "https://www.pcgamer.com/games/fps/battle-net-has-collected-the-last-30-years-of-your-stats-which-is-how-i-found-out-ive-pushed-the-payload-in-overwatch-181-923-meters-the-equivalent-of-20-6-mount-everests/",
+          "summary": "My name's Sisyphus, and this is my boulder.",
+          "publishedAt": "2026-12-09T17:08:51.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Ananta&#8217;s New Trailer Is Full Of Kung Fu, Bunny Girls, And Questionable Career Choices",
+          "title": "This Arcade Snowboarder Is Like The Lost Lovechild Child Of SSX And Jet Set Radio",
           "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/ananta-new-trailer-is-full-of-kung-fu-bunny-girls-and-questionable-career-choices/",
-          "summary": "Any open-world game following in the wake of GTA 6 will have a high bar to clear, but Ananta has a few things going for it: anime-inspired weirdness , a story about weaponizing influencer culture to uphold the law, and it's a free-to-play title. A new trailer has gone live, showcasing more of Ananta's bizarre world, bunny girl sidekicks, and the martial arts you'll need to keep the streets safe. Check it out in the video embedded below. https://www.youtube.com/watch?v=0o2RxCYn2OQ Spread across two cities, Ananta tasks players with assembling a crew of peacekeepers to uphold the law. The new ga",
-          "publishedAt": "2026-12-08T12:05:54.000Z",
+          "url": "https://www.gamespot.com/articles/this-arcade-snowboarder-is-like-the-lost-lovechild-child-of-ssx-and-jet-set-radio/",
+          "summary": "As someone whose formative years were the early 2000s, Hyperyuki: Snowboard Syndicate hits my nostalgia with laser-targeted precision. That's not just because this arcade snowboarder is a tribute to SSX, arguably the genre's peak and before EA lost the plot with its more realistic 2012 reboot that ultimately put the series on ice. It's also because developer Wabisabi Games has taken inspiration from another countercultural cult classic, Jet Set Radio. Let's be real. Snow isn't the most visually interesting thing in the world, but in giving the world of Hyperyuki: Snowboard Syndicate a super-st",
+          "publishedAt": "2026-12-09T17:06:39.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Forza Horizon 6 kept up the series' relentless presence in the racing game podium places this year, despite some seriously swift competition",
+          "title": "Monument Valley Studio&#8217;s Next Game Is Literally A Hoot",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/monument-valley-studios-next-game-is-literally-a-hoot/",
+          "summary": "Monument Valley studio Ustwo Games revealed its next title to kick off Day of the Devs, and it's very different from its previous work. Hoot puts players in control of an owl and lets them fly around and cause chaos in the French countryside. In Hoot, you complete a lot of odd jobs as an owl, usually carrying different objects (and sometimes other animals) from one location to another. The game looks like it has a cheeky sense of humor, as you'll have to do things like drop a rat who set their tail on fire into water or throw bottles on humans. https://www.youtube.com/watch?v=L_meCCwi8bM Senio",
+          "publishedAt": "2026-12-09T17:06:24.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "A new free Wartales update brings horse breeding to the mercenary tactics game, alongside a fresh bit of DLC filled with knights and rebellion",
           "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/forza-horizon-6-kept-up-the-series-relentless-presence-in-the-racing-game-podium-places-this-year-despite-some-seriously-swift-competition",
-          "summary": "As one door opens, another slams shut. In this case it&rsquo;s the driver&rsquo;s side door of a 2022 Acura NSX Type S, and you&rsquo;ve just entombed yourself in this low-slung sliver of roaring metal with the understanding that you&rsquo;re about to pitch it down the side of a mountain, in a race, for the amusement of a baying crowd. You look to your left for a glimpse of your opponent. It&rsquo;s a Gundam. It's Forza Horizon 6 ! Read more",
-          "publishedAt": "2026-12-08T12:01:00.000Z",
+          "url": "https://www.rockpapershotgun.com/a-new-free-wartales-update-brings-horse-breeding-to-the-mercenary-tactics-game-alongside-a-fresh-bit-of-dlc-filled-with-knights-and-rebellion",
+          "summary": "Here ye, here ye! There is a new update and expansion for Wartales ! Alright, sorry, I'll stop shouting now. It's been over three years since the tactical, medieval mercenary RPG launched, and with that has come a number of updates and bits of DLC. Today marks the latest edition to that lineup, bringing with it a free update that's all about horse coitus and Knights of Fardensa, a piece of DLC with a new region, story, and knights to play around with. Read more",
+          "publishedAt": "2026-12-09T17:02:00.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Blizzard will need to reset everyone's WoW UI after Midnight's latest update, which deleted macros, keybindings, and more for some players",
+          "title": "PlayStation Plus Game Catalog Adds GOTY Winner Astro Bot In December",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/playstation-plus-game-catalog-games-for-december-2026/",
+          "summary": "The final batch of games for the PlayStation Plus Game Catalog in 2026 has been revealed, and this month, PS Plus Essential and Premium subscribers can grab nine games in total. These will be available starting December 15, but in the US and the UK, several of these games will be out a little later on December 22. The headline act is Astro Bot , one of the best games of 2024. Team Asobi's delightful platformer was a charming adventure that celebrated 30 years of PlayStation history, winning numerous GOTY prizes . It's delightful, challenging platforming fun, and it's the perfect game to wind d",
+          "publishedAt": "2026-12-09T16:37:25.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Europa Universalis 5's game director says he's trying to save jobs with AI as more Paradox devs defend using Claude: 'Don't f*cking call this corporate greed'",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/blizzard-will-need-to-reset-everyones-wow-ui-after-midnights-latest-update-which-deleted-macros-keybindings-and-more-for-some-players/",
-          "summary": "UIs will be reset to their December 1 state.",
-          "publishedAt": "2026-12-08T11:41:53.000Z",
+          "url": "https://www.pcgamer.com/games/strategy/europa-universalis-5s-game-director-says-hes-trying-to-save-jobs-with-ai-as-more-paradox-devs-defend-using-claude-dont-f-cking-call-this-corporate-greed/",
+          "summary": "Paradox's EU5, CK3, Stellaris, Victoria, Afterworld and Age of Wonders teams are all using AI now.",
+          "publishedAt": "2026-12-09T16:37:11.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Marvel's Iron Man Steam page reportedly sees EA disclosure that \"generative AI may have been used\" fly in, out, and back again like Tony Stark with a broken sat-nav",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/marvels-iron-man-steam-page-reportedly-sees-ea-disclosure-that-generative-ai-may-have-been-used-fly-in-out-and-back-again-like-tony-stark-with-a-broken-sat-nav",
-          "summary": "A boilerplate disclosure that \"generative AI may have been used\" in the making of Motive Studio's Iron Man game has reportedly flown off its Steam page only to return unchanged. The disclosure, which is vague to the point of near uselessness, looks to be one publishers EA have wheeled out for a number of their games on the storefront. Read more",
-          "publishedAt": "2026-12-08T11:26:50.000Z",
+          "title": "5 years, 10 months, and over 700 documents later, a lawsuit against Valve will finally be going to court for a jury trial",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/5-years-10-months-and-over-700-documents-later-a-lawsuit-against-valve-will-finally-be-going-to-court-for-a-jury-trial/",
+          "summary": "A snail's pace.",
+          "publishedAt": "2026-12-09T16:37:02.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "\"Making games is incredibly hard\": Fortnight-old arena brawler Arkheron to shut down by end of year as Bonfire Studios implodes",
+          "title": "Google Reveals Top Trending Games Of 2026, And You Can Guess What Was No. 1",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/google-reveals-top-trending-games-of-2026-and-you-can-guess-what-was-no-1/",
+          "summary": "As it does each year, Google has published its \"Year in Search\" report for 2026, revealing, among other things, the top \"trending\" searches for the year across a variety of categories, including video games. Unsurprisingly, Rockstar's GTA 6 was the No. 1 overall top trending game search for 2026 globally. It was No. 7 in 2025. The rest of the top five for 2026 included Pokemon Pokopia, Forza Horizon 6, The Legend of Zelda: Ocarina of Time, and Resident Evil Requiem. You can see the full top 10 list below. https://www.youtube.com/watch?v=iBSXzLx78f4 The Year in Search results do not measure by ",
+          "publishedAt": "2026-12-09T16:26:11.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "GTA 6 Players Keep Ignoring All These Free Sticky Bombs",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-players-keep-ignoring-all-these-free-sticky-bombs/",
+          "summary": "Out of all the money-making methods in Grand Theft Auto 6, robbing banks and stores are easily the most profitable and worthwhile. You can walk away with nearly $200K in some instances, but even on the low side, you're still making a quick $20K per robbery. While some robberies require stealth, others can be done as loudly as possible with guns and sticky bombs. You'll always have a gun on Jason and Lucia for such occasions, but the same can't be said for sticky bombs. These are explosives you can attach to safes, allowing you to enter them without a code, but they're difficult to come by if y",
+          "publishedAt": "2026-12-09T16:08:38.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Gliding Man Is One Of GTA 6’s Biggest Mysteries, And No One’s Solved It Yet",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-gliding-man-firewatch-towers-lummox-county/",
+          "summary": "The state of Leonida in Grand Theft Auto 6 might as well be one big puzzle box. There are dark conspiracies and hidden secrets in every locale. From satanic rituals and ghostly apparitions to underwater facilities and alien abductions, you’ll likely find yourself shocked by how these encounters are intricately interwoven with the sandbox gameplay. And yet there’s one particular mystery that’s yet to be solved. It involves someone known simply as The Gliding Man, who seems to be connected to the disturbances in the firewatch towers of Mount Kalaga. In This Article Lummox County: The Firewatch T",
+          "publishedAt": "2026-12-09T16:08:02.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Fallout: A Wasteland Full of Cats &#8211; Official Launch Trailer",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/videos/fallout-a-wasteland-full-of-cats-official-launch-trailer/",
+          "summary": "Bethesda And Devcats are putting a feline spin on Fallout with this cute seek-and-find game.",
+          "publishedAt": "2026-12-09T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Fallout Pets Announcement Video",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/videos/fallout-pets-announcement-video/",
+          "summary": "Bethesda is teaming up with Dallas Pets Alive nd Devcats to bring a feline spin on Fallout to multiple games.",
+          "publishedAt": "2026-12-09T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "A Wasteland Full Of Cats Puts A Feline Spin On Fallout",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/a-wasteland-full-of-cats-puts-a-feline-spin-on-fallout/",
+          "summary": "Last week, Bethesda announced World Pets for Fallout 76, which expands C.A.M.P. Pets and allows them to travel the world with you. This week, the studio is continuing to celebrate pets with A Wasteland Full Of Cats, a cozy find-and-seek game which tasks players to find some feline friends in a few of Fallout's iconic locations. To further sweeten the deal, Bethesda has pledged to donate all net revenue proceeds--about $1.50 per game sale and $0.50 per soundtrack sale--to Dallas Pets Alive , a Texas-based nonprofit organization which aims to provide the \"resources, education, and programs neede",
+          "publishedAt": "2026-12-09T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Surprise! Fallout's cat-themed hidden object spin-off is out today as part of a larger celebration of pets in Fallout",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fallout/surprise-fallouts-cat-themed-hidden-object-spin-off-is-out-today-as-part-of-a-larger-celebration-of-pets-in-fallout/",
+          "summary": "A Wasteland Full of Cats is here.",
+          "publishedAt": "2026-12-09T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The House Before review: a cyborg mansion of rotten videogame designs, desperate to transcend itself",
           "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/making-games-is-incredibly-hard-fortnight-old-arena-brawler-arkheron-to-shut-down-by-end-of-year-as-bonfire-studios-implodes",
-          "summary": "Arkheron , Bonfire Studio's debut isometric battle royale that launched into early access just two weeks ago, will be shutting down on December 31st, as announced in a blog post by the team. The death of Arkheron also heralds the end of Bonfire itself as, to put it simply, the studio is out of money. Founder (and former Blizzard chief creative officer) Rob Pardo states that \"our Early Access launch fell well short of the player population and revenue we needed to sustain Arkheron and Bonfire Studios. We've reached the end of our funding and exhausted our options to keep the game and team toget",
-          "publishedAt": "2026-12-08T10:44:20.000Z",
+          "url": "https://www.rockpapershotgun.com/the-house-before-review-a-cyborg-mansion-of-rotten-videogame-designs-desperate-to-transcend-itself",
+          "summary": "Yesterday I drilled into an egg and hatched out a Scrotum dedicated to denouncing traitors, which immediately denounced me. The organ came to life with a shriek of resentment. It saw no reason to be. I sealed its anguished static inside a silly plastic face, comfortingly reminiscent of toys and videogames from the 1990s - all edgeless and unctious, Fisher Price pinks and purples. Why did I spawn poor Scrotum? Because I exist to create. And also, because Heart told me to. Heart: the only organ in my body who seems to have a clear agenda, urging my infant architectural sentience to produce and p",
+          "publishedAt": "2026-12-09T15:59:10.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Pornhub’s Top 10 Most-Searched Video Game Characters Of 2026 Includes GTA 6&#8217;s Lucia But Not Jason",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/pornhubs-top-10-most-searched-video-game-characters-of-2026-includes-gta-6s-lucia-but-not-jason/",
+          "summary": "It's the end of the year, and the adult website Pornhub has released its top 10 list for most-searched video game characters. Despite GTA 6 launching late in the year, one of the game's main characters, Lucia, landed at No. 5. The top-searched gaming character? As relayed by IGN , that was Lara Croft from Tomb Raider, with the other most highly sought-out being Tifa Lockhart from Final Fantasy, Ada Wong from Resident Evil, and Chun-Li from Street Fighter. Lucia in GTA 6. Other characters that made the top 10 list include Lady Dimitrescu, 2B, D.Va, Leon Kennedy, and Widowmaker. GTA 6's other ma",
+          "publishedAt": "2026-12-09T15:54:31.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "GTA 6&#8217;s Stephen Root Reflects On Being In The Biggest Game Ever And Working On It For Three Years",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6s-stephen-root-reflects-on-being-in-the-biggest-game-ever-and-working-on-it-for-three-years/",
+          "summary": "Veteran actor Stephen Root plays the drug-runner Brian Heder in GTA 6 . He's a major supporting character, and Root's performance drew praise from critics and fans. Root, who won his first Emmy for his role on Widow's Bay, has now reflected on appearing in what many are saying is the biggest game of all time. Appearing on The Daily Show , Root said, \"As big as Widow's Bay got, which is kind of a watercooler show, this GTA 6 is a worldwide phenomenon. I was thrilled to do it.\" https://www.youtube.com/watch?v=CFy1IkjqCis Root, whose acting credits also include Dodgeball, Office Space, Finding Ne",
+          "publishedAt": "2026-12-09T15:12:52.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "'It's almost more art than science at this point': After 10 years Overwatch is still bringing us new hero abilities thanks to Team 4's huge backlog of ideas",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/its-almost-more-art-than-science-at-this-point-after-10-years-overwatch-is-still-bringing-us-new-hero-abilities-thanks-to-team-4s-huge-backlog-of-ideas/",
+          "summary": "\"Kenny, let us do a flamethrower.\"",
+          "publishedAt": "2026-12-09T15:08:41.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "GTA 6 Has Plenty Of Crap Going On, But You Can&#8217;t Actually Take One",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-has-plenty-of-crap-going-on-but-you-cant-actually-take-one/",
+          "summary": "Grand Theft Auto 6 continues Rockstar's efforts to make immersive sandboxes with a realistic edge, but only to a point, as the game's protagonists have bladders--and bowels--of steel. While GTA 6 lets you work out, wash up, and get down at clubs, don't expect to spend a few minutes answering nature's call. There's a good reason you can't sit on the porcelain throne: Rockstar explained to The Washington Post that such activities added nothing to the game. With every action in GTA 6 gamified--like gaining focus from smoking cigarettes or increasing your stamina by running regularly--taking a pit",
+          "publishedAt": "2026-12-09T15:03:52.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Injustice 3 seemingly leaked by screens of Batman, Batwoman and Superman having a dust-up",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/injustice-3-seemingly-leaked-by-screens-of-batman-batwoman-and-superman-having-a-dust-up",
+          "summary": "Do you think Geoff Keighley gives himself a lashing anytime something gets leaked ahead of The Game Awards. Depending on how much he cares about fighting games, he'll have to tonight, as some screenshots for the long rumoured Injustice 3 have seemingly leaked ahead of a probable Geoffies reveal later this week. Read more",
+          "publishedAt": "2026-12-09T13:30:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Anthropic shuts AI cybersecurity barn door, horses still missing",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/ai/anthropic-shuts-ai-cybersecurity-barn-door-horses-still-missing/",
+          "summary": "We're helping to plug a gap, says gap-widener.",
+          "publishedAt": "2026-12-09T13:11:03.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Forza Horizon 6 gets some competition, as Assetto Corsa Evo finally debuts its free roam mode that'll let you blast through sleepy German villages",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/forza-horizon-6-gets-some-competition-as-assetto-corsa-evo-finally-debuts-its-free-roam-mode-thatll-let-you-blast-through-sleepy-german-villages",
+          "summary": "It's been a while since I wrote about early access sim racer Assetto Corsa Evo, younger early access sibling to the uber popular and highly moddable Steam mainstay which pretty much allows you to race any car on any track in the world. I'm writing about it today though, as developers Kunos Simulazioni have finally rolled out the free roam mode which has long been one of the most exciting things planned to help set Evo apart from its predecessor. The mode opens up a bunch of slavishly recreated roads in the German Eifel region, allowing you to take your car for a spin beyond the barriers of the",
+          "publishedAt": "2026-12-09T13:00:00.000Z",
           "tag": "News",
           "_example": false
         }
@@ -281,7 +281,7 @@
     {
       "id": "review",
       "title": "Reviews",
-      "generatedAt": "2026-12-08T16:31:14.000Z",
+      "generatedAt": "2026-12-09T19:00:00.000Z",
       "items": [
         {
           "title": "Tanuki: Pon’s Summer review – an adorable raccoon mends the world, one parcel at a time",
@@ -351,14 +351,59 @@
     {
       "id": "preview",
       "title": "Previews",
-      "generatedAt": "2026-12-08T16:31:14.000Z",
+      "generatedAt": "2026-12-09T19:00:00.000Z",
       "items": []
     },
     {
       "id": "dev",
       "title": "Game Dev",
-      "generatedAt": "2026-12-08T16:31:14.000Z",
+      "generatedAt": "2026-12-09T19:00:00.000Z",
       "items": [
+        {
+          "title": "Report: Saudi Private Investment Fund seeks to merge Electronic Arts with Savvy Games Group",
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/report-saudi-private-investment-fund-seeks-to-merge-electronic-arts-with-savvy-games-group",
+          "summary": "The new deal would reportedly merge both companies under one banner under familiar leadership.",
+          "publishedAt": "2026-12-09T18:41:15.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Obituary: LucasArts veteran Hal Barwood has passed away at 86",
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/design/obituary-lucasarts-veteran-hal-barwood-has-passed-away-at-86",
+          "summary": "A legendary filmmaker that took his wealth of knowledge to make enduring video game classics at LucasArts and as a consultant, Barwood has passed away.",
+          "publishedAt": "2026-12-09T15:29:36.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Biddy Blas rides high in Grand Theft Auto VI-heavy BAFTA nominations",
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/biddy-blas-rides-high-in-grand-theft-auto-vi-heavy-bafta-nominations",
+          "summary": "&quot;Skrib doon,&quot; indeed.",
+          "publishedAt": "2026-12-08T21:42:35.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Camouflaj rises from the ashes after near-shutdown at Meta",
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/extended-reality/camouflaj-rises-from-the-ashes-after-near-shutdown-at-meta",
+          "summary": "'I just felt like we had unfinished business.'",
+          "publishedAt": "2026-12-08T19:25:48.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Ubisoft developers sneak anti-AI message into new Rayman title",
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/pc/ubisoft-developers-sneak-anti-ai-message-into-new-rayman-title",
+          "summary": "Rayman Legends: Retold features a hidden code to activate some lines of text that protest the use of AI in games over human developers.",
+          "publishedAt": "2026-12-08T19:16:10.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "Blizzard vet Rob Pardo's studio announces shutdown eleven days after game launch",
           "source": "Game Developer",
@@ -437,42 +482,6 @@
           "url": "https://www.gamedeveloper.com/business/state-of-decay-3-links-up-with-star-wars-galactic-racer-publisher-secret-mode",
           "summary": "State of Decay 3, the former Xbox Game Studios title, will now be published by Secret Mode with an Early Access launch in March.",
           "publishedAt": "2026-12-02T19:13:27.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "MindsEye developer Build a Rocket Boy reportedly suing YouTuber for alleged sabotage",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/pc/mindseye-developer-build-a-rocket-boy-reportedly-suing-youtuber-for-alleged-sabotage",
-          "summary": "Update: Build a Rocket Boy silently removes MindsEye content targeting YouTuber the studio is suing.",
-          "publishedAt": "2026-12-02T17:07:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Report: Xbox is close to finalizing a sale of Arkane Lyon",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/report-a-mysterious-buyer-is-set-to-acquire-arkane-lyon-from-xbox",
-          "summary": "A report indicates that the deal will allow Arkane to finish Marvel's Blade, which will ship day one on Xbox Game Pass.",
-          "publishedAt": "2026-12-01T21:13:48.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Blizzard establishes a team dedicated to managing older titles",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/production/blizzard-establishes-a-team-dedicated-to-managing-older-titles",
-          "summary": "As the company moves forward, it is casting an eye to its past with a dedicated team to oversee older titles.",
-          "publishedAt": "2026-12-01T20:15:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Grand Theft Auto VI soundtrack hits number one on the Billboard top 100, a game industry first",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/audio/grand-theft-auto-vi-the-album-debuts-at-number-one-on-the-billboard-top-200-the-first-video-game-soundtrack-to-ever-do-so",
-          "summary": "Full of new songs from popular artists, the soundtrack achieves something no other video game album before has done.",
-          "publishedAt": "2026-12-01T18:31:00.000Z",
           "tag": "News",
           "_example": false
         }
