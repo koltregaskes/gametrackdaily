@@ -31,7 +31,7 @@ function event(overrides = {}) {
 }
 
 function review(overrides = {}) {
-  return { feed: 'review', t: 'Source review', src: 'Original outlet', url: 'https://example.org/review', platforms: ['pc'], score: null, ...overrides };
+  return { feed: 'review', t: 'Source review', src: 'Original outlet', publishedAt: '2026-11-14T12:00:00Z', url: 'https://example.org/review', platforms: ['pc'], score: null, ...overrides };
 }
 
 test('missing, date-only and invalid event times stay pending in every event surface', () => {
@@ -146,7 +146,15 @@ test('real local manifests retain their own timestamps and missing event times t
   const stale = app(Date.parse(calendar.updatedAt) + 72 * 3600000 + 1);
   assert.ok(stale.renderReleases(loaded).includes('may be out of date'));
   const december = app(Date.parse('2026-12-15T12:00:00Z'));
-  assert.match(december.renderEvents(loaded), /No upcoming events listed/);
-  assert.match(a.renderReviews(loaded), /Unscored coverage/);
+  assert.match(december.renderEvents(loaded), /GDC Festival of Gaming 2027/);
+  assert.doesNotMatch(december.renderReviews(loaded), /More reviews|Previews &amp; first-looks|Previews & first-looks/);
   assert.doesNotMatch(a.renderReviews(loaded), /score-stamp/);
+});
+
+test('current UK month and UK time use the local date across the UTC boundary', () => {
+  const a = app(Date.parse('2026-06-30T23:30:00Z'));
+  assert.match(a.renderReleases(data()), /data-current-month[\s\S]+July 2026/);
+  const [timed] = a.normaliseEvents({events: [event({date: '2026-06-30', startAt: '2026-06-30T23:45:00Z'})]});
+  assert.equal(timed.date, '2026-07-01');
+  assert.match(a.eventCard(timed), /1 Jul 2026, 00:45 UK time/);
 });

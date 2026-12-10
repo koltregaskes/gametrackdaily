@@ -19,3 +19,5 @@ GameTrackDaily is the public games watch desk for tracked releases, events, cura
 - V1 includes static public manifests and some clearly marked provisional/example rows.
 - Do not describe releases, events, or news as live unless the row has an official source and current timestamp.
 - Use source links on release or news cards before repeating claims.
+
+- [About](https://koltregaskes.github.io/gametrackdaily/about.html): scope, data sources and contact.

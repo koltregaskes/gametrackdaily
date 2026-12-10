@@ -37,6 +37,8 @@ jobs:
           node scripts/seo.mjs --check
 
       - run: npm run build
+        env:
+          GAMETRACKDAILY_GOATCOUNTER: ${{ vars.GAMETRACKDAILY_GOATCOUNTER }}
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
