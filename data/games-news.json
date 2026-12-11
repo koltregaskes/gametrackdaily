@@ -1,278 +1,278 @@
 {
-  "generated": "2026-12-10T20:03:24.000Z",
+  "generated": "2026-12-11T21:36:31.000Z",
   "feeds": [
     {
       "id": "gaming",
       "title": "Gaming News",
-      "generatedAt": "2026-12-10T20:03:24.000Z",
+      "generatedAt": "2026-12-11T21:36:31.000Z",
       "items": [
         {
-          "title": "Ruh-Roh! The Scooby-Doo Crew Can Now Be Brutally Slain In Dead By Daylight",
+          "title": "How To Solve The Strength of The Sea Riddle In Hollow Knight Silksong Sea of Sorrow",
           "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/ruh-roh-the-scooby-doo-crew-can-now-be-brutally-slain-in-dead-by-daylight/",
-          "summary": "Here's a conundrum that even the Mystery Inc. gang might struggle to solve: What did it take for Behaviour to convince Warner Brothers to let it bring the iconic Scooby-Doo characters into its violent world of Dead by Daylight?&nbsp; The Scooby-Doo cosmetic collection is now available in DBD after some teases earlier this year. It brings five new outfits to the game, each adding a new style option for existing DBD characters.&nbsp; Felix Richter morphs into Fred, Kate Denson slips into Daphne's iconic purple garb, Mikaela Reid dons Velma's glasses and turtleneck, Renato Lyra puts the high in \"",
-          "publishedAt": "2026-12-10T19:58:07.000Z",
+          "url": "https://www.gamespot.com/articles/how-to-solve-the-strength-of-the-sea-riddle-in-hollow-knight-silksong-sea-of-sorrow/",
+          "summary": "The start of your Hollow Knight Silksong Sea of Sorrow journey requires a fair amount of island hopping. From your initial exploration of Pharloom Bay, out to sea towards Twin Isles and beyond, each isle bears some clue as to how Hornet’s journey can be progressed. Eventually, you’ll arrive on Sharpshoal Reef, and its devilish riddle may leave you scratching your head. As you explore, you’ll come across a Wish, Strength of the Sea, which requires you to ring the four bells scattered across the reef in a specific order and a certain number of times. Of course, you can make note of each bell you",
+          "publishedAt": "2026-12-11T21:36:31.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Arkheron devs kick off a last-ditch effort to save the game after player numbers spike following closure announcement",
+          "title": "Gamespot Breaks Down the Latest Announcements for Warframe and Soulframe",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/videos/gamespot-breaks-down-the-latest-announcements-for-warframe-and-soulframe/",
+          "summary": "We interview Reb Ford, the Creative Director for Warframe and Soulframe and discuss the latest news about the games.",
+          "publishedAt": "2026-12-11T21:29:22.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Marathon&#8217;s Big Symbiosis Update Is A Step Forward, But Bungie&#8217;s Still Got Work To Do",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/marathons-big-symbiosis-update-is-a-step-forward-but-bungies-still-got-work-to-do/",
+          "summary": "Marathon got off to a rough start when it came out in the spring, but Bungie is doing what it can to improve the game's fortunes. Enter the new Symbiosis update, which looks to broaden Marathon's appeal with a new mode free of the player-vs.-player combat that helps define its marquee extraction mode. Alongside that comes a new 3v3 deathmatch mode and a social space where folks can test out the game's entire arsenal in a safe environment. Is all that enough to transform Marathon into something that feels more like a proper big-budget Bungie experience? No, but it does make a lot of progress in",
+          "publishedAt": "2026-12-11T21:22:50.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/arkheron-devs-kick-off-a-last-ditch-effort-to-save-the-game-after-player-numbers-spike-following-closure-announcement/",
-          "summary": "Bonfire Studios announced its closure earlier this week, but now the team is taking one final run at it.",
-          "publishedAt": "2026-12-10T19:55:01.000Z",
+          "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
+          "summary": "The only thing better than bugs is bugs at sea—especially when they're free.",
+          "publishedAt": "2026-12-11T20:56:18.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "BioShock Legacy Updates Expand The Trilogy With New Collectibles And More",
+          "title": "Amazon Luna &#8211; I Just Want to Play a Video Game | Extended Cut",
           "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/bioshock-legacy-updates-expand-the-trilogy-with-new-collectibles-and-more/",
-          "summary": "Out of nowhere, publisher 2K dropped a new BioShock bundle that comes with some welcome quality-of-life improvements, such as 4K visuals and a 60fps option for all three games. It also ships with some new collectibles that build upon the game's lore, and it's available now on PC and console. The BioShock: Legacy Collection comes with all the legacy editions of BioShock 1 , BioShock 2 , and BioShock: Infinite. Each version comes with 4K visuals and a 60fps option, as well as all their post-launch DLC. Plus, you get BioShock 1 and 2 in their OG forms, which isn't a bad investment for some excell",
-          "publishedAt": "2026-12-10T19:05:50.000Z",
+          "url": "https://www.gamespot.com/videos/amazon-luna-i-just-want-to-play-a-video-game-extended-cut/",
+          "summary": "Just use Amazon Luna. You already have it with Prime. Play from a rotating library of games, from big-name franchises to fun party titles. Use your favorite controller or even your phone. No downloads or console required.",
+          "publishedAt": "2026-12-11T20:21:12.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Here's the Path of Exile 2 release time for your region",
+          "title": "The 6 biggest no-shows of The Game Awards",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-launch-times/",
-          "summary": "The jam-packed free-to-play action RPG is finally leaving early access.",
-          "publishedAt": "2026-12-10T18:37:05.000Z",
+          "url": "https://www.pcgamer.com/games/the-6-biggest-no-shows-of-the-game-awards/",
+          "summary": "Somehow Gabe didn't ride a superyacht through the back wall of the theater to announce Half-Life 3.",
+          "publishedAt": "2026-12-11T20:19:01.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "My Favorite GTA 6 Himbo Deserves The Best Supporting Performance Award, If It Existed",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/my-favorite-gta-6-himbo-deserves-the-best-supporting-performance-award-if-it-existed/",
-          "summary": "Manni L. Perez’s performance as GTA 6’s Lucia has torn ahead of her rivals for Best Performance at The Game Awards. Even against highly capable competition such as Patrick Gibson’s urbane Bond and Angela Sant'Albano’s wide-eyed Grace Ashcroft, the accolade seems hers to lose. But in the process of drawing up the Best Performance shortlist, the voting jury committed a crime deserving a five-star Wanted level: They broke up 2026’s gaming power couple.&nbsp; Even before release, we knew Dylan Rourke’s charming but muted performance had fallen short in the jury’s eyes. After the Netflix reveal, ma",
-          "publishedAt": "2026-12-10T18:29:34.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Rizz Dungeon: Skeleton Key to My Heart's name still makes my millenial heart cringe, but with its release date now in sight I'm still looking forward to it",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/rizz-dungeon-skeleton-key-to-my-hearts-name-still-makes-my-millenial-heart-cringe-but-with-its-release-date-now-in-sight-im-still-looking-forward-to-it",
-          "summary": "I still think Rizz Dungeon: Skeleton Key to My Heart is not a great name. I like the subtitle! That's cute. It's just, that \"Rizz\" part&hellip; do the kids even say that any more? Seriously, I don't actually know. I don't think so. It dates the game (pun intended) a tad in a way that feels like a change, because when I played the demo earlier this year, I was pretty enthused ! But in the end I think I can look past my gripes, especially now that it has a relatively nearby release date. Read more",
-          "publishedAt": "2026-12-10T18:08:40.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "I'm enjoying my time as a Darktide Sister Novitiate, whose kit is ideal for smiting heretics and blinding teammates",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/im-enjoying-my-time-as-a-darktide-sister-novitiate-whose-kit-is-ideal-for-smiting-heretics-and-blinding-teammates",
-          "summary": "The light of Holy Terra shall prevail. Specifically, it shall prevail directly into my squadmates' eyes, usually while they're fighting a company of maggot men. Take heart, companions! Permanent retina damage is a small price to pay for Warhammer: 40,000 finally getting a proper support class, even if that support is delivered by means of screen-filling lighting effects fired out of a giant stick. Read more",
-          "publishedAt": "2026-12-10T17:38:20.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Control Resonant gets a free demo on Steam, plus a major update that adds photo mode and 'Story mode' difficulty",
+          "title": "GOG's Winter Sale has more than 600 games on sale for less than $2",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/control-resonant-gets-a-free-demo-on-steam-plus-a-major-update-that-adds-photo-mode-and-story-mode-difficulty/",
-          "summary": "If you're not sure whether Control Resonant is the sequel you really wanted, here's your opportunity to find out.",
-          "publishedAt": "2026-12-10T17:31:50.000Z",
+          "url": "https://www.pcgamer.com/games/gogs-winter-sale-has-more-than-600-games-on-sale-for-less-than-usd2/",
+          "summary": "You might be surprised by what you can get for a toonie. You know what a toonie is, right?",
+          "publishedAt": "2026-12-11T20:06:20.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Rockstar chose GTA 6's location because 'Florida is a good place to give you a wide range of craziness'",
+          "title": "How to reach Gamorga in Silksong",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-chose-gta-6s-location-because-florida-is-a-good-place-to-give-you-a-wide-range-of-craziness/",
-          "summary": "Leonida is certainly a wild ride.",
-          "publishedAt": "2026-12-10T17:23:13.000Z",
+          "url": "https://www.pcgamer.com/games/action/silksong-gamorga-bugs-adrift/",
+          "summary": "Find a way to land on the lightning-wracked island.",
+          "publishedAt": "2026-12-11T19:51:47.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "GTA 6 Online Might Not Be Here For A While, Report Says",
+          "title": "BioShock Movie Is Not A Cash Grab, Boss Says",
           "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-online-might-not-be-here-for-a-while-report-says/",
-          "summary": "Grand Theft Auto 6 launched in November and has performed exceptionally well, reportedly reaching 60 million copies sold in just 21 days . But a lot of people are interested in and excited about what's to come in terms of multiplayer. Those people may want to get comfortable because the next version of GTA Online isn't coming anytime soon, according to a new report. Multiple sources told Kotaku that the next evolution of GTA Online, whatever it might be called, isn't expected to arrive until Summer 2027 at the soonest. GTA Online 2.0 isn't expected to release soon. To be sure, Rockstar hasn't ",
-          "publishedAt": "2026-12-10T17:14:13.000Z",
+          "url": "https://www.gamespot.com/articles/bioshock-movie-is-not-a-cash-grab-boss-says/",
+          "summary": "BioShock series boss Rod Fergusson has provided an update on the long-in-development BioShock movie at Netflix, saying it's not a cash grab. Speaking to Variety , Fergusson said director Francis Lawrence is a person who \"cares deeply about the franchise and is pushing to tell the best story possible.\" \"It’s not like somebody who knows nothing about BioShock and it’s just a check,\" he said. \"And I think that’s really great because you can make the mistake of making a video game movie be too much of a video game or too much fan service.\" https://www.youtube.com/watch?v=MY6Kkd5XR3Q Fergusson said",
+          "publishedAt": "2026-12-11T19:12:41.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Warhammer 40,000: Dawn of War 4's first major patch makes getting back into multiplayer matches a lot quicker and does away with that pesky input delay problem",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/warhammer-40000-dawn-of-war-4s-first-major-patch-makes-getting-back-into-multiplayer-matches-a-lot-quicker-and-does-away-with-that-pesky-input-delay-problem",
-          "summary": "It's been exactly a week since Warhammer 40,000: Dawn of War 4 bloodily graced our screens, arriving at launch with a patch that smoothed over a couple of rougher edges . And now the game's first \"major\" patch is here, bringing in a much broader reach of tweaks, fixes and improvements that should lead to a more pleasant (as pleasant as Warhammer 40K can be, anyway) experience. Read more",
-          "publishedAt": "2026-12-10T17:06:30.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "HYPERyuki is SSX Tricky Meets Jet Set Radio",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/videos/hyperyuki-is-ssx-tricky-meets-jet-set-radio/",
-          "summary": "Hyperyuki: Snowboard Syndicate brings back of the arcade fun of PS2 era snowboarding games.",
-          "publishedAt": "2026-12-10T17:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "For just $1 a year, you could reportedly pay the salary of a reinstated Nvidia boss, the very much not endangered Jensen Huang",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/for-just-1-a-year-you-could-reportedly-pay-the-salary-of-a-reinstated-nvidia-boss-the-very-much-not-endangered-jensen-huang",
-          "summary": "That majestic creature above, seen in his natural habitat standing in front of a thing and wearing a very expensive leather jacket, is at risk. Or, at the very least, he was prior to being reinstated as Nvidia CEO following input from the US government. The regularly spotted (in front of government committees) Jensen Huang, he of the multiple affairs - including one with a suspected , and denied , Chinese spy - is now reportedly only being paid $1 in salary following his return. Read more",
-          "publishedAt": "2026-12-10T16:25:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Xbox&#8217;s New Doombox Console Is Dressed Better Than You Are",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/xboxs-new-doombox-console-is-dressed-better-than-you-are/",
-          "summary": "Your Xbox games library might be doomed , as Xbox has announced the Doombox. As part of a tie-in for the release of Marvel Studios' Avengers: Doomsday on December 18, one winner will receive this one-of-a-kind Xbox Series X|S console, decked out in the finest Latverian fashion. But will that winner be brave enough to play games on a machine that wields the power of sorcery, science, and diplomatic immunity? These are the questions we need answered. Not only does the Doombox come with a pretty swanky cape, runes, and mask, but the console also takes a few nods from Doom's MCU appearance. https:",
-          "publishedAt": "2026-12-10T16:21:57.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "KOTOR Remake Resurfaces In Leaked Trailer, Looks Great, And Is Reportedly Coming To Game Pass",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/kotor-remake-resurfaces-in-leaked-trailer-looks-great-and-is-reportedly-coming-to-game-pass/",
-          "summary": "Disney has teased major announcements for The Game Awards , and a few of them have leaked already, it seems, including a new look at the long-in-development remake of the Star Wars game Knights of the Old Republic. A store page on Microsoft's website went live early, and although it's been removed, the internet never forgets. Gematsu reported that the page featured screenshots, a trailer, and new details about the project, including how it will be available on Xbox Game Pass on day one. https://twitter.com/Shpeshal_Nick/status/2130924980347211812 The KOTOR remake was announced in 2021 for Play",
-          "publishedAt": "2026-12-10T16:13:25.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Following Timberborn and Whiskerwood, the squirrels are getting in on the animal city-building craze with Nutopia",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/following-timberborn-and-whiskerwood-the-squirrels-are-getting-in-on-the-animal-city-building-craze-with-nutopia",
-          "summary": "Here is what I think happened: decades ago, a hidden Masonic order of game developers decided that we need a city-building game for every last species of animal. It's like they're trying to fill up Noah's Ark, but only with mayors. We've already had beaver city-builders , mice city-builders , and even penguin city-builders , to say nothing of the dark alliance of gimlet-eyed Farthing Wastelanders you command in Against The Storm . Read more",
-          "publishedAt": "2026-12-10T15:53:50.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Embracer Boss On Lord Of The Rings: &#8220;We Have To Prove&#8221; To Fans That We Are Good Stewards",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/embracer-boss-on-lord-of-the-rings-we-have-to-prove-to-fans-that-we-are-good-stewards/",
-          "summary": "The gaming company Embracer completed its acquisition of of Middle-earth Enterprises in 2022 and has big plans for the series in video games. However, we haven't seen much of anything as of yet. Embracer CEO Phil Rogers said in an interview with Variety , \"We have to prove\" to fans that it will be a good steward for the series going forward, and that is \"going to take time.\" He said if a book is written about Embracer's ownership of Middle-earth Enterprises in 50 or 100 years, he wants to be remembered as a company that pushed boundaries and brought joy to fans with what it made. \"I want that ",
-          "publishedAt": "2026-12-10T15:42:19.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "PlayStation Studios CTO warns that ballooning game budgets are becoming 'dangerous' for the industry",
+          "title": "All Silksong Squib Jig locations",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/ai/playstation-studios-cto-warns-that-ballooning-game-budgets-are-becoming-dangerous-for-the-industry/",
-          "summary": "Luis Villegas says some studios are beginning to reconsider the \"scope\" of their projects, but he thinks the real solution lies with AI.",
-          "publishedAt": "2026-12-10T15:32:31.000Z",
+          "url": "https://www.pcgamer.com/games/action/silksong-squib-jig-locations/",
+          "summary": "Retrieve these strange bugs around the local islands.",
+          "publishedAt": "2026-12-11T19:10:15.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "New Control Resonant demo lets you try the action-RPG's most sublimely surreal level, as its latest update adds new items and photo mode",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/new-control-resonant-demo-lets-you-try-the-action-rpgs-most-sublimely-surreal-level-as-its-latest-update-adds-new-items-and-photo-mode",
-          "summary": "Brilliantly offbeat action-RPG Control Resonant is now the proud owner of a sizeable Steam demo , which developers Remedy Entertainment launched today alongside the game's also-not-insubstantial 1.5 update. Given Resonant launched right in the middle of that unreasonably busy late September/early October period, and that I've spent much time since then telling friends and colleagues they should play it, I'm delighted to update that nagging imperative from should to can . Read more",
-          "publishedAt": "2026-12-10T15:18:20.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Where to find the Takashiro region Treasure Hunt in Forza Horizon 6",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/racing/forza-horizon-6-takashiro-treasure-hunt-location/",
-          "summary": "Smash this chest on top of a hill.",
-          "publishedAt": "2026-12-10T14:33:25.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "GTA 6 Passes 60 Million Copies Sold In 21 Days, Report Says",
+          "title": "The Best TGA 2026 Trailers",
           "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-is-now-reportedly-one-of-the-top-10-best-selling-games-ever/",
-          "summary": "A new report puts GTA 6 's enormous success into further focus, claiming the game has sold about 60 million copies over its first three weeks. This is up from a reported 45 million units sold over its first weekend . The data from Alinea Analytics also shows that GTA 5, for comparison, didn't reach 60 million units sold until 869 days after launch in September 2013. Alinea's report shows massive sales numbers for GTA 6. A blazing-hot start for GTA 6 was always expected, as Take-Two itself reported that the game achieved 32.5 million sales via preorders alone , generating nearly $4 billion in r",
-          "publishedAt": "2026-12-10T14:30:39.000Z",
+          "url": "https://www.gamespot.com/videos/the-best-tga-2026-trailers/",
+          "summary": "Watch back some of the very best trailer announcements, reveals, updates and more from The Game Awards 2026 including Resident Evil: Requiem Echoes of Spencer DLC, Injustice 3, The Simpsons Hit and Run, Kingdom Hearts IV, Bioshock, Soulframe and more!",
+          "publishedAt": "2026-12-11T18:31:27.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "You only live once in 007 First Light's free new DLC, cos it adds campaign permadeath alongside a roguelite challenge mode and weakness-detecting techno goggles",
+          "title": "Amplitude reveal Humankind 2's early access release date with a trailer about that meddling oaf, Mother Nature",
           "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/you-only-live-once-in-007-first-lights-free-new-dlc-cos-it-adds-campaign-permadeath-alongside-a-roguelite-challenge-mode-and-weakness-detecting-techno-goggles",
-          "summary": "Agghhhh, IO Interactive have detected my weakness! It's aptly named DLCs and the free bundle of additions 007 First Light has just gotten certainly fits that bill. You Only Live Once is the name (or Live Once, You Only Live Once if you want to follow the Bond intro conventions) and it delivers optional permadeath in the main story, plus a new roguelite tacsim challenge mode. Read more",
-          "publishedAt": "2026-12-10T14:30:00.000Z",
+          "url": "https://www.rockpapershotgun.com/amplitude-reveal-humankind-2s-early-access-release-date-with-a-trailer-about-that-meddling-oaf-mother-nature",
+          "summary": "Amplitude's 4X strategy game Humankind 2 will release into early access on March 16th, 2027, and the devs are celebrating with a new trailer, \"Mother Nature\". In Humankind 2, Mother Nature isn't just the usual personification of all things leafy, earthy and flourishing. She is also a named system - a simulation of climate change across many centuries. Whether personification or system, she is a fickle piece of shit. Nice town you've got here, emerging hominids! Be a shame if somebody were to randomly drop a cheeky little Ice Age on it. Be a shame if all of those wheatfields turned into a swamp",
+          "publishedAt": "2026-12-11T18:27:20.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Tomb Raider TV Show Will Depict Lara &#8220;At Her Strongest And Sassiest&#8221;",
+          "title": "The BioShock Memento Mori Trailer Was Supposed To Confuse You, Dev Says",
           "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/tomb-raider-tv-show-will-depict-lara-at-her-strongest-and-sassiest/",
-          "summary": "Prime Video is producing a Tomb Raider TV show starring Sophie Turner as Lara Croft, and a few more details about the series have come to light. Phil Rogers, the CEO of Tomb Raider owner Embracer, said he understands that the show's creator, Phoebe Waller-Bridge, is taking inspiration from the \"Brit cool\" era of the '90s. In the interview with Variety , he added that Lara will be \"at her strongest and sassiest.\" https://www.youtube.com/watch?v=n6JxVxSHjqE Before this, Turner herself discussed the Tomb Raider series, saying she's not trying to portray the character as a \"sex bombshell.\" \"I real",
-          "publishedAt": "2026-12-10T14:06:17.000Z",
+          "url": "https://www.gamespot.com/articles/the-bioshock-memento-mori-trailer-was-supposed-to-confuse-you-dev-says/",
+          "summary": "One of the big reveals from The Game Awards was the first trailer for the next BioShock game, Memento Mori . The trailer was puzzling to say the least, and that was by design, according to the developers. BioShock boss Rod Fergusson told Variety that the CG trailer was meant to \"speak for itself\" and encourage people to \"start to speculate\" about what's going on. https://www.youtube.com/watch?v=MY6Kkd5XR3Q \"We’ve heard the rumors of what people think the game will be about, and it’s kind of why you see us starting in the place that you started at [in the announcement teaser],\" he said. \"And pe",
+          "publishedAt": "2026-12-11T18:25:36.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Remnant 2 Is Basically Elden Ring With Guns, And The Complete Experience Is Just $7 Right Now",
+          "title": "Why Is The Injustice 3 TGA Trailer Lying To Me?",
           "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/remnant-2-is-basically-elden-ring-with-guns-and-the-complete-experience-is-just-7-right-now/",
-          "summary": "When the first game, Remnant: From the Ashes, was released back in 2019, it was clear that it was something special. Sure, it had some minor problems, but as a new IP, it took the beloved genre and twisted it in a unique way. Remnant 2 , however, improves on practically everything the first game did, and when the entire experience is a massive 90% off, you have no reason to pass on it. Comparing Elden Ring and Remnant 2 is a bit of a disservice to both games, especially when they're both some of the best soulslikes on the market in different ways. While the Lands Between is a gorgeous, sprawli",
-          "publishedAt": "2026-12-10T14:00:00.000Z",
+          "url": "https://www.gamespot.com/articles/why-is-the-injustice-3-tga-trailer-lying-to-me/",
+          "summary": "I feel like I'm losing my mind. I acknowledge that superhero comics have always adopted a loose definition of mortality and canon, so what's true today may not be tomorrow. But this Injustice 3 trailer that debuted during The Game Awards is really bugging me out. How are all these people alive? By these people, I mean John Stewert, Batwoman, and Beast Boy. In the trailer, we see John use his ring to form a brick-wall construct to try (and fail) to stop Killer Croc from charging him, and then follow up with a steel wall to try (and fail) to stop Killer Croc from charging him. Cool moment. Terri",
+          "publishedAt": "2026-12-11T18:25:35.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "The Game Awards 2026: How To Watch, Start Times, And What To Expect",
+          "title": "Exodus might not be the Mass Effect successor I'm looking for",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/exodus-might-not-be-the-mass-effect-successor-im-looking-for/",
+          "summary": "If only because I really want everyone to stop talking.",
+          "publishedAt": "2026-12-11T18:23:25.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "How to complete Strength of the Sea in Silksong",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/silksong-strength-of-the-sea-riddle-solution/",
+          "summary": "Ring all four bells across Sharpshoal Reef to solve this riddle.",
+          "publishedAt": "2026-12-11T18:14:57.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "God Bless The Ring, Tifa Is Bringing Ehrgeiz Back In Street Fighter 6",
           "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/the-game-awards-2026-how-to-watch-start-times-and-what-to-expect/",
-          "summary": "The 2026 finish line is almost within reach, and as usual, it looks like The Game Awards will be closing out the year with its signature celebration of the gaming industry through numerous awards, trailers, and reveals. All the nominees have been announced, several games have been teased, and here are the details you need to know to tune in to Geoff Keighley's annual show. Tune in for GameSpot's The Game Awards pre-show You can also tune in to GameSpot’s Breakdown of The Game Awards on&nbsp;December 10 at 2:30 PM&nbsp;PT / 5:30 PM ET. The GameSpot crew will be hosting guest interviews with Res",
-          "publishedAt": "2026-12-10T14:00:00.000Z",
+          "url": "https://www.gamespot.com/articles/god-bless-the-ring-tifa-is-bringing-ehrgeiz-back-in-street-fighter-6/",
+          "summary": "Capcom-- when it wasn't busy not winning --dropped a new Street Fighter 6 trailer at The Game Awards, showing off Final Fantasy 7's Tifa Lockhart in action. As far as things go, this looked like a pretty standard Street Fighter 6 trailer, full of high-energy attacks, special moves, and meter-burning offense that shows off the fan-favorite character. But if you look closer, you'll see Capcom has done its homework, as Tifa's materia-powered moveset pulls from not only classic and recent Final Fantasy 7 games, but also a fighting game you've probably forgotten about. As spotted online, one of Tif",
+          "publishedAt": "2026-12-11T18:09:24.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Beat 'em up RPG Unrivaled Under The Sun will hone your fighting skills though the pugnacious application of cooking and gardening",
+          "title": "How To Start The Sea of Sorrow DLC In Hollow Knight Silksong",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/how-to-start-the-sea-of-sorrow-dlc-in-hollow-knight-silksong/",
+          "summary": "Avast, me hearties! Hollow Knight Silksong ’s Sea of Sorrow DLC has finally made port, opening up a tantalizing new expansion to Hornet’s journey. However, rather than just loading in and immediately being prompted to set sail, you’ll have to uncover the means to actually access the content before you can take on a new wave of bilgebugs. Below, we’ll guide you from Bellhart to Bilgewater, down into Pharloom’s briny depths. The DLC is accessible as early as Act 2, though you’ll need the Faydown Cloak and Cling Grip abilities, as well as access to the Putrified Ducts. With that said, let’s get i",
+          "publishedAt": "2026-12-11T17:39:41.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "After more than 3 years in early access, Witchfire, the 'RPG shooter' where you do murders for the Vatican, is set to launch in February",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/after-more-than-3-years-in-early-access-witchfire-the-rpg-shooter-where-you-do-murders-for-the-vatican-is-set-to-launch-in-february/",
+          "summary": "It's finally time to meet the witch.",
+          "publishedAt": "2026-12-11T17:29:05.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Ask a talking frog youth to turn his bangin' choons down in Exodus' demo, which feels as Mass Effecty as you'd think",
           "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/beat-em-up-rpg-unrivaled-under-the-sun-will-hone-your-fighting-skills-though-the-pugnacious-application-of-cooking-and-gardening",
-          "summary": "Unrivaled Under The Sun , a newly announced beat 'em up with RPG sprinklings, begins with you sucking at fights. Most unfortunate, when your greatest ambition is to win a fighting tournament, let alone one run by a dastardly megacorp. Hope remains, though, as your novice brawler Laura is a friendly type, and making pals with fellow combatants creates creates to improve under their tutelage. Their strange, crop-kicking, chicken-dodging tutelage. Read more",
-          "publishedAt": "2026-12-10T13:30:00.000Z",
+          "url": "https://www.rockpapershotgun.com/ask-a-talking-frog-youth-to-turn-his-bangin-choons-down-in-exodus-demo-which-feels-as-mass-effecty-as-youd-think",
+          "summary": "There's a demo out for Mass Effecty sci-fi RPG Exodus and I've spent part of my Friday afternoon playing a bit of it, mainly to fit in with my colleagues . What's it like, you ask, eyes wide, jaw agape, massively effected by the potential revelations to come. Well, it's plenty Mass Effecty and I liked the bit where you can ask a space amphibian to stop bombarding your ears with pounding rhythms. Read more",
+          "publishedAt": "2026-12-11T17:25:30.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Tencent throw Ubisoft another €448 million in return for more control over Assassin's Creed, Far Cry and Rainbow Six subsidiary Vantage Studios",
+          "title": "Armored Core Prisoner's Vigil is a bigger, gloomier mech game set in a cocooned world, with new co-op and manual aiming features",
           "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/tencent-throw-ubisoft-another-448-million-in-return-for-more-control-over-assassins-creed-far-cry-and-rainbow-six-subsidiary-vantage-studios",
-          "summary": "Giant videogame publisher Tencent have sunk an additional &euro;448 million into slightly less giant publisher Ubisoft, of which &euro;350 million will go to Vantage Studios &ndash; the subsidiary Tencent and Ubisoft set up last year to work on Assassin's Creed, Rainbow Six and Far Cry . Read more",
-          "publishedAt": "2026-12-10T13:02:50.000Z",
+          "url": "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-is-a-bigger-gloomier-mech-game-set-in-a-cocooned-world-with-new-co-op-and-manual-aiming-features",
+          "summary": "I never really got into Armored Core VI: Fires of Rubicon , the mecha combat series' big comeback after spending a decade in the dust, while From gave focus to Dark Souls and Elden Ring . I think it's probably one of those \"grumpy old man\" things, in hindsight: I grew up with the crunchy PS1 original , and Fires of Rubicon has far too many bright lights and bejangles and funnywhistles for my liking. Still, I'm cautiously interested in Armored Core Prisoner's Vigil , the seventh mainline instalment, which From announced at last night's Geoff Awards. It takes place in a highly class-divided huma",
+          "publishedAt": "2026-12-11T17:09:40.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "After its demo was cancelled to avoid AI vibe coders, Drunken Goddess Reflux scores a spot on Steam's most played list with 128,399 concurrent players in just 2 days",
+          "title": "All Silksong Groll Egg locations: How to complete Egg Gathering",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/roguelike/after-its-demo-was-cancelled-to-avoid-ai-vibe-coders-drunken-goddess-reflux-scores-a-spot-on-steams-most-played-list-with-128-399-concurrent-players-in-just-2-days/",
-          "summary": "I'll drink to that.",
-          "publishedAt": "2026-12-10T13:00:25.000Z",
+          "url": "https://www.pcgamer.com/games/action/silksong-groll-egg-locations-egg-gathering/",
+          "summary": "Finish this request on the Pharloom Bay wish wall.",
+          "publishedAt": "2026-12-11T17:09:02.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Intel VP seems to confirm upcoming Nova Lake's compute tiles will use the latest 18A-P process – not long to wait now, folks",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/processors/intel-vp-seems-to-confirm-upcoming-nova-lakes-compute-tiles-will-use-the-latest-18a-p-process-not-long-to-wait-now-folks/",
-          "summary": "The process is said to allow for 9% better performance for the same power.",
-          "publishedAt": "2026-12-10T12:40:05.000Z",
+          "title": "The Best Mobile Games Of 2026 For iOS And Android",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/the-best-mobile-games-of-2026-for-ios-and-android/",
+          "summary": "Mobile games are denigrated by some due to some bad apples--those inundated with timers, ads, currencies, and push notifications that all care about you as a user rather than as a player . The very best are quite different, in some cases packaging the same great experiences from PC and console into a more portable package, or otherwise crafting something that bespoke for a phone or tablet. It's just those sorts of games we look for in identifying the best mobile games of the year. For the purposes of this list, we considered both games released since our last deliberations in early December 20",
+          "publishedAt": "2026-12-11T17:00:00.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Nvidia reveals it has cut CEO Jensen Huang's salary to $1 and warns of potential risk of export fines in its SEC filings",
+          "title": "Breathedge 2 — Early Access Trailer",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/videos/breathedge-2-early-access-trailer/",
+          "summary": "Breathedge 2 is available in Early Access! The Outskirts await. Explore yet more wreckage of civilization, survive in the vacuum of space, scavenge useful junk, and try not to suffocate before your time.",
+          "publishedAt": "2026-12-11T16:51:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Don&#8217;t Expect Future Remedy Games To Follow Control Resonant&#8217;s New Direction",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/dont-expect-future-remedy-games-to-follow-control-resonants-new-direction/",
+          "summary": "From neo-noir detective stories to time-breaking action, Remedy Entertainment has never been afraid to change gears between projects. With its two Control games, the studio shifted from a slow-burn mystery full of gunplay to faster, melee-driven action and larger-scale set pieces in Control Resonant , but don't expect that dramatic leap into a new style to become a template for every future Remedy release--it's simply what this specific story demanded. Speaking to GameSpot at The Game Awards , game director Mikael Kasurinen said that Control Resonant's action-heavy direction wasn't being treat",
+          "publishedAt": "2026-12-11T16:43:51.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "It feels like we're already in the cyberpocalypse",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/nvidia-reveals-it-has-cut-ceo-jensen-huangs-salary-to-usd1-and-warns-of-potential-risk-of-export-fines-in-its-sec-filings/",
-          "summary": "The Nvidia chief has also forfeited equity awards worth $189 million.",
-          "publishedAt": "2026-12-10T12:14:28.000Z",
+          "url": "https://www.pcgamer.com/software/security/it-feels-like-were-already-in-the-cyberpocalypse/",
+          "summary": "Major cybersecurity incidents seem to be happening every day.",
+          "publishedAt": "2026-12-11T16:31:07.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "I grew up with Spyro, and I'm actually glad the new game'll be trying something new",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/i-grew-up-with-spyro-and-im-actually-glad-the-new-gamell-be-trying-something-new/",
+          "summary": "Old designs shouldn't dragon.",
+          "publishedAt": "2026-12-11T16:22:43.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "How to start Sea of Sorrow in Silksong",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-how-to-start-access/",
+          "summary": "Begin your voyage on Pharloom's seas.",
+          "publishedAt": "2026-12-11T15:49:12.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Bioshock Memento Mori looks like it's about an arctic bunker city, I said moments before a colleague pointed out that it's probably about head-shooty teleportation weirdness",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/bioshock-memento-mori-looks-like-its-about-an-arctic-bunker-city-i-said-moments-before-a-colleague-pointed-out-that-its-probably-about-head-shooty-teleportation-weirdness",
+          "summary": "BioShock 4 has been in the works a long time and was reported last year to be in trouble , with layoffs at developers Cloud Chamber following. The game's now resurfaced as BioShock Memento Mori, via a short teaser that only offers a very brief glimpse at what's in store. At first, I was sure the primary thing being teased was the setting of an underground city somwhere very cold. I'm now fairly certain the bigger takeaway is that it'll be a game about shooting yourself in the head a lot. Read more",
+          "publishedAt": "2026-12-11T15:25:10.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "That's five weeks of DDR5 spot price drops, people, is the memory crisis coming to an end? I wish it were so…",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/",
+          "summary": "Consumer demand might be dropping but there's no sign of module price drops or an end in AI demand.",
+          "publishedAt": "2026-12-11T14:19:27.000Z",
           "tag": "News",
           "_example": false
         }
@@ -281,7 +281,7 @@
     {
       "id": "review",
       "title": "Reviews",
-      "generatedAt": "2026-12-10T20:03:24.000Z",
+      "generatedAt": "2026-12-11T21:36:31.000Z",
       "items": [
         {
           "title": "Tanuki: Pon’s Summer review – an adorable raccoon mends the world, one parcel at a time",
@@ -351,14 +351,41 @@
     {
       "id": "preview",
       "title": "Previews",
-      "generatedAt": "2026-12-10T20:03:24.000Z",
+      "generatedAt": "2026-12-11T21:36:31.000Z",
       "items": []
     },
     {
       "id": "dev",
       "title": "Game Dev",
-      "generatedAt": "2026-12-10T20:03:24.000Z",
+      "generatedAt": "2026-12-11T21:36:31.000Z",
       "items": [
+        {
+          "title": "Multiple devs call for free Palestine at Game Awards, bucking years-long trend",
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/multiple-devs-call-for-free-palestine-at-game-awards-bucking-years-long-trend",
+          "summary": "Xbox has also responded to a call to action by Big Walk co-designer Jake Strasser for players to boycott the platform as part of the 'boycott, divest, sanction' (BDS) movement.",
+          "publishedAt": "2026-12-11T20:01:47.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Grand Theft Auto VI dominates the 2026 Game Awards",
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/console/untitled",
+          "summary": "Rockstar's latest title walked away as the winner in almost every category it was nominated in, leaving the rest of the industry to fight over scraps.",
+          "publishedAt": "2026-12-11T16:52:12.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "End-of-year reflections on 2026, ft. Mark DeLoura",
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/end-of-year-reflections-on-2026-ft-mark-deloura",
+          "summary": "Let's look back at 2026.",
+          "publishedAt": "2026-12-11T15:30:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "The ESA calls for a US video game tax credit",
           "source": "Game Developer",
@@ -437,24 +464,6 @@
           "url": "https://www.gamedeveloper.com/programming/how-unreal-engine-helped-this-narrative-designer-build-a-strong-portfolio-piece",
           "summary": "A case study in how game writers can expand their Unreal Engine skillset.",
           "publishedAt": "2026-12-08T15:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Developers using Godot Engine can now port to console without going through W4 Games",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4",
-          "summary": "W4 Games has donated its console porting technology to the Godot Foundation, which will make its console porting tools available for free.",
-          "publishedAt": "2026-12-04T18:09:10.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "PlayerUnknown Productions, from PUBG: Battlegrounds creator Brendan Greene, files for bankruptcy",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy",
-          "summary": "The independent studio started by Greene after PUBG's success appears to have filed for bankruptcy and subsequently closed down.",
-          "publishedAt": "2026-12-04T17:00:06.000Z",
           "tag": "News",
           "_example": false
         }
