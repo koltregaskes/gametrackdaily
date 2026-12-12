@@ -1,11 +1,272 @@
 {
-  "generated": "2026-12-11T21:36:31.000Z",
+  "generated": "2026-12-12T20:41:42.000Z",
   "feeds": [
     {
       "id": "gaming",
       "title": "Gaming News",
-      "generatedAt": "2026-12-11T21:36:31.000Z",
+      "generatedAt": "2026-12-12T20:41:42.000Z",
       "items": [
+        {
+          "title": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
+          "summary": "It's also considering options for a potential acquisition, as a treat.",
+          "publishedAt": "2026-12-12T20:41:42.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "All hope is not lost for Wild Arms successor Armed Fantasia despite its apparent cancellation, as its devs share their intent to get it made",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia-despite-its-apparent-cancellation-as-its-devs-share-their-intent-to-get-it-made",
+          "summary": "Back in September, publisher 505 Games announced that they had decided to cancel Armed Fantasia , a spiritual successor to PS2 classic Wild Arms from former producer on the original games Akifumi Kaneko. It was an unsurprising disappointment to many, given that the game's Kickstarter, which doubled up as a crowdfunding campaign for a Shadow Hearts successor called Penny Blood , raised over &pound;2 million. But it doesn't seem like the game is as dead as the dodo just yet, as its devs have released a statement offering a small dash of hope. Read more",
+          "publishedAt": "2026-12-12T19:09:40.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Chaotic Road Trip &#8211; Leonida Man: Chapter 2",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/videos/the-chaotic-road-trip-leonida-man-chapter-2/",
+          "summary": "The Leonida Man is back and he's taking a road trip. Join Jason as he makes his way across the state, and causes some chaos on the way.",
+          "publishedAt": "2026-12-12T19:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "How to use the Knight Sword in Path of Exile 2",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-knight-sword-quest-item/",
+          "summary": "It yearns to be returned to its rightful master.",
+          "publishedAt": "2026-12-12T18:23:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/cd-projekt-red-adds-modders-to-cyberpunk-2077-credits-who-contributed-to-foundations-tooling-or-documentation-of-modding-our-game/",
+          "summary": "A classy gesture.",
+          "publishedAt": "2026-12-12T18:06:18.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "\"It's an opportunity\": Exodus devs Archetype are sad about the death of BioWare, but they are hoping they can hold a candle to the Mass Effect studio",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/its-an-opportunity-exodus-devs-archetype-are-sad-about-the-death-of-bioware-but-they-are-hoping-they-can-hold-a-candle-to-the-mass-effect-studio",
+          "summary": "I've not been totally convinced by what I've seen of Exodus so far, and have some nitpicky reservations over certain language choices , but I do feel for the position the devs are in. After all, it's an obvious spiritual successor to Mass Effect from former BioWare staffers, and, well, we all know the fate of that series and studio by now. Or, well, I would be feeling for them if they didn't sound so self-assured in their game. Read more",
+          "publishedAt": "2026-12-12T18:00:30.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Grand Theft Auto: Vice City review (2003)",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-vice-city-review-2003/",
+          "summary": "Viva anarchy - it's the finest, Day-Glo-est hour yet for the Grand Theft Auto series",
+          "publishedAt": "2026-12-12T18:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "House House pulls Untitled Goose Game from Xbox store, donates revenue to BDS movement",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/house-house-pulls-untitled-goose-game-from-xbox-store-donates-revenue-to-bds-movement/",
+          "summary": "This comes after House House dev Jake Strasser spoke in support of BDS at The Game Awards.",
+          "publishedAt": "2026-12-12T17:17:19.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "As Symbiosis breathes a bit more life back into Marathon, Bungie detail new PvP modes and how that big March update will let you individualise your shell more",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/as-symbiosis-breathes-a-bit-more-life-back-into-marathon-bungie-detail-new-pvp-modes-and-how-that-big-march-update-will-let-you-individualise-your-shell-more",
+          "summary": "With Marathon's latest not quite season Symbiosis underway, and seemingly doing relatively well for itself, Bungie are back with another blog talking even more about the future of the game. Obviously they want everyone to believe that they're committed to working on this game for the foreseeable future, but they've provided a nice outline of what to expect in terms of unique skill trees for shells and what's next for the beta of the shooter's Team Deathmatch and PvP modes. Read more",
+          "publishedAt": "2026-12-12T17:11:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Where to find Boatbug in Silksong",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/silksong-boatbug-location/",
+          "summary": "Track down your wayward gondolier.",
+          "publishedAt": "2026-12-12T17:00:55.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Best PS5 Games Of 2026 According To Metacritic",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/the-best-ps5-games-of-2026-according-to-metacritic/",
+          "summary": "It's the sixth year of the PS5 era, but 2026 was challenging for Sony. Amid global instability and rising component costs, the PS5 became more expensive than ever, but several big games helped the hardware reach a milestone of 100 million units sold worldwide. Titles like GTA 6 and Resident Evil Requiem made a strong case for owning a PS5, and while Sony's first-party output was smaller than in previous years, it still had a few surprises up its sleeve. Overall, a few trends emerged throughout 2026, including the dominance of Japanese studios. Capcom had four of the best-reviewed games this ye",
+          "publishedAt": "2026-12-12T17:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "How much customisation is too much customisation in MMOs?",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/mmo/how-much-customisation-is-too-much-customisation-in-mmos/",
+          "summary": "What's the benchmark?",
+          "publishedAt": "2026-12-12T17:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "How to complete Reelers' Rite in Silksong",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/silksong-reelers-rite-reelbug-locations/",
+          "summary": "Catch 12 reelbugs for Saltservant Scratch.",
+          "publishedAt": "2026-12-12T16:25:20.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "How to fish in Silksong",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/silksong-how-to-fish/",
+          "summary": "Unlock the ability to catch reelbugs on Pharloom's seas.",
+          "publishedAt": "2026-12-12T16:25:12.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Rock Band And Guitar Hero Successor Stage Tour Is Not The Smash-Hit We Were Hoping For",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/rock-band-and-guitar-hero-successor-stage-tour-is-not-the-smash-hit-we-were-hoping-for/",
+          "summary": "Ahead of its recent release, we got to go hands on with Stage Tour, the much-anticipated successor of sorts to the Guitar Hero and Rock Band franchises. Unfortunately, while there is a decent foundation here, Stage Tour lacks the flair of its predecessors and the community support of other projects that have attempted to keep that flame alive, like Clone Hero. That's the takeaway from GameSpot senior producer Jean-Luc Seipke, who summarizes their impressions of Stage Tour in the video below. The actual hardware itself is very good, with well-built guitars and a modular drum kit, which means it",
+          "publishedAt": "2026-12-12T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Resident Evil Fragments is the lore drop I've been craving from Capcom—here's what I think we'll see in the anthology series",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-fragments-is-the-lore-drop-ive-been-craving-from-capcom-heres-what-i-think-well-see-in-the-anthology-series/",
+          "summary": "Good news evil residents, we're going back to Arklay Mansion.",
+          "publishedAt": "2026-12-12T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Undead Labs studio head says that surviving the summer after Xbox's departure 'was like catching falling knives every day'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/survival-crafting/undead-labs-studio-head-says-that-surviving-the-summer-after-xboxs-departure-was-like-catching-falling-knives-every-day/",
+          "summary": "\"I had mentally prepared for the situation that we found ourselves in.\"",
+          "publishedAt": "2026-12-12T15:41:46.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "All Hidden Bunker Locations In GTA 6",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-hidden-bunker-locations/",
+          "summary": "The state of Leonida, inspired by Florida in the United States, hides many secrets in Grand Theft Auto 6 . Some of these are located in long-forgotten facilities of a bygone era. Others are found in fortified compounds of doomsday preppers. Many of these even require you to have the right code. We tell you everything you need to know about the hidden bunkers in the game. That said, because of the topic at hand, do expect a few spoilers . In This Article President Russo’s bunkers Freddie’s bunker The doomsday prepper’s bunker The Frampton Island bunker The underwater Burg habs President Russo’s",
+          "publishedAt": "2026-12-12T15:00:34.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Mandrake is the only rural life sim in which the rivers will loudly object to overfishing: 'It rather resents the whole affair'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/life-sim/mandrake-is-the-only-rural-life-sim-in-which-the-rivers-will-loudly-object-to-overfishing-it-rather-resents-the-whole-affair/",
+          "summary": "Britain’s best roguelike writers are taking on Stardew Valley.",
+          "publishedAt": "2026-12-12T15:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Where To Find All Space Debris For The GTA 6 Powdered Sugar Cheat",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-space-debris-powdered-sugar-cheat/",
+          "summary": "The world of Grand Theft Auto 6 is filled with dazzling lights, at least in major cities. Go out into the wilderness, and your environment might turn pitch black at night. That said, there’s something called the Powdered Sugar cheat, which brightens up your surroundings. However, you must discover all space debris first. In This Article The space debris and Flight C0-B8 C0-B8 Debris location C0-B8 Fairing location C0-B8 Engine location The Powdered Sugar cheat code The escape pod The space debris and Flight C0-B8 The GTA 6 space debris actually refer to fragments of Flight C0-B8. This was cons",
+          "publishedAt": "2026-12-12T14:59:04.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "All Fences In GTA 6 And What To Sell Them",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/all-fences-in-gta-6-and-what-to-sell-them/",
+          "summary": "Across Leonida, certain NPCs will take whatever illegal goods you have, sell them, and immediately wire the cash from the sale into your BuckMe account. These NPCs are known as fences, and they're among the most important characters in Grand Theft Auto 6 . Whether you're breaking into bank vaults to steal marked bills or stealing drugs from an Illegal Operation , fences are the only way for you to see real profits from your crimes. However, not every fence is created equal, and some pay out far more for certain items than others. Using a fence a lot can even earn you better payouts with them o",
+          "publishedAt": "2026-12-12T14:57:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "One of the BioShock remake's 'starting points' was to ask Ken Levine 'What do you wish you could have done better in the original game?'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game/",
+          "summary": "\"Having that information from Ken has really allowed us to be able to move forward.\"",
+          "publishedAt": "2026-12-12T13:43:24.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Play It Now: Who Needs Bloodborne Remastered Now That There&#8217;s Bloodborne For Bisexuals",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/play-it-now-who-needs-bloodborne-remastered-now-that-theres-bloodborne-for-bisexuals/",
+          "summary": "I look around the cavernous prison cell with empty doll eyes, and I concede that I probably don't need a mythical 60fps Bloodborne patch anymore. The Prison of Husks demo that's now available ahead of the game's January 27 launch satisfies the same desire for bruises Bloodborne gave me in 2015 by invoking FromSoftware's ruined castles and memorable shattered doll. I'm falling for a thoroughly Gothic soulslike all over again. But this time, my love feels severely bisexual. Bloodborne made me daydream about its teary Plain Doll character from a distance; each time I replay the game, she helps me",
+          "publishedAt": "2026-12-12T13:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The developers of Exodus are 'sad' about BioWare's closure, but want to think of it as more of an 'opportunity': 'We would love someday to be a titan in the industry'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/the-developers-of-exodus-are-sad-about-biowares-closure-but-want-to-think-of-it-as-more-of-an-opportunity-we-would-love-someday-to-be-a-titan-in-the-industry/",
+          "summary": "\"Exodus is our first attempt and first step towards hopefully doing that.\"",
+          "publishedAt": "2026-12-12T12:22:48.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Subnautica 2 is a tour of familiar waters, but it's got depth and mystery to spare",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/subnautica-2-is-a-tour-of-familiar-waters-but-its-got-depth-and-mystery-to-spare",
+          "summary": "As you cross the halfway mark of this year's Advent Calendar, you find the next door simply won't budge. After attempting again, but with your hand wrapped in a tea towel, you finally yank it open, and are met with a wall of beautifully blue water, its salty magnificence smashing into your face and filling your lungs in moments. Ah, classic pressure move. It's Subnautica 2 ! Read more",
+          "publishedAt": "2026-12-12T12:00:20.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "What are we all playing this weekend?",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-412",
+          "summary": "With Christmas barreling towards us like a loose bear wearing a festive hat, this weekend is one to curl up in a ball and play dead. By which I of course mean, stay in bed and hide from the extensive and growing todo list. But, alas, as is so often the case with bears, you have to tackle the thing head on, clicky pen in hand. Presents need to be picked, bought, and packed. Suitcases need to go into the loft, backpacks need to come out. The freezer needs to be audited, carpets need to be hoovered, plants need to be watered. Life currently feels horribly disordered and only a weekend of chores w",
+          "publishedAt": "2026-12-12T08:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Amazon Luna’s Latest Releases Discussed",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/videos/amazon-lunas-latest-releases-discussed/",
+          "summary": "Gamespot hosts discuss the latest releases and the new musical trailer spotlighting what’s on Amazon Luna.",
+          "publishedAt": "2026-12-12T01:08:08.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Zombie Games Are So Back",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/zombie-games-2027/",
+          "summary": "I've said it many times in my writing career: I'll never grow bored of zombie games. Give me a new Left 4 Dead-like or a sprawling post-apocalypse like State of Decay or Days Gone annually, and I'll dive into each of them with the zeal of a kid on Christmas. That's why I try to take good care of our best zombie games list--the genre has always been one of my favorites. Looking ahead to 2027, it seems the gifts will keep on coming. Adding The Game Awards' 2026 announcements to previously revealed projects, at least 10 zombie games are coming out next year that have me intrigued, and likely even",
+          "publishedAt": "2026-12-12T00:24:52.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions ... now, we can bring that vision fully to life'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/",
+          "summary": "In case you've forgotten, it's been almost 20 years since the first BioShock, and technology has come a long way since then.",
+          "publishedAt": "2026-12-11T22:48:52.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "How To Solve The Strength of The Sea Riddle In Hollow Knight Silksong Sea of Sorrow",
           "source": "GameSpot",
@@ -14,274 +275,13 @@
           "publishedAt": "2026-12-11T21:36:31.000Z",
           "tag": "News",
           "_example": false
-        },
-        {
-          "title": "Gamespot Breaks Down the Latest Announcements for Warframe and Soulframe",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/videos/gamespot-breaks-down-the-latest-announcements-for-warframe-and-soulframe/",
-          "summary": "We interview Reb Ford, the Creative Director for Warframe and Soulframe and discuss the latest news about the games.",
-          "publishedAt": "2026-12-11T21:29:22.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Marathon&#8217;s Big Symbiosis Update Is A Step Forward, But Bungie&#8217;s Still Got Work To Do",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/marathons-big-symbiosis-update-is-a-step-forward-but-bungies-still-got-work-to-do/",
-          "summary": "Marathon got off to a rough start when it came out in the spring, but Bungie is doing what it can to improve the game's fortunes. Enter the new Symbiosis update, which looks to broaden Marathon's appeal with a new mode free of the player-vs.-player combat that helps define its marquee extraction mode. Alongside that comes a new 3v3 deathmatch mode and a social space where folks can test out the game's entire arsenal in a safe environment. Is all that enough to transform Marathon into something that feels more like a proper big-budget Bungie experience? No, but it does make a lot of progress in",
-          "publishedAt": "2026-12-11T21:22:50.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Sea of Sorrow sends Silksong back up the Steam charts with over 250,000 concurrent patch day players",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/sea-of-sorrow-sends-silksong-back-up-the-steam-charts-with-over-250-000-concurrent-patch-day-players/",
-          "summary": "The only thing better than bugs is bugs at sea—especially when they're free.",
-          "publishedAt": "2026-12-11T20:56:18.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Amazon Luna &#8211; I Just Want to Play a Video Game | Extended Cut",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/videos/amazon-luna-i-just-want-to-play-a-video-game-extended-cut/",
-          "summary": "Just use Amazon Luna. You already have it with Prime. Play from a rotating library of games, from big-name franchises to fun party titles. Use your favorite controller or even your phone. No downloads or console required.",
-          "publishedAt": "2026-12-11T20:21:12.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The 6 biggest no-shows of The Game Awards",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-6-biggest-no-shows-of-the-game-awards/",
-          "summary": "Somehow Gabe didn't ride a superyacht through the back wall of the theater to announce Half-Life 3.",
-          "publishedAt": "2026-12-11T20:19:01.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "GOG's Winter Sale has more than 600 games on sale for less than $2",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/gogs-winter-sale-has-more-than-600-games-on-sale-for-less-than-usd2/",
-          "summary": "You might be surprised by what you can get for a toonie. You know what a toonie is, right?",
-          "publishedAt": "2026-12-11T20:06:20.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "How to reach Gamorga in Silksong",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/silksong-gamorga-bugs-adrift/",
-          "summary": "Find a way to land on the lightning-wracked island.",
-          "publishedAt": "2026-12-11T19:51:47.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "BioShock Movie Is Not A Cash Grab, Boss Says",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/bioshock-movie-is-not-a-cash-grab-boss-says/",
-          "summary": "BioShock series boss Rod Fergusson has provided an update on the long-in-development BioShock movie at Netflix, saying it's not a cash grab. Speaking to Variety , Fergusson said director Francis Lawrence is a person who \"cares deeply about the franchise and is pushing to tell the best story possible.\" \"It’s not like somebody who knows nothing about BioShock and it’s just a check,\" he said. \"And I think that’s really great because you can make the mistake of making a video game movie be too much of a video game or too much fan service.\" https://www.youtube.com/watch?v=MY6Kkd5XR3Q Fergusson said",
-          "publishedAt": "2026-12-11T19:12:41.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "All Silksong Squib Jig locations",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/silksong-squib-jig-locations/",
-          "summary": "Retrieve these strange bugs around the local islands.",
-          "publishedAt": "2026-12-11T19:10:15.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The Best TGA 2026 Trailers",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/videos/the-best-tga-2026-trailers/",
-          "summary": "Watch back some of the very best trailer announcements, reveals, updates and more from The Game Awards 2026 including Resident Evil: Requiem Echoes of Spencer DLC, Injustice 3, The Simpsons Hit and Run, Kingdom Hearts IV, Bioshock, Soulframe and more!",
-          "publishedAt": "2026-12-11T18:31:27.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Amplitude reveal Humankind 2's early access release date with a trailer about that meddling oaf, Mother Nature",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/amplitude-reveal-humankind-2s-early-access-release-date-with-a-trailer-about-that-meddling-oaf-mother-nature",
-          "summary": "Amplitude's 4X strategy game Humankind 2 will release into early access on March 16th, 2027, and the devs are celebrating with a new trailer, \"Mother Nature\". In Humankind 2, Mother Nature isn't just the usual personification of all things leafy, earthy and flourishing. She is also a named system - a simulation of climate change across many centuries. Whether personification or system, she is a fickle piece of shit. Nice town you've got here, emerging hominids! Be a shame if somebody were to randomly drop a cheeky little Ice Age on it. Be a shame if all of those wheatfields turned into a swamp",
-          "publishedAt": "2026-12-11T18:27:20.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The BioShock Memento Mori Trailer Was Supposed To Confuse You, Dev Says",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/the-bioshock-memento-mori-trailer-was-supposed-to-confuse-you-dev-says/",
-          "summary": "One of the big reveals from The Game Awards was the first trailer for the next BioShock game, Memento Mori . The trailer was puzzling to say the least, and that was by design, according to the developers. BioShock boss Rod Fergusson told Variety that the CG trailer was meant to \"speak for itself\" and encourage people to \"start to speculate\" about what's going on. https://www.youtube.com/watch?v=MY6Kkd5XR3Q \"We’ve heard the rumors of what people think the game will be about, and it’s kind of why you see us starting in the place that you started at [in the announcement teaser],\" he said. \"And pe",
-          "publishedAt": "2026-12-11T18:25:36.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Why Is The Injustice 3 TGA Trailer Lying To Me?",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/why-is-the-injustice-3-tga-trailer-lying-to-me/",
-          "summary": "I feel like I'm losing my mind. I acknowledge that superhero comics have always adopted a loose definition of mortality and canon, so what's true today may not be tomorrow. But this Injustice 3 trailer that debuted during The Game Awards is really bugging me out. How are all these people alive? By these people, I mean John Stewert, Batwoman, and Beast Boy. In the trailer, we see John use his ring to form a brick-wall construct to try (and fail) to stop Killer Croc from charging him, and then follow up with a steel wall to try (and fail) to stop Killer Croc from charging him. Cool moment. Terri",
-          "publishedAt": "2026-12-11T18:25:35.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Exodus might not be the Mass Effect successor I'm looking for",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/exodus-might-not-be-the-mass-effect-successor-im-looking-for/",
-          "summary": "If only because I really want everyone to stop talking.",
-          "publishedAt": "2026-12-11T18:23:25.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "How to complete Strength of the Sea in Silksong",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/silksong-strength-of-the-sea-riddle-solution/",
-          "summary": "Ring all four bells across Sharpshoal Reef to solve this riddle.",
-          "publishedAt": "2026-12-11T18:14:57.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "God Bless The Ring, Tifa Is Bringing Ehrgeiz Back In Street Fighter 6",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/god-bless-the-ring-tifa-is-bringing-ehrgeiz-back-in-street-fighter-6/",
-          "summary": "Capcom-- when it wasn't busy not winning --dropped a new Street Fighter 6 trailer at The Game Awards, showing off Final Fantasy 7's Tifa Lockhart in action. As far as things go, this looked like a pretty standard Street Fighter 6 trailer, full of high-energy attacks, special moves, and meter-burning offense that shows off the fan-favorite character. But if you look closer, you'll see Capcom has done its homework, as Tifa's materia-powered moveset pulls from not only classic and recent Final Fantasy 7 games, but also a fighting game you've probably forgotten about. As spotted online, one of Tif",
-          "publishedAt": "2026-12-11T18:09:24.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "How To Start The Sea of Sorrow DLC In Hollow Knight Silksong",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/how-to-start-the-sea-of-sorrow-dlc-in-hollow-knight-silksong/",
-          "summary": "Avast, me hearties! Hollow Knight Silksong ’s Sea of Sorrow DLC has finally made port, opening up a tantalizing new expansion to Hornet’s journey. However, rather than just loading in and immediately being prompted to set sail, you’ll have to uncover the means to actually access the content before you can take on a new wave of bilgebugs. Below, we’ll guide you from Bellhart to Bilgewater, down into Pharloom’s briny depths. The DLC is accessible as early as Act 2, though you’ll need the Faydown Cloak and Cling Grip abilities, as well as access to the Putrified Ducts. With that said, let’s get i",
-          "publishedAt": "2026-12-11T17:39:41.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "After more than 3 years in early access, Witchfire, the 'RPG shooter' where you do murders for the Vatican, is set to launch in February",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/after-more-than-3-years-in-early-access-witchfire-the-rpg-shooter-where-you-do-murders-for-the-vatican-is-set-to-launch-in-february/",
-          "summary": "It's finally time to meet the witch.",
-          "publishedAt": "2026-12-11T17:29:05.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Ask a talking frog youth to turn his bangin' choons down in Exodus' demo, which feels as Mass Effecty as you'd think",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/ask-a-talking-frog-youth-to-turn-his-bangin-choons-down-in-exodus-demo-which-feels-as-mass-effecty-as-youd-think",
-          "summary": "There's a demo out for Mass Effecty sci-fi RPG Exodus and I've spent part of my Friday afternoon playing a bit of it, mainly to fit in with my colleagues . What's it like, you ask, eyes wide, jaw agape, massively effected by the potential revelations to come. Well, it's plenty Mass Effecty and I liked the bit where you can ask a space amphibian to stop bombarding your ears with pounding rhythms. Read more",
-          "publishedAt": "2026-12-11T17:25:30.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Armored Core Prisoner's Vigil is a bigger, gloomier mech game set in a cocooned world, with new co-op and manual aiming features",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/armored-core-prisoners-vigil-is-a-bigger-gloomier-mech-game-set-in-a-cocooned-world-with-new-co-op-and-manual-aiming-features",
-          "summary": "I never really got into Armored Core VI: Fires of Rubicon , the mecha combat series' big comeback after spending a decade in the dust, while From gave focus to Dark Souls and Elden Ring . I think it's probably one of those \"grumpy old man\" things, in hindsight: I grew up with the crunchy PS1 original , and Fires of Rubicon has far too many bright lights and bejangles and funnywhistles for my liking. Still, I'm cautiously interested in Armored Core Prisoner's Vigil , the seventh mainline instalment, which From announced at last night's Geoff Awards. It takes place in a highly class-divided huma",
-          "publishedAt": "2026-12-11T17:09:40.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "All Silksong Groll Egg locations: How to complete Egg Gathering",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/silksong-groll-egg-locations-egg-gathering/",
-          "summary": "Finish this request on the Pharloom Bay wish wall.",
-          "publishedAt": "2026-12-11T17:09:02.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The Best Mobile Games Of 2026 For iOS And Android",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/the-best-mobile-games-of-2026-for-ios-and-android/",
-          "summary": "Mobile games are denigrated by some due to some bad apples--those inundated with timers, ads, currencies, and push notifications that all care about you as a user rather than as a player . The very best are quite different, in some cases packaging the same great experiences from PC and console into a more portable package, or otherwise crafting something that bespoke for a phone or tablet. It's just those sorts of games we look for in identifying the best mobile games of the year. For the purposes of this list, we considered both games released since our last deliberations in early December 20",
-          "publishedAt": "2026-12-11T17:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Breathedge 2 — Early Access Trailer",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/videos/breathedge-2-early-access-trailer/",
-          "summary": "Breathedge 2 is available in Early Access! The Outskirts await. Explore yet more wreckage of civilization, survive in the vacuum of space, scavenge useful junk, and try not to suffocate before your time.",
-          "publishedAt": "2026-12-11T16:51:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Don&#8217;t Expect Future Remedy Games To Follow Control Resonant&#8217;s New Direction",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/dont-expect-future-remedy-games-to-follow-control-resonants-new-direction/",
-          "summary": "From neo-noir detective stories to time-breaking action, Remedy Entertainment has never been afraid to change gears between projects. With its two Control games, the studio shifted from a slow-burn mystery full of gunplay to faster, melee-driven action and larger-scale set pieces in Control Resonant , but don't expect that dramatic leap into a new style to become a template for every future Remedy release--it's simply what this specific story demanded. Speaking to GameSpot at The Game Awards , game director Mikael Kasurinen said that Control Resonant's action-heavy direction wasn't being treat",
-          "publishedAt": "2026-12-11T16:43:51.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "It feels like we're already in the cyberpocalypse",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/security/it-feels-like-were-already-in-the-cyberpocalypse/",
-          "summary": "Major cybersecurity incidents seem to be happening every day.",
-          "publishedAt": "2026-12-11T16:31:07.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "I grew up with Spyro, and I'm actually glad the new game'll be trying something new",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/i-grew-up-with-spyro-and-im-actually-glad-the-new-gamell-be-trying-something-new/",
-          "summary": "Old designs shouldn't dragon.",
-          "publishedAt": "2026-12-11T16:22:43.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "How to start Sea of Sorrow in Silksong",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/silksong-sea-of-sorrow-how-to-start-access/",
-          "summary": "Begin your voyage on Pharloom's seas.",
-          "publishedAt": "2026-12-11T15:49:12.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Bioshock Memento Mori looks like it's about an arctic bunker city, I said moments before a colleague pointed out that it's probably about head-shooty teleportation weirdness",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/bioshock-memento-mori-looks-like-its-about-an-arctic-bunker-city-i-said-moments-before-a-colleague-pointed-out-that-its-probably-about-head-shooty-teleportation-weirdness",
-          "summary": "BioShock 4 has been in the works a long time and was reported last year to be in trouble , with layoffs at developers Cloud Chamber following. The game's now resurfaced as BioShock Memento Mori, via a short teaser that only offers a very brief glimpse at what's in store. At first, I was sure the primary thing being teased was the setting of an underground city somwhere very cold. I'm now fairly certain the bigger takeaway is that it'll be a game about shooting yourself in the head a lot. Read more",
-          "publishedAt": "2026-12-11T15:25:10.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "That's five weeks of DDR5 spot price drops, people, is the memory crisis coming to an end? I wish it were so…",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/",
-          "summary": "Consumer demand might be dropping but there's no sign of module price drops or an end in AI demand.",
-          "publishedAt": "2026-12-11T14:19:27.000Z",
-          "tag": "News",
-          "_example": false
         }
       ]
     },
     {
       "id": "review",
       "title": "Reviews",
-      "generatedAt": "2026-12-11T21:36:31.000Z",
+      "generatedAt": "2026-12-12T20:41:42.000Z",
       "items": [
         {
           "title": "Tanuki: Pon’s Summer review – an adorable raccoon mends the world, one parcel at a time",
@@ -351,13 +351,13 @@
     {
       "id": "preview",
       "title": "Previews",
-      "generatedAt": "2026-12-11T21:36:31.000Z",
+      "generatedAt": "2026-12-12T20:41:42.000Z",
       "items": []
     },
     {
       "id": "dev",
       "title": "Game Dev",
-      "generatedAt": "2026-12-11T21:36:31.000Z",
+      "generatedAt": "2026-12-12T20:41:42.000Z",
       "items": [
         {
           "title": "Multiple devs call for free Palestine at Game Awards, bucking years-long trend",
