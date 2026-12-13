@@ -1,11 +1,191 @@
 {
-  "generated": "2026-12-12T20:41:42.000Z",
+  "generated": "2026-12-13T19:31:40.000Z",
   "feeds": [
     {
       "id": "gaming",
       "title": "Gaming News",
-      "generatedAt": "2026-12-12T20:41:42.000Z",
+      "generatedAt": "2026-12-13T19:31:40.000Z",
       "items": [
+        {
+          "title": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/",
+          "summary": "In this excerpt from the new book Knee-Deep in the '90s: The First-Person Shooters That Defined a Decade, id Software's founders discuss the early days of Doom's development.",
+          "publishedAt": "2026-12-13T19:31:40.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "If you're having trouble navigating Thief Remastered, one modder already has a great QoL compass mod",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/",
+          "summary": "One of the best ideas they had for Deadly Shadows.",
+          "publishedAt": "2026-12-13T18:41:21.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise/",
+          "summary": "Doing Leonida Justice.",
+          "publishedAt": "2026-12-13T18:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Anthony Gallegos, creative director of Subnautica 2, has 1,200 hours in Rainbow Six Siege: 'Because I work on Subnautica, people are like, oh, that dude must be some pacifist or something'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/anthony-gallegos-creative-director-of-subnautica-2-has-1-200-hours-in-rainbow-six-siege-because-i-work-on-subnautica-people-are-like-oh-that-dude-must-be-some-pacifist-or-something/",
+          "summary": "The aquatic survival sim's captain sails us through the waters of his Steam library.",
+          "publishedAt": "2026-12-13T17:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Streamer finally free from her torment after 799 consecutive days of trashing the same Armored Core 6 boss",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/streamer-finally-free-from-her-torment-after-799-consecutive-days-of-trashing-the-same-armored-core-6-boss/",
+          "summary": "\"YOU CAN REST.\"",
+          "publishedAt": "2026-12-13T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Marathon is getting PvE Cryo Archive later this month and a new map in March next year: 'This one's definitely leaning more into the \"alien and weird\"'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-pve-cryo-archive-later-this-month-and-a-new-map-in-march-next-year-this-ones-definitely-leaning-more-into-the-alien-and-weird/",
+          "summary": "A new upgrade system for shells is also coming in 2027.",
+          "publishedAt": "2026-12-13T15:50:27.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Dawn of War 4 has made me embrace evil, immortal machines",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rts/dawn-of-war-4-has-made-me-embrace-evil-immortal-machines/",
+          "summary": "These cold, uncaring automatons have wormed their way into my heart.",
+          "publishedAt": "2026-12-13T15:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "'GZDoom is officially dead': GitHub page for the popular Doom sourceport gets archived one year after dramatic community split",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/gzdoom-is-officially-dead-github-page-for-the-popular-doom-sourceport-gets-archived-one-year-after-dramatic-community-split/",
+          "summary": "The sourceport has largely been supplanted by UZDoom over the last twelve months.",
+          "publishedAt": "2026-12-13T14:15:48.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Play It Now: Am I Nima Might Just Be The Smartest Horror Game Of The Year",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/play-it-now-am-i-nima-might-just-be-the-smartest-horror-game-of-the-year/",
+          "summary": "I have a complicated relationship with my mother. As one of nine children born to a woman who had her first child at the tender age of 18, I don’t think she was emotionally prepared for the complexities of motherhood, or how a parent's experiences can impact those they bring into this world. Not to say I had a terrible childhood. Far from it. But I was a melting pot of mental illness growing up who was passed between countless medical professionals trying to find out exactly what was up with me. And my mum was with me every step of the way.&nbsp; She was a guiding hand that made mistakes, but ",
+          "publishedAt": "2026-12-13T13:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
+          "summary": "Passwords and payment information remain secure, according to developer Fenris Creations.",
+          "publishedAt": "2026-12-13T12:24:13.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "There may be eldritch tentacles hunting my train, but I don't want to stop talking to Dreadline Express's characters with playing cards",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/there-may-be-eldritch-tentacles-hunting-my-train-but-i-dont-want-to-stop-talking-to-dreadline-expresss-characters-with-playing-cards",
+          "summary": "What's that chuff chuff chuff sound? It's hard to tell at this distance, but could it be the steam train from the Polar Express? Is affable international treasure Tom Hanks coming to a stop at Advent Calendar Station to take us on a festive adventure? My, it's going at quite the clip. Hurtling around the corner, it looks to be barely keeping on the tracks. I don't remember the train in Robert Zemeckis' film travelling under such a bloody red sky... Was it always being chased by quite so many tentacles? Ah, the Polar Express isn't due into Advent Calendar station until 12.04, this must be... Dr",
+          "publishedAt": "2026-12-13T12:00:10.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Sunday Papers",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-sunday-papers-840",
+          "summary": "Sundays are for finally getting over jetlag. A week of waking up at 4am to stare at the ceiling cursing your brain's inability to cope with a minor thing like passing through nine timezones must come to an end, surely. Of course, if you do find yourself lying in bed early in the morning and refusing to get out of bed, then you probably need something to read. This is how I've been keeping myself entertained in the silly hours. Read more",
+          "publishedAt": "2026-12-13T10:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
+          "summary": "Vote for Ulala, you cowards.",
+          "publishedAt": "2026-12-13T04:00:56.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "I Really Want To Like Stage Tour But&#8230;",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/videos/i-really-want-to-like-stage-tour-but/",
+          "summary": "Stage Tour is just an ok game that lacks the flair of its predecessor or the customization and community support of freeware games like Clone Hero.",
+          "publishedAt": "2026-12-13T04:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Witcher 4's narrative director says, 'The books are our Bible'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
+          "summary": "Thou shalt not.",
+          "publishedAt": "2026-12-13T01:41:30.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Witcher 4 is taking cues from Cyberpunk 2077's character building and interactive cutscenes: 'Players can play Ciri in some quite different ways'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
+          "summary": "New school witchering.",
+          "publishedAt": "2026-12-12T23:15:23.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Probably Stolen gets its first big update, letting you live your junk life dreams, recycle, and get the need for a random midnight snack",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/probably-stolen-gets-its-first-big-update-letting-you-live-your-junk-life-dreams-recycle-and-get-the-need-for-a-random-midnight-snack",
+          "summary": "Another week, another Probably Stolen update! This time it's a fairly juicy one, the first major one in fact, previously teased in a roadmap last month . It's called the Junker update, bringing in a suite of additions but namely a new starting scenario. This starting scenario is called, appropriately, The Junker, and is explained as follows: \"Before the mentor found you, you were a scavenger, poor but with solid reputation. Despite your training, you never forget your past, and have even repurposed your old equipment for your new occupation.\" Read more",
+          "publishedAt": "2026-12-12T22:53:50.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "GTA 6 Is Just A Cozy Life Sim With Guns",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-is-just-a-cozy-life-sim-with-guns/",
+          "summary": "Like every previous entry in the franchise, Grand Theft Auto 6 has been marketed as a game that is largely about stealing cars, breaking the law, and outrunning the cops. So when I asked my boyfriend what he'd been getting up to in Vice City, I was a bit surprised to hear he hadn't been doing all that much car-stealing, law-breaking, or cop-evasion. \"I've mostly been fishing, fixing up my house, and just driving around,\" he told me early in his playthrough. Given the fact that the very first thing I did in-game was accidentally beat up a random tattoo artist , I joked that he was playing GTA 6",
+          "publishedAt": "2026-12-12T22:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Final Fantasy Tactics writer's next game Lost Order is rife with themes of class struggle because so many people \"are kind of facing these problems right now\"",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/final-fantasy-tactics-writers-next-game-lost-order-is-rife-with-themes-of-class-struggle-because-so-many-people-are-kind-of-facing-these-problems-right-now",
+          "summary": "To be honest with you, seeing the re-reveal of Lost Order earlier this week at The Geoffies meant very little to me because I hadn't even heard of it. Imagine my surprise when hearing that it's a game that was announced a decade ago and somehow wasn't cancelled! But as much good reason as there is to be wary of gacha games and their predatory practices, the game's writer, Final Fantasy Tactic's own Yasumi Matsuno, has coloured me intrigued by explicitly acknowledging it as a political game. Read more",
+          "publishedAt": "2026-12-12T21:50:40.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Before Queen's Domain, its devs released a free, cursed, scatological Legend of Zelda parody⁠—and there's weirdly a lot here for QD fans",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/before-queens-domain-its-devs-released-a-free-cursed-scatological-legend-of-zelda-parody-and-theres-weirdly-a-lot-here-for-qd-fans/",
+          "summary": "I'm telling you, The Legend of Melda has Lore Implications.",
+          "publishedAt": "2026-12-12T21:02:18.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development",
           "source": "PC Gamer",
@@ -95,193 +275,13 @@
           "publishedAt": "2026-12-12T17:00:55.000Z",
           "tag": "News",
           "_example": false
-        },
-        {
-          "title": "The Best PS5 Games Of 2026 According To Metacritic",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/the-best-ps5-games-of-2026-according-to-metacritic/",
-          "summary": "It's the sixth year of the PS5 era, but 2026 was challenging for Sony. Amid global instability and rising component costs, the PS5 became more expensive than ever, but several big games helped the hardware reach a milestone of 100 million units sold worldwide. Titles like GTA 6 and Resident Evil Requiem made a strong case for owning a PS5, and while Sony's first-party output was smaller than in previous years, it still had a few surprises up its sleeve. Overall, a few trends emerged throughout 2026, including the dominance of Japanese studios. Capcom had four of the best-reviewed games this ye",
-          "publishedAt": "2026-12-12T17:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "How much customisation is too much customisation in MMOs?",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/mmo/how-much-customisation-is-too-much-customisation-in-mmos/",
-          "summary": "What's the benchmark?",
-          "publishedAt": "2026-12-12T17:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "How to complete Reelers' Rite in Silksong",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/silksong-reelers-rite-reelbug-locations/",
-          "summary": "Catch 12 reelbugs for Saltservant Scratch.",
-          "publishedAt": "2026-12-12T16:25:20.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "How to fish in Silksong",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/silksong-how-to-fish/",
-          "summary": "Unlock the ability to catch reelbugs on Pharloom's seas.",
-          "publishedAt": "2026-12-12T16:25:12.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Rock Band And Guitar Hero Successor Stage Tour Is Not The Smash-Hit We Were Hoping For",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/rock-band-and-guitar-hero-successor-stage-tour-is-not-the-smash-hit-we-were-hoping-for/",
-          "summary": "Ahead of its recent release, we got to go hands on with Stage Tour, the much-anticipated successor of sorts to the Guitar Hero and Rock Band franchises. Unfortunately, while there is a decent foundation here, Stage Tour lacks the flair of its predecessors and the community support of other projects that have attempted to keep that flame alive, like Clone Hero. That's the takeaway from GameSpot senior producer Jean-Luc Seipke, who summarizes their impressions of Stage Tour in the video below. The actual hardware itself is very good, with well-built guitars and a modular drum kit, which means it",
-          "publishedAt": "2026-12-12T16:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Resident Evil Fragments is the lore drop I've been craving from Capcom—here's what I think we'll see in the anthology series",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/resident-evil/resident-evil-fragments-is-the-lore-drop-ive-been-craving-from-capcom-heres-what-i-think-well-see-in-the-anthology-series/",
-          "summary": "Good news evil residents, we're going back to Arklay Mansion.",
-          "publishedAt": "2026-12-12T16:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Undead Labs studio head says that surviving the summer after Xbox's departure 'was like catching falling knives every day'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/survival-crafting/undead-labs-studio-head-says-that-surviving-the-summer-after-xboxs-departure-was-like-catching-falling-knives-every-day/",
-          "summary": "\"I had mentally prepared for the situation that we found ourselves in.\"",
-          "publishedAt": "2026-12-12T15:41:46.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "All Hidden Bunker Locations In GTA 6",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-hidden-bunker-locations/",
-          "summary": "The state of Leonida, inspired by Florida in the United States, hides many secrets in Grand Theft Auto 6 . Some of these are located in long-forgotten facilities of a bygone era. Others are found in fortified compounds of doomsday preppers. Many of these even require you to have the right code. We tell you everything you need to know about the hidden bunkers in the game. That said, because of the topic at hand, do expect a few spoilers . In This Article President Russo’s bunkers Freddie’s bunker The doomsday prepper’s bunker The Frampton Island bunker The underwater Burg habs President Russo’s",
-          "publishedAt": "2026-12-12T15:00:34.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Mandrake is the only rural life sim in which the rivers will loudly object to overfishing: 'It rather resents the whole affair'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/life-sim/mandrake-is-the-only-rural-life-sim-in-which-the-rivers-will-loudly-object-to-overfishing-it-rather-resents-the-whole-affair/",
-          "summary": "Britain’s best roguelike writers are taking on Stardew Valley.",
-          "publishedAt": "2026-12-12T15:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Where To Find All Space Debris For The GTA 6 Powdered Sugar Cheat",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-space-debris-powdered-sugar-cheat/",
-          "summary": "The world of Grand Theft Auto 6 is filled with dazzling lights, at least in major cities. Go out into the wilderness, and your environment might turn pitch black at night. That said, there’s something called the Powdered Sugar cheat, which brightens up your surroundings. However, you must discover all space debris first. In This Article The space debris and Flight C0-B8 C0-B8 Debris location C0-B8 Fairing location C0-B8 Engine location The Powdered Sugar cheat code The escape pod The space debris and Flight C0-B8 The GTA 6 space debris actually refer to fragments of Flight C0-B8. This was cons",
-          "publishedAt": "2026-12-12T14:59:04.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "All Fences In GTA 6 And What To Sell Them",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/all-fences-in-gta-6-and-what-to-sell-them/",
-          "summary": "Across Leonida, certain NPCs will take whatever illegal goods you have, sell them, and immediately wire the cash from the sale into your BuckMe account. These NPCs are known as fences, and they're among the most important characters in Grand Theft Auto 6 . Whether you're breaking into bank vaults to steal marked bills or stealing drugs from an Illegal Operation , fences are the only way for you to see real profits from your crimes. However, not every fence is created equal, and some pay out far more for certain items than others. Using a fence a lot can even earn you better payouts with them o",
-          "publishedAt": "2026-12-12T14:57:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "One of the BioShock remake's 'starting points' was to ask Ken Levine 'What do you wish you could have done better in the original game?'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/one-of-the-bioshock-remakes-starting-points-was-to-ask-ken-levine-what-do-you-wish-you-could-have-done-better-in-the-original-game/",
-          "summary": "\"Having that information from Ken has really allowed us to be able to move forward.\"",
-          "publishedAt": "2026-12-12T13:43:24.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Play It Now: Who Needs Bloodborne Remastered Now That There&#8217;s Bloodborne For Bisexuals",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/play-it-now-who-needs-bloodborne-remastered-now-that-theres-bloodborne-for-bisexuals/",
-          "summary": "I look around the cavernous prison cell with empty doll eyes, and I concede that I probably don't need a mythical 60fps Bloodborne patch anymore. The Prison of Husks demo that's now available ahead of the game's January 27 launch satisfies the same desire for bruises Bloodborne gave me in 2015 by invoking FromSoftware's ruined castles and memorable shattered doll. I'm falling for a thoroughly Gothic soulslike all over again. But this time, my love feels severely bisexual. Bloodborne made me daydream about its teary Plain Doll character from a distance; each time I replay the game, she helps me",
-          "publishedAt": "2026-12-12T13:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The developers of Exodus are 'sad' about BioWare's closure, but want to think of it as more of an 'opportunity': 'We would love someday to be a titan in the industry'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/the-developers-of-exodus-are-sad-about-biowares-closure-but-want-to-think-of-it-as-more-of-an-opportunity-we-would-love-someday-to-be-a-titan-in-the-industry/",
-          "summary": "\"Exodus is our first attempt and first step towards hopefully doing that.\"",
-          "publishedAt": "2026-12-12T12:22:48.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Subnautica 2 is a tour of familiar waters, but it's got depth and mystery to spare",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/subnautica-2-is-a-tour-of-familiar-waters-but-its-got-depth-and-mystery-to-spare",
-          "summary": "As you cross the halfway mark of this year's Advent Calendar, you find the next door simply won't budge. After attempting again, but with your hand wrapped in a tea towel, you finally yank it open, and are met with a wall of beautifully blue water, its salty magnificence smashing into your face and filling your lungs in moments. Ah, classic pressure move. It's Subnautica 2 ! Read more",
-          "publishedAt": "2026-12-12T12:00:20.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "What are we all playing this weekend?",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-412",
-          "summary": "With Christmas barreling towards us like a loose bear wearing a festive hat, this weekend is one to curl up in a ball and play dead. By which I of course mean, stay in bed and hide from the extensive and growing todo list. But, alas, as is so often the case with bears, you have to tackle the thing head on, clicky pen in hand. Presents need to be picked, bought, and packed. Suitcases need to go into the loft, backpacks need to come out. The freezer needs to be audited, carpets need to be hoovered, plants need to be watered. Life currently feels horribly disordered and only a weekend of chores w",
-          "publishedAt": "2026-12-12T08:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Amazon Luna’s Latest Releases Discussed",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/videos/amazon-lunas-latest-releases-discussed/",
-          "summary": "Gamespot hosts discuss the latest releases and the new musical trailer spotlighting what’s on Amazon Luna.",
-          "publishedAt": "2026-12-12T01:08:08.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Zombie Games Are So Back",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/zombie-games-2027/",
-          "summary": "I've said it many times in my writing career: I'll never grow bored of zombie games. Give me a new Left 4 Dead-like or a sprawling post-apocalypse like State of Decay or Days Gone annually, and I'll dive into each of them with the zeal of a kid on Christmas. That's why I try to take good care of our best zombie games list--the genre has always been one of my favorites. Looking ahead to 2027, it seems the gifts will keep on coming. Adding The Game Awards' 2026 announcements to previously revealed projects, at least 10 zombie games are coming out next year that have me intrigued, and likely even",
-          "publishedAt": "2026-12-12T00:24:52.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The BioShock remake will 'fully realize' Rapture in a way the original game never could: 'There were so many places where we scaled back our ambitions ... now, we can bring that vision fully to life'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/the-bioshock-remake-will-fully-realize-rapture-in-a-way-the-original-game-never-could-there-were-so-many-places-where-we-scaled-back-our-ambitions-now-we-can-bring-that-vision-fully-to-life/",
-          "summary": "In case you've forgotten, it's been almost 20 years since the first BioShock, and technology has come a long way since then.",
-          "publishedAt": "2026-12-11T22:48:52.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "How To Solve The Strength of The Sea Riddle In Hollow Knight Silksong Sea of Sorrow",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/how-to-solve-the-strength-of-the-sea-riddle-in-hollow-knight-silksong-sea-of-sorrow/",
-          "summary": "The start of your Hollow Knight Silksong Sea of Sorrow journey requires a fair amount of island hopping. From your initial exploration of Pharloom Bay, out to sea towards Twin Isles and beyond, each isle bears some clue as to how Hornet’s journey can be progressed. Eventually, you’ll arrive on Sharpshoal Reef, and its devilish riddle may leave you scratching your head. As you explore, you’ll come across a Wish, Strength of the Sea, which requires you to ring the four bells scattered across the reef in a specific order and a certain number of times. Of course, you can make note of each bell you",
-          "publishedAt": "2026-12-11T21:36:31.000Z",
-          "tag": "News",
-          "_example": false
         }
       ]
     },
     {
       "id": "review",
       "title": "Reviews",
-      "generatedAt": "2026-12-12T20:41:42.000Z",
+      "generatedAt": "2026-12-13T19:31:40.000Z",
       "items": [
         {
           "title": "Tanuki: Pon’s Summer review – an adorable raccoon mends the world, one parcel at a time",
@@ -351,13 +351,13 @@
     {
       "id": "preview",
       "title": "Previews",
-      "generatedAt": "2026-12-12T20:41:42.000Z",
+      "generatedAt": "2026-12-13T19:31:40.000Z",
       "items": []
     },
     {
       "id": "dev",
       "title": "Game Dev",
-      "generatedAt": "2026-12-12T20:41:42.000Z",
+      "generatedAt": "2026-12-13T19:31:40.000Z",
       "items": [
         {
           "title": "Multiple devs call for free Palestine at Game Awards, bucking years-long trend",
