@@ -1,278 +1,278 @@
 {
-  "generated": "2026-12-13T19:31:40.000Z",
+  "generated": "2026-12-14T21:33:23.000Z",
   "feeds": [
     {
       "id": "gaming",
       "title": "Gaming News",
-      "generatedAt": "2026-12-13T19:31:40.000Z",
+      "generatedAt": "2026-12-14T21:33:23.000Z",
       "items": [
         {
-          "title": "Was Doom really 3D or was it '2.5D'? The creators of the most influential FPS ever discuss their bold promise to create 'the biggest PC breakthrough ever'",
+          "title": "Crowning the greatest FPS mode of all time through 1v1 combat—THE FINALS!",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/was-doom-really-3d-or-was-it-2-5d-the-creators-of-the-most-influential-fps-ever-discuss-their-bold-promise-to-create-the-biggest-pc-breakthrough-ever/",
-          "summary": "In this excerpt from the new book Knee-Deep in the '90s: The First-Person Shooters That Defined a Decade, id Software's founders discuss the early days of Doom's development.",
-          "publishedAt": "2026-12-13T19:31:40.000Z",
+          "url": "https://www.pcgamer.com/games/fps/crowning-the-greatest-fps-mode-of-all-time-through-1v1-combat-the-finals/",
+          "summary": "It all comes down to this: Team Deathmatch or Capture the Flag?",
+          "publishedAt": "2026-12-14T21:33:23.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "If you're having trouble navigating Thief Remastered, one modder already has a great QoL compass mod",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/sim/if-youre-having-trouble-navigating-thief-remastered-one-modder-already-has-a-great-qol-compass-mod/",
-          "summary": "One of the best ideas they had for Deadly Shadows.",
-          "publishedAt": "2026-12-13T18:41:21.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise/",
-          "summary": "Doing Leonida Justice.",
-          "publishedAt": "2026-12-13T18:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Anthony Gallegos, creative director of Subnautica 2, has 1,200 hours in Rainbow Six Siege: 'Because I work on Subnautica, people are like, oh, that dude must be some pacifist or something'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/anthony-gallegos-creative-director-of-subnautica-2-has-1-200-hours-in-rainbow-six-siege-because-i-work-on-subnautica-people-are-like-oh-that-dude-must-be-some-pacifist-or-something/",
-          "summary": "The aquatic survival sim's captain sails us through the waters of his Steam library.",
-          "publishedAt": "2026-12-13T17:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Streamer finally free from her torment after 799 consecutive days of trashing the same Armored Core 6 boss",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/streamer-finally-free-from-her-torment-after-799-consecutive-days-of-trashing-the-same-armored-core-6-boss/",
-          "summary": "\"YOU CAN REST.\"",
-          "publishedAt": "2026-12-13T16:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Marathon is getting PvE Cryo Archive later this month and a new map in March next year: 'This one's definitely leaning more into the \"alien and weird\"'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-pve-cryo-archive-later-this-month-and-a-new-map-in-march-next-year-this-ones-definitely-leaning-more-into-the-alien-and-weird/",
-          "summary": "A new upgrade system for shells is also coming in 2027.",
-          "publishedAt": "2026-12-13T15:50:27.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Dawn of War 4 has made me embrace evil, immortal machines",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rts/dawn-of-war-4-has-made-me-embrace-evil-immortal-machines/",
-          "summary": "These cold, uncaring automatons have wormed their way into my heart.",
-          "publishedAt": "2026-12-13T15:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "'GZDoom is officially dead': GitHub page for the popular Doom sourceport gets archived one year after dramatic community split",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/gzdoom-is-officially-dead-github-page-for-the-popular-doom-sourceport-gets-archived-one-year-after-dramatic-community-split/",
-          "summary": "The sourceport has largely been supplanted by UZDoom over the last twelve months.",
-          "publishedAt": "2026-12-13T14:15:48.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Play It Now: Am I Nima Might Just Be The Smartest Horror Game Of The Year",
+          "title": "The Witcher 4 Dev Discusses Moving On From Geralt",
           "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/play-it-now-am-i-nima-might-just-be-the-smartest-horror-game-of-the-year/",
-          "summary": "I have a complicated relationship with my mother. As one of nine children born to a woman who had her first child at the tender age of 18, I don’t think she was emotionally prepared for the complexities of motherhood, or how a parent's experiences can impact those they bring into this world. Not to say I had a terrible childhood. Far from it. But I was a melting pot of mental illness growing up who was passed between countless medical professionals trying to find out exactly what was up with me. And my mum was with me every step of the way.&nbsp; She was a guiding hand that made mistakes, but ",
-          "publishedAt": "2026-12-13T13:00:00.000Z",
+          "url": "https://www.gamespot.com/articles/the-witcher-4-dev-discusses-moving-on-from-geralt/",
+          "summary": "The Witcher 4 kicks off a new trilogy of The Witcher games that feature Ciri, not Geralt, as the main character. Geralt will still appear in The Witcher 4, and there are still more Geralt stories to come. Game director Philip Weber told GameSpot that The Witcher 3's Blood and Wine expansion established \"a bit of an ending\" for Geralt. However, Weber said, \"It doesn't mean that Geralt can never appear again--you see that in this trailer [for The Witcher 4] and you with Songs of the Past.\" At the same time, Weber said, \"We also wanted to make sure to not fall into the trap of just doing the same",
+          "publishedAt": "2026-12-14T21:01:22.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters are yours'",
+          "title": "Lady Gaga answers our Witcher 4 questions: 'We really love the players'",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
-          "summary": "Passwords and payment information remain secure, according to developer Fenris Creations.",
-          "publishedAt": "2026-12-13T12:24:13.000Z",
+          "url": "https://www.pcgamer.com/games/the-witcher/lady-gaga-answers-our-witcher-4-questions-we-really-love-the-players/",
+          "summary": "Gamers: The original Little Monsters.",
+          "publishedAt": "2026-12-14T20:38:16.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "There may be eldritch tentacles hunting my train, but I don't want to stop talking to Dreadline Express's characters with playing cards",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/there-may-be-eldritch-tentacles-hunting-my-train-but-i-dont-want-to-stop-talking-to-dreadline-expresss-characters-with-playing-cards",
-          "summary": "What's that chuff chuff chuff sound? It's hard to tell at this distance, but could it be the steam train from the Polar Express? Is affable international treasure Tom Hanks coming to a stop at Advent Calendar Station to take us on a festive adventure? My, it's going at quite the clip. Hurtling around the corner, it looks to be barely keeping on the tracks. I don't remember the train in Robert Zemeckis' film travelling under such a bloody red sky... Was it always being chased by quite so many tentacles? Ah, the Polar Express isn't due into Advent Calendar station until 12.04, this must be... Dr",
-          "publishedAt": "2026-12-13T12:00:10.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The Sunday Papers",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-sunday-papers-840",
-          "summary": "Sundays are for finally getting over jetlag. A week of waking up at 4am to stare at the ceiling cursing your brain's inability to cope with a minor thing like passing through nine timezones must come to an end, surely. Of course, if you do find yourself lying in bed early in the morning and refusing to get out of bed, then you probably need something to read. This is how I've been keeping myself entertained in the silly hours. Read more",
-          "publishedAt": "2026-12-13T10:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
-          "summary": "Vote for Ulala, you cowards.",
-          "publishedAt": "2026-12-13T04:00:56.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "I Really Want To Like Stage Tour But&#8230;",
+          "title": "46 Years Later, Pac-Man&#8217;s World Is Getting Much Bigger",
           "source": "GameSpot",
-          "url": "https://www.gamespot.com/videos/i-really-want-to-like-stage-tour-but/",
-          "summary": "Stage Tour is just an ok game that lacks the flair of its predecessor or the customization and community support of freeware games like Clone Hero.",
-          "publishedAt": "2026-12-13T04:00:00.000Z",
+          "url": "https://www.gamespot.com/articles/46-years-later-pac-mans-world-is-getting-much-bigger/",
+          "summary": "I was in shock. I thought surely Pac-Man had been a long-standing staple of the Macy’s Thanksgiving Day Parade. But as Pac-Man senior director of brand development Susan Tran confirmed to me, 2025’s parade, celebrating the character’s 45th anniversary, was the first time the iconic yellow orb was ever represented in the show, a fact that even Tran was surprised by.&nbsp; In addition to Pac-Man’s returning to the parade this year, Macy’s historic department store on 34th St. and Herald Square in New York City is hosting a pop-up for the video game character through the end of January 2027. Alon",
+          "publishedAt": "2026-12-14T20:27:24.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "The Witcher 4's narrative director says, 'The books are our Bible'",
+          "title": "My hour with Wuthering Waves' big 4.0 update",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-narrative-director-says-the-books-are-our-bible/",
-          "summary": "Thou shalt not.",
-          "publishedAt": "2026-12-13T01:41:30.000Z",
+          "url": "https://www.pcgamer.com/games/rpg/my-hour-with-wuthering-waves-big-4-0-update/",
+          "summary": "Embers of the Everbright is the gacha RPG's biggest update yet.",
+          "publishedAt": "2026-12-14T20:21:23.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "The Witcher 4 is taking cues from Cyberpunk 2077's character building and interactive cutscenes: 'Players can play Ciri in some quite different ways'",
+          "title": "Half-Life 2 history book Raising the Bar is returning to print in 2027 with a new forward by Gabe Newell",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
-          "summary": "New school witchering.",
-          "publishedAt": "2026-12-12T23:15:23.000Z",
+          "url": "https://www.pcgamer.com/games/fps/half-life-2-history-book-raising-the-bar-is-returning-to-print-in-2027-with-a-new-forward-by-gabe-newell/",
+          "summary": "The updated edition of what is probably the best videogame book of all time will also feature new material on Half Life 2: Episode One and Two.",
+          "publishedAt": "2026-12-14T20:17:01.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Probably Stolen gets its first big update, letting you live your junk life dreams, recycle, and get the need for a random midnight snack",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/probably-stolen-gets-its-first-big-update-letting-you-live-your-junk-life-dreams-recycle-and-get-the-need-for-a-random-midnight-snack",
-          "summary": "Another week, another Probably Stolen update! This time it's a fairly juicy one, the first major one in fact, previously teased in a roadmap last month . It's called the Junker update, bringing in a suite of additions but namely a new starting scenario. This starting scenario is called, appropriately, The Junker, and is explained as follows: \"Before the mentor found you, you were a scavenger, poor but with solid reputation. Despite your training, you never forget your past, and have even repurposed your old equipment for your new occupation.\" Read more",
-          "publishedAt": "2026-12-12T22:53:50.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "GTA 6 Is Just A Cozy Life Sim With Guns",
+          "title": "Giving KOTOR Remake&#8217;s Protagonist A Voice Took Trust&#8230; And A Lot Of Text Messages",
           "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-is-just-a-cozy-life-sim-with-guns/",
-          "summary": "Like every previous entry in the franchise, Grand Theft Auto 6 has been marketed as a game that is largely about stealing cars, breaking the law, and outrunning the cops. So when I asked my boyfriend what he'd been getting up to in Vice City, I was a bit surprised to hear he hadn't been doing all that much car-stealing, law-breaking, or cop-evasion. \"I've mostly been fishing, fixing up my house, and just driving around,\" he told me early in his playthrough. Given the fact that the very first thing I did in-game was accidentally beat up a random tattoo artist , I joked that he was playing GTA 6",
-          "publishedAt": "2026-12-12T22:00:00.000Z",
+          "url": "https://www.gamespot.com/articles/giving-kotor-remakes-protagonist-a-voice-took-trust-and-a-lot-of-text-messages/",
+          "summary": "The remake of Knights of the Old Republic is adding modern touches like revised cinematics, and that means for the first time the protagonist will be a fully voiced role. The stage presentation at The Game Awards announced the role will be performed by actors Ben Starr and Alix Wilton Regan, and the two told GameSpot about their experiences collaborating to play the same character in the Star Wars universe. To start, when taking on a massive project like a KOTOR remake, Starr says it was important to find the humanity in it. \"When you're performing something like this and approaching it as an ",
+          "publishedAt": "2026-12-14T20:00:00.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Final Fantasy Tactics writer's next game Lost Order is rife with themes of class struggle because so many people \"are kind of facing these problems right now\"",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/final-fantasy-tactics-writers-next-game-lost-order-is-rife-with-themes-of-class-struggle-because-so-many-people-are-kind-of-facing-these-problems-right-now",
-          "summary": "To be honest with you, seeing the re-reveal of Lost Order earlier this week at The Geoffies meant very little to me because I hadn't even heard of it. Imagine my surprise when hearing that it's a game that was announced a decade ago and somehow wasn't cancelled! But as much good reason as there is to be wary of gacha games and their predatory practices, the game's writer, Final Fantasy Tactic's own Yasumi Matsuno, has coloured me intrigued by explicitly acknowledging it as a political game. Read more",
-          "publishedAt": "2026-12-12T21:50:40.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Before Queen's Domain, its devs released a free, cursed, scatological Legend of Zelda parody⁠—and there's weirdly a lot here for QD fans",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/before-queens-domain-its-devs-released-a-free-cursed-scatological-legend-of-zelda-parody-and-theres-weirdly-a-lot-here-for-qd-fans/",
-          "summary": "I'm telling you, The Legend of Melda has Lore Implications.",
-          "publishedAt": "2026-12-12T21:02:18.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
-          "summary": "It's also considering options for a potential acquisition, as a treat.",
-          "publishedAt": "2026-12-12T20:41:42.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "All hope is not lost for Wild Arms successor Armed Fantasia despite its apparent cancellation, as its devs share their intent to get it made",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/all-hope-is-not-lost-for-wild-arms-successor-armed-fantasia-despite-its-apparent-cancellation-as-its-devs-share-their-intent-to-get-it-made",
-          "summary": "Back in September, publisher 505 Games announced that they had decided to cancel Armed Fantasia , a spiritual successor to PS2 classic Wild Arms from former producer on the original games Akifumi Kaneko. It was an unsurprising disappointment to many, given that the game's Kickstarter, which doubled up as a crowdfunding campaign for a Shadow Hearts successor called Penny Blood , raised over &pound;2 million. But it doesn't seem like the game is as dead as the dodo just yet, as its devs have released a statement offering a small dash of hope. Read more",
-          "publishedAt": "2026-12-12T19:09:40.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The Chaotic Road Trip &#8211; Leonida Man: Chapter 2",
+          "title": "Saros Actor Reacts To Backlash: &#8220;I Don&#8217;t Like The Community&#8221;",
           "source": "GameSpot",
-          "url": "https://www.gamespot.com/videos/the-chaotic-road-trip-leonida-man-chapter-2/",
-          "summary": "The Leonida Man is back and he's taking a road trip. Join Jason as he makes his way across the state, and causes some chaos on the way.",
-          "publishedAt": "2026-12-12T19:00:00.000Z",
+          "url": "https://www.gamespot.com/articles/saros-actor-reacts-to-backlash-and-how-gaming-is-a-battleground/",
+          "summary": "Actor Rahul Kohli, who played the main character Arjun in this year's Saros, has said he's questioning if he wants to keep working on games, in part because of the community. He enjoyed working with developer Housemarque on the game, but after launch, when people shared their opinions, he began to lose faith. \"I don't know if it's controversial, but I don't like the community--sorry,” he told Polygon , as reported by Kotaku . “I think it's too much of a battleground. I think it's unfortunately been hijacked. I think there is a Venn diagram, like in TV and film, there's a little bit more forwar",
+          "publishedAt": "2026-12-14T19:40:57.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "How to use the Knight Sword in Path of Exile 2",
+          "title": "Saber Interactive chief hopes the Knights of the Old Republic remake 'will be the biggest remake ever'",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-knight-sword-quest-item/",
-          "summary": "It yearns to be returned to its rightful master.",
-          "publishedAt": "2026-12-12T18:23:00.000Z",
+          "url": "https://www.pcgamer.com/games/rpg/saber-interactive-chief-hopes-the-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever/",
+          "summary": "Aim high, right?",
+          "publishedAt": "2026-12-14T18:42:09.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "CD Projekt Red adds modders to Cyberpunk 2077 credits 'who contributed to foundations, tooling, or documentation of modding our game'",
+          "title": "KOTOR Remake Does Not Use GenAI, Dev Claims: &#8220;Only Humans&#8221;",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/kotor-remake-does-not-use-genai-dev-claims-only-humans/",
+          "summary": "One of the big announcements at The Game Awards was the re-reveal of the fan-favorite Star Wars game, Knights of the Old Republic. The developers did not use generative AI to build the game, however, not for art or coding. \"We like to say that we love Droids, but we don’t use AI. Only humans to make this game,\" co-game director Ivan Zorkić told Kotaku . The KOTOR remake is developed by Mad Head Games and Saber Interactive, with the support of rights-owner Lucasfilm Games. Mad Head Games is a subsidiary of Saber Interactive, and that company has leaned into using AI in game development in some ",
+          "publishedAt": "2026-12-14T18:34:45.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Mass Effect actor Mark Meer hasn't finished the series because he left his saves at BioWare: 'I will do a complete trilogy playthrough when I have 300 hours to spare'",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/cd-projekt-red-adds-modders-to-cyberpunk-2077-credits-who-contributed-to-foundations-tooling-or-documentation-of-modding-our-game/",
-          "summary": "A classy gesture.",
-          "publishedAt": "2026-12-12T18:06:18.000Z",
+          "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-actor-mark-meer-hasnt-finished-the-series-because-he-left-his-saves-at-bioware-i-will-do-a-complete-trilogy-playthrough-when-i-have-300-hours-to-spare/",
+          "summary": "Meer also hasn't experienced the DLC because he 'didn't have those' when he first played the games.",
+          "publishedAt": "2026-12-14T18:05:05.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "\"It's an opportunity\": Exodus devs Archetype are sad about the death of BioWare, but they are hoping they can hold a candle to the Mass Effect studio",
+          "title": "Steam Frame owner uses Gemini to fix 6 GHz wireless connection issues, hardware writer forced to admit AI can be useful sometimes once again",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/vr-hardware/steam-frame-owner-uses-gemini-to-fix-6-ghz-wireless-connection-issues-hardware-writer-forced-to-admit-ai-can-be-useful-sometimes-once-again/",
+          "summary": "Fair's fair.",
+          "publishedAt": "2026-12-14T17:59:07.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Foundational boomer shooter Dusk is about to get a co-op mode after almost 10 years",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/foundational-boomer-shooter-dusk-is-about-to-get-a-co-op-mode-after-almost-10-years/",
+          "summary": "Grab a bud and draw some blood as the retro FPS phenom expands its multiplayer options.",
+          "publishedAt": "2026-12-14T17:59:05.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "\"We're not saying our games are Hollywood games\": Witcher 4 devs CD Projekt say their celeb casting tends to be about doing \"larger-than-life\" characters justice",
           "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/its-an-opportunity-exodus-devs-archetype-are-sad-about-the-death-of-bioware-but-they-are-hoping-they-can-hold-a-candle-to-the-mass-effect-studio",
-          "summary": "I've not been totally convinced by what I've seen of Exodus so far, and have some nitpicky reservations over certain language choices , but I do feel for the position the devs are in. After all, it's an obvious spiritual successor to Mass Effect from former BioWare staffers, and, well, we all know the fate of that series and studio by now. Or, well, I would be feeling for them if they didn't sound so self-assured in their game. Read more",
-          "publishedAt": "2026-12-12T18:00:30.000Z",
+          "url": "https://www.rockpapershotgun.com/were-not-saying-our-games-are-hollywood-games-witcher-4-devs-cd-projekt-say-their-celeb-casting-tends-to-be-about-doing-larger-than-life-characters-justice",
+          "summary": "Now that I think about it, CD Projekt Red arguably missed a trick the other day by not declaring that Lady Gaga was playing the Hoff in The Witcher 4 and refusing to elaborate before skipping off stage. 'What?' the crowd would have said. 'Why's she playing David Hasselhoff in a Witcher game? Is this a new Witcher school, the school of the Hoff?' CD Projekt could then have gone 'No, silly, she's playing the Aurelia Vanderhoff' and at least two people might've chuckled. Anyway, in light of the Vanderhoff, the studio have offered a bit more insight as to why they cast big celebrities in their gam",
+          "publishedAt": "2026-12-14T17:45:30.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Grand Theft Auto: Vice City review (2003)",
+          "title": "Mass Effect Veteran Says BioWare Closure Was &#8220;Awful,&#8221; Hopes The Franchise Can Be Sold",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/mass-effect-veteran-says-bioware-closure-was-awful-hopes-the-franchise-can-be-sold/",
+          "summary": "One of the biggest stories in gaming this year was the closure of iconic and esteemed RPG studio BioWare and the cancellation of the next Mass Effect. Another voice has reacted to the news, with BioWare actor Alix Wilton Reagan saying it \"was awful\" and \"crushing,\" in part due to what she called the \"unceremonious manner\" in which it all went down. \"I think for whatever people think of their last few games, BioWare is such a titan of the video game industry, and many of the studios that are operating today and that are doing these big RPG worlds, they stand on the shoulders of the BioWare who ",
+          "publishedAt": "2026-12-14T17:29:47.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Tired Of Game Demo Slop? Discovery Days Wants To Help You Find The Good Stuff",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/tired-of-game-demo-slop-discovery-days-wants-to-help-you-find-the-good-stuff/",
+          "summary": "It's no secret that finding a good game demo is harder than ever. Steam Next Fest used to be the premier destination for getting an early look at games, but this year it devolved into a dumpster fire of slop . Fortunately, several initiatives are coming to plug that gap now that Valve is going back to the drawing board for future Next Fests, and you can add GameSpot alum Lucy James to the mix with her new project, Discovery Days Games Week . A week-long celebration of upcoming video games--and the people who make them--hosted by James of the lookingfor.game newsletter , the game discovery plat",
+          "publishedAt": "2026-12-14T17:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Lady Gaga Loves The Witcher 4&#8217;s Story And Its &#8216;Feminine Edge&#8217;",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/lady-gaga-loves-the-witcher-4s-story-and-its-feminine-edge/",
+          "summary": "When CD Projekt Red dropped a full trailer for The Witcher 4 at The Game Awards on Thursday, the biggest reveals weren't about the story, but rather the cast. The trailer was light on plot, but it revealed that The Witcher 4 would have major roles played by Dune: Prophecy star Travis Fimmel and pop superstar Lady Gaga. While most of the details remain secret--unsurprising, since The Witcher 4 isn't set to release until 2028--I had the chance to chat with Fimmel, Gaga, and new Ciri actor Ciara Berkeley just prior to The Game Awards, and they filled me in a little bit. Fimmel will play a witcher",
+          "publishedAt": "2026-12-14T17:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Best PC Games Of 2026 According To Metacritic",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/the-best-pc-games-of-2026-according-to-metacritic/",
+          "summary": "It's the end of the year, and once again, PC gaming has thrived even as users have dealt with rising component costs, a deluge of AI slop games, and console-makers reconsidering which games they're willing to port to PC. Looking back at that year, several interesting trends have emerged among the best-reviewed games--according to our sister site Metacritic--starting with how some of the best titles weren't sprawling live-service games or 100-hour open-world titles. Instead, critics rewarded games built around tight, hyper-specific visions with high review scores. House House (Big Walk), Yacht ",
+          "publishedAt": "2026-12-14T17:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "After pivoting to Web3 gaming and NFTs, Power Rangers: Battle for the Grid developer nWay is shutting down",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-vice-city-review-2003/",
-          "summary": "Viva anarchy - it's the finest, Day-Glo-est hour yet for the Grand Theft Auto series",
-          "publishedAt": "2026-12-12T18:00:00.000Z",
+          "url": "https://www.pcgamer.com/games/fighting/after-pivoting-to-web3-gaming-and-nfts-power-rangers-battle-for-the-grid-developer-nway-is-shutting-down/",
+          "summary": "The closure was announced by the company's CEO on LinkedIn.",
+          "publishedAt": "2026-12-14T16:42:23.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "House House pulls Untitled Goose Game from Xbox store, donates revenue to BDS movement",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/house-house-pulls-untitled-goose-game-from-xbox-store-donates-revenue-to-bds-movement/",
-          "summary": "This comes after House House dev Jake Strasser spoke in support of BDS at The Game Awards.",
-          "publishedAt": "2026-12-12T17:17:19.000Z",
+          "title": "Injustice 3 Has A New Batman, And He&#8217;s Already Got Some Experience Under The Cowl",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/injustice-3-has-a-new-batman-and-hes-already-got-some-experience-under-the-cowl/",
+          "summary": "NetherRealm's first two&nbsp;Injustice games were a reunion for the world's finest heroes, as both Kevin Conroy and George Newbern reprised their roles as Batman and Superman, respectively, in the fighting games. Sadly, Injustice 3 won't feature Conroy's distinct baritone voice, as he passed away in 2022 , but it will feature a familiar voice behind the cowl: Roger Craig Smith. Shortly after Injustice 3 was officially revealed at The Game Awards, NetherRealm confirmed that Newbern was returning to voice Superman and that Smith had stepped up to play Batman. \"There are no shoes to fill. They ca",
+          "publishedAt": "2026-12-14T16:33:22.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "As Symbiosis breathes a bit more life back into Marathon, Bungie detail new PvP modes and how that big March update will let you individualise your shell more",
+          "title": "A year after Doom modding drama spawned a shiny new fork, the source port that underpins tons of popular Doom mods has been archived",
           "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/as-symbiosis-breathes-a-bit-more-life-back-into-marathon-bungie-detail-new-pvp-modes-and-how-that-big-march-update-will-let-you-individualise-your-shell-more",
-          "summary": "With Marathon's latest not quite season Symbiosis underway, and seemingly doing relatively well for itself, Bungie are back with another blog talking even more about the future of the game. Obviously they want everyone to believe that they're committed to working on this game for the foreseeable future, but they've provided a nice outline of what to expect in terms of unique skill trees for shells and what's next for the beta of the shooter's Team Deathmatch and PvP modes. Read more",
-          "publishedAt": "2026-12-12T17:11:00.000Z",
+          "url": "https://www.rockpapershotgun.com/a-year-after-doom-modding-drama-spawned-a-shiny-new-fork-the-source-port-that-underpins-tons-of-popular-doom-mods-has-been-archived",
+          "summary": "A year and a bit ago, Edwin wrote about big drama in the Doom modding community. A rift emerged between the lead developer of GZDoom, a source port based on the Doom engine which has long served as the basis for umpteen Doom mods, and other members of the Doom modding community. Members of the latter camp splintered off to create their own fork, UZDoom. Since then, UZDoom's established itself as a viable alternative to or replacement for its older sibling, and now GZDoom looks to have been relegated to the annals of history. Read more",
+          "publishedAt": "2026-12-14T16:30:00.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Where to find Boatbug in Silksong",
+          "title": "Knights Of The Old Republic Remake Is Dropping The D&D Foundation",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/knights-of-the-old-republic-remake-is-dropping-the-dd-foundation/",
+          "summary": "The Knights of the Old Republic Remake is building on the foundation of the original BioWare classic, but modernizing and revising some elements . That means a more active combat system that we saw glimpses of in the debut trailer, and as many fans may have guessed, that also means the remake will no longer use Dungeons &amp; Dragons rule sets as its underlying structure. \"We're stepping away from D&amp;D-based,\" Saber Interactive co-founder Ivan Zorkić told GameSpot . \"However, as with everything in the game, we are trying to honor the intention of the original. So it's not identical; as I me",
+          "publishedAt": "2026-12-14T16:20:23.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "How The Knights Of The Old Republic Remake Is Staying True To The Original, But Changing",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/how-the-knights-of-the-old-republic-remake-is-staying-true-to-the-original-but-changing/",
+          "summary": "There's a wide array of approaches to video game remakes, so simply finding out a beloved classic is getting a remake isn't necessarily enough to pin down which approach it will be using. The Knights of the Old Republic Remake , coming from Saber Interactive and Mad Head Games, will be \"right in the middle\" of the remake spectrum, according to Mad Head founder Uroš Banješević. That means trying to capture the feeling that people remember, but not necessarily being beholden to the original's decisions. \"We're actually creating the game that people remember, not the game that the original was, b",
+          "publishedAt": "2026-12-14T16:20:02.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Sea of Sorrow is an excitingly unorthodox side-voyage for Hollow Knight: Silksong, despite serving the tyranny of fishing minigames",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/sea-of-sorrow-is-an-excitingly-unorthodox-side-voyage-for-hollow-knight-silksong-despite-serving-the-tyranny-of-fishing-minigames",
+          "summary": "When Team Cherry declared that Hollow Knight: Silksong &rsquo;s Sea of Sorrow was \"unlike anything we&rsquo;ve done before,\" I was satisfied to interpret that as a bit of marketing puffery over the DLC&rsquo;s scale. It&rsquo;s certainly filled my weekend, with its drenching climbs up salty cliff faces and all those hook-versus-needle duels against crews of pirate bugs. That, and the fact that it&rsquo;s free (a free thing! In 2026!), are enough to make Sea of Sorrow a worthwhile diversion on any climb through Pharloom. However, there is more to that line than a simple bigness brag. Revive as ",
+          "publishedAt": "2026-12-14T16:02:50.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Swen Vincke sniffs lizard semen and throws his dev team into a cauldron to announce Larian will reveal Divinity gameplay at PAX East",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/silksong-boatbug-location/",
-          "summary": "Track down your wayward gondolier.",
-          "publishedAt": "2026-12-12T17:00:55.000Z",
+          "url": "https://www.pcgamer.com/games/rpg/swen-vinke-sniffs-lizard-semen-and-throws-his-dev-team-into-a-cauldron-to-announce-larian-will-reveal-divinity-gameplay-at-pax-east/",
+          "summary": "\"Over an hour\" of gameplay coming in August.",
+          "publishedAt": "2026-12-14T15:52:12.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Ciri's actor for The Witcher 4 says she's been 'battling with my own imposter syndrome' but that 'it ties in quite well with Ciri's path to becoming a Witcher'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/ciris-actor-for-the-witcher-4-says-shes-been-battling-with-my-own-imposter-syndrome-but-that-it-ties-in-quite-well-with-ciris-path-to-becoming-a-witcher/",
+          "summary": "Steel cloud, silver lining.",
+          "publishedAt": "2026-12-14T14:21:26.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Knights of the Old Republic Remake no longer based on D&D mechanics, but 'it's still party-based, it's still tactical'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-no-longer-based-on-d-and-d-mechanics-but-its-still-party-based-its-still-tactical/",
+          "summary": "Unclear if I'll still be slamming the Power Attack button as much as I used to.",
+          "publishedAt": "2026-12-14T14:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The KOTOR Remake won't be word-for-word retelling the original: 'It's the same characters, it's the same story, but some things are a little bit different'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/the-kotor-remake-wont-be-word-for-word-retelling-the-original-its-the-same-characters-its-the-same-story-but-some-things-are-a-little-bit-different/",
+          "summary": "\"Muchu shaka paka.\"",
+          "publishedAt": "2026-12-14T14:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Pragmata's early builds were so rough that Capcom's QA team asked for 'that development time back' because it had been wasted",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/third-person-shooter/pragmatas-early-builds-were-so-rough-that-capcoms-qa-team-asked-for-that-development-time-back-because-it-had-been-wasted/",
+          "summary": "\"One good thing about the QA team at Capcom is they will give you very honest feedback.\"",
+          "publishedAt": "2026-12-14T13:48:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "I installed wheels on my gaming desk and this tiny upgrade has made a huge difference",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/gaming-desks/i-installed-wheels-on-my-gaming-desk-and-this-tiny-upgrade-has-made-a-huge-difference/",
+          "summary": "I've tested a few of Secretlab's new Magnus accessories and it's the casters I'm impressed with most.",
+          "publishedAt": "2026-12-14T13:36:54.000Z",
           "tag": "News",
           "_example": false
         }
@@ -281,7 +281,7 @@
     {
       "id": "review",
       "title": "Reviews",
-      "generatedAt": "2026-12-13T19:31:40.000Z",
+      "generatedAt": "2026-12-14T21:33:23.000Z",
       "items": [
         {
           "title": "Tanuki: Pon’s Summer review – an adorable raccoon mends the world, one parcel at a time",
@@ -351,14 +351,23 @@
     {
       "id": "preview",
       "title": "Previews",
-      "generatedAt": "2026-12-13T19:31:40.000Z",
+      "generatedAt": "2026-12-14T21:33:23.000Z",
       "items": []
     },
     {
       "id": "dev",
       "title": "Game Dev",
-      "generatedAt": "2026-12-13T19:31:40.000Z",
+      "generatedAt": "2026-12-14T21:33:23.000Z",
       "items": [
+        {
+          "title": "Power Rangers: Battle for the Grid developer nWay is shutting down",
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down",
+          "summary": "Shortly after announcing it is delisting its two Power Rangers titles, nWay has revealed that it is closing down completely.",
+          "publishedAt": "2026-12-14T16:31:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "Multiple devs call for free Palestine at Game Awards, bucking years-long trend",
           "source": "Game Developer",
