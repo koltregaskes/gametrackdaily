@@ -11,6 +11,14 @@
   const NOW = () => Date.now();
   const DAY = 24 * 60 * 60 * 1000;
   const LINEUP_STALE_AFTER_DAYS = 30;
+  const COVERAGE_DAYS = 14;
+  const UK_ZONE = "Europe/London";
+  const ukDay = new Intl.DateTimeFormat("en-CA", {
+    timeZone: UK_ZONE, year: "numeric", month: "2-digit", day: "2-digit",
+  });
+  const ukTime = new Intl.DateTimeFormat("en-GB", {
+    timeZone: UK_ZONE, dateStyle: "medium", timeStyle: "short",
+  });
 
   const PLATFORMS = {
     pc: { id: "pc", label: "PC", long: "Windows PC", css: "var(--pc)", schema: "Windows PC" },
@@ -168,18 +176,16 @@
     return {
       id: item.id,
       title: item.title,
-      date: item.date,
+      date: /^\d{4}-\d{2}-\d{2}$/.test(item.date) ? item.date : "",
       platforms: platforms.length ? platforms : ["pc"],
       launcher: item.launcher || item.launchers || inferLaunchers(item.platforms),
       hype: item.hype || (item.ours ? "ours" : "tracked"),
-      genre: item.genre || item.category || item.trackingState || "Tracked",
+      genre: item.genre || item.category || "",
       ours: Boolean(item.ours),
       source: item.source || "Public manifest",
       officialUrl: item.officialUrl || item.url,
       sourceUrl: item.sourceUrl,
       igdbUrl: item.igdbUrl,
-      trackingState: item.trackingState,
-      releaseWindow: item.releaseWindow,
       _example: Boolean(item._example),
     };
   }
@@ -195,22 +201,25 @@
   }
 
   function normaliseEvents(calendar) {
-    return (calendar.events || []).map((event) => ({
-      id: event.id,
-      title: event.title,
-      date: event.date,
-      endDate: event.endDate,
-      startAtUTC: eventInstant(event.startAt) || eventInstant(event.startAtUTC),
-      endAtUTC: eventInstant(event.endAt) || eventInstant(event.endAtUTC),
-      kind: event.kind || "event",
-      platforms: normalisePlatforms(event.platformFocus || event.platforms),
-      where: [event.venue, event.city].filter(Boolean).join(" · ") || event.where || "Online",
-      note: event.notes || event.note || "",
-      watch: event.watchUrl || event.officialUrl || "#",
-      watchLabel: event.watchLabel || "Watch event",
-      source: event.source || "Official event page",
-      status: event.status || "tracked",
-    })).sort((a, b) => (Date.parse(a.startAtUTC || a.date) || Infinity) - (Date.parse(b.startAtUTC || b.date) || Infinity));
+    return (calendar.events || []).map((event) => {
+      const startAtUTC = eventInstant(event.startAt) || eventInstant(event.startAtUTC);
+      return {
+        id: event.id,
+        title: event.title,
+        date: startAtUTC ? ukDay.format(Date.parse(startAtUTC)) : event.date,
+        endDate: event.endDate,
+        startAtUTC,
+        endAtUTC: eventInstant(event.endAt) || eventInstant(event.endAtUTC),
+        kind: event.kind || "event",
+        platforms: normalisePlatforms(event.platformFocus || event.platforms),
+        where: [event.venue, event.city].filter(Boolean).join(" · ") || event.where || "Online",
+        note: event.notes || event.note || "",
+        watch: event.watchUrl || event.officialUrl || "#",
+        watchLabel: event.watchLabel || "Watch event",
+        source: event.source || "Official event page",
+        status: event.status || "tracked",
+      };
+    }).sort((a, b) => (Date.parse(a.startAtUTC || a.date) || Infinity) - (Date.parse(b.startAtUTC || b.date) || Infinity));
   }
 
   function eventInstant(value) {
@@ -218,7 +227,7 @@
   }
 
   function isUpcomingEvent(event) {
-    return event.startAtUTC ? Date.parse(event.startAtUTC) >= NOW() : Boolean(event.date && event.date >= new Date(NOW()).toISOString().slice(0, 10));
+    return event.startAtUTC ? Date.parse(event.startAtUTC) >= NOW() : Boolean(event.date && event.date >= ukDay.format(NOW()));
   }
 
   function eventLiveUntil(event) {
@@ -231,7 +240,8 @@
   function eventTiming(event) {
     if (!event.startAtUTC) return `<span class="tag">Time pending</span>`;
     if (NOW() >= eventLiveUntil(event)) return `<span class="tag">Concluded</span>`;
-    return `<span class="countdown countdown--compact bignum" data-countdown="${esc(event.startAtUTC)}" data-countdown-end="${esc(new Date(eventLiveUntil(event)).toISOString())}" data-countdown-style="compact"></span>`;
+    const localTime = `<time datetime="${esc(event.startAtUTC)}">${esc(ukTime.format(Date.parse(event.startAtUTC)))} UK time</time>`;
+    return `${localTime}<span class="countdown countdown--compact bignum" data-countdown="${esc(event.startAtUTC)}" data-countdown-end="${esc(new Date(eventLiveUntil(event)).toISOString())}" data-countdown-style="compact"></span>`;
   }
 
   function normaliseNews(newsManifest) {
@@ -244,6 +254,7 @@
           t: item.title || item.t,
           src: item.source || item.src || feed.title,
           h: readableAge(item.publishedAt),
+          publishedAt: item.publishedAt,
           tag: item.tag || item.category || rail.title,
           platforms: normalisePlatforms(item.platforms || item.platformFocus),
           score: item.score,
@@ -255,6 +266,15 @@
       });
     });
     return fromManifest.length ? fromManifest : PROVISIONAL_NEWS;
+  }
+
+  function currentCoverage(items, rail) {
+    return items.filter((item) => {
+      if (item.feed !== rail) return false;
+      if (rail !== "review" && rail !== "preview") return true;
+      const published = Date.parse(item.publishedAt);
+      return published <= NOW() && NOW() - published <= COVERAGE_DAYS * DAY;
+    });
   }
 
   function railForFeed(feedId) {
@@ -283,7 +303,7 @@
 
   function sourceTimestamp(value, label) {
     const time = Date.parse(value);
-    return `<p class="copy">${esc(label)} source timestamp: ${Number.isFinite(time) ? `<time datetime="${esc(value)}">${esc(new Date(time).toISOString().replace("T", " ").replace("Z", " UTC"))}</time>` : "unavailable"}.</p>`;
+    return `<p class="copy">${esc(label)} source timestamp: ${Number.isFinite(time) ? `<time datetime="${esc(value)}">${esc(ukTime.format(time))} UK time</time>` : "unavailable"}.</p>`;
   }
 
   function publicStamp(value) {
@@ -326,10 +346,13 @@
       } catch { return undefined; }
     };
     const igdb = safeURL(release.igdbUrl);
-    const source = release.source || "Public manifest";
-    const sourceURL = safeURL(release.sourceUrl) || (source === "IGDB" ? igdb || "https://www.igdb.com/" : undefined);
+    const source = safeURL(release.sourceUrl);
     const official = safeURL(release.officialUrl);
-    return `<p class="copy" data-release-source>Source: ${sourceAnchor(sourceURL, source)}${release.trackingState ? `; provenance: ${esc(release.trackingState)}` : ""}${release.releaseWindow ? `; recorded window: ${esc(release.releaseWindow)}` : ""}${igdb && igdb !== sourceURL ? `; ${sourceAnchor(igdb, "IGDB record")}` : ""}${official && official !== sourceURL && official !== igdb ? `; ${sourceAnchor(official, "Official source")}` : ""}.</p>`;
+    const links = release.source === "IGDB"
+      ? [sourceAnchor(source || igdb || "https://www.igdb.com/", "IGDB")]
+      : igdb ? [sourceAnchor(igdb, "IGDB")] : [];
+    if (official && official !== igdb && official !== source) links.push(sourceAnchor(official, "Official source"));
+    return links.length ? `<p class="copy" data-release-source>Source: ${links.join(" · ")}.</p>` : "";
   }
 
   function normaliseLiteracy(manifest) {
@@ -351,12 +374,13 @@
     ]);
 
     const datedFutureReleases = (releaseCalendar.releases || [])
-      .filter((release) => release.date && new Date(`${release.date}T23:59:59Z`).getTime() >= NOW())
-      .map(normaliseRelease);
+      .map(normaliseRelease)
+      .filter((release) => release.date && release.date >= ukDay.format(NOW()))
+      .sort((a, b) => a.date.localeCompare(b.date));
     const usingProvisionalReleases = datedFutureReleases.length === 0;
 
     const undated = (releaseCalendar.undated || []).map(normaliseRelease);
-    const releases = (usingProvisionalReleases ? PROVISIONAL_RELEASES : datedFutureReleases).map(normaliseRelease);
+    const releases = usingProvisionalReleases ? PROVISIONAL_RELEASES.map(normaliseRelease) : datedFutureReleases;
     const news = normaliseNews(gamesNews);
 
     return {
@@ -420,10 +444,10 @@
     `;
   }
 
-  function gameArt(src, label = "", height = 200, accent = "var(--brand)") {
+  function gameArt(src, label = "", height = 200, accent = "var(--brand)", priority = false) {
     return `
       <div class="game-art" style="--art-height:${height}px;--platform:${accent}">
-        ${src ? `<img src="${esc(src)}" alt="" width="1200" height="720" loading="eager" decoding="async">` : ""}
+        ${src ? `<img src="${esc(src)}" alt="" width="1200" height="720" ${priority ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'}>` : ""}
         ${label ? `<span class="game-art__label">${esc(label)}</span>` : ""}
       </div>
     `;
@@ -502,6 +526,7 @@
             <a href="reviews.html">Reviews</a>
             <a href="games.html">Games</a>
             <a href="game-development.html">Craft</a>
+            <a href="about.html">About</a>
             <a href="privacy.html">Privacy and storage</a>
           </nav>
           <nav class="footer__links" aria-label="Kol projects">
@@ -521,7 +546,7 @@
             ${CONTACT_EMAIL ? `<a href="mailto:${encodeURIComponent(CONTACT_EMAIL)}">Contact GameTrackDaily</a>` : `<a href="https://koltregaskes.com/contact/">Contact Kol</a>`}
           </nav>
         </div>
-        <p class="footer__copyright">GameTrackDaily &copy; 2026 Kol Tregaskes. Public build only; private launch controls stay out of this site.</p>
+        <p class="footer__copyright">GameTrackDaily &copy; 2026 Kol Tregaskes.</p>
       </footer>
     `;
   }
@@ -532,7 +557,6 @@
       "GameTrackDaily editorial watch desk",
       "Windows PC · Xbox · PlayStation",
       "Studio slate highlighted in brand red",
-      "Provisional data is labelled",
       "Events use official watch destinations",
     ];
     return `
@@ -540,7 +564,7 @@
       <div class="page-shell">
         ${marquee(topItems)}
         ${nav(activePage)}
-        <main id="main-content" class="rise" tabindex="-1">${content}</main>
+        <main id="main-content" ${page === "home" ? "" : 'class="rise" '}tabindex="-1">${content}</main>
         ${footer()}
         ${bottom}
       </div>
@@ -551,7 +575,15 @@
     return pageFrame("privacy", document.querySelector("#privacy-notice").innerHTML);
   }
 
+  function homeFrame(data, updates = "") {
+    return pageFrame("home", `${gameIndex(data, true)}<div data-home-updates>${updates}</div>`);
+  }
+
   function renderHome(data) {
+    return homeFrame(data, renderHomeUpdates(data));
+  }
+
+  function renderHomeUpdates(data) {
     const thisWeek = data.releases.filter((item) => {
       const t = new Date(`${item.date}T22:00:00Z`).getTime();
       return t >= NOW() - DAY && t < NOW() + 7 * DAY;
@@ -565,11 +597,14 @@
       ["Tracked titles", String(data.releases.length + data.undated.length).padStart(2, "0"), "var(--ink)"],
       ["This week", String(thisWeek.length).padStart(2, "0"), "var(--brand)"],
       ["Events queued", String(data.events.filter(isUpcomingEvent).length).padStart(2, "0"), "var(--pc)"],
-      ["Our slate", String(data.games.length).padStart(2, "0"), "var(--xbox)"],
+      ["Studio projects", String(data.games.length).padStart(2, "0"), "var(--xbox)"],
     ];
 
-    return pageFrame("home", `
-      ${gameIndex(data)}
+    const rails = RAILS.map((rail) => ({ rail, items: currentCoverage(data.news, rail.id) }))
+      .filter(({ items }) => items.length);
+    const newsCount = rails.reduce((sum, { items }) => sum + items.length, 0);
+
+    return `
 
       <section class="shell">
         ${sectionHead("TRACKING", "Release and event watch", `<a class="btn btn--ghost btn--small" href="releases.html">Open schedule <span class="arrow">-></span></a>`)}
@@ -595,37 +630,36 @@
       </section>
 
       <section class="shell" style="margin-top:44px">
-        ${sectionHead("WIRE", "Tonight's signal", `<span class="tag">${data.news.length} items</span><a class="btn btn--ghost btn--small" href="news.html">Open wire <span class="arrow">-></span></a>`)}
+        ${sectionHead("WIRE", "Tonight's signal", `<span class="tag">${newsCount} items</span><a class="btn btn--ghost btn--small" href="news.html">Open wire <span class="arrow">-></span></a>`)}
         ${sourceTimestamp(data.meta.newsUpdated, "News feed")}
         ${newsFreshnessNotice(data.meta.newsUpdated)}
         <div class="cols-4">
-          ${RAILS.map((rail) => {
-            const items = data.news.filter((item) => item.feed === rail.id).slice(0, 2);
+          ${rails.map(({rail, items}) => {
             return `<article class="rail-card" style="--rail:${rail.colour}">
               <span class="tag brand-ghost">${esc(rail.title)}</span>
-              <div style="margin-top:14px">${items.map((item, i) => `
+              <div style="margin-top:14px">${items.slice(0, 2).map((item, i) => `
                 <div style="padding:12px 0;border-top:${i ? "1px dashed var(--line)" : "0"}">
                   <div style="font-weight:600;line-height:1.25">${sourceAnchor(item.url, item.t)}</div>
-                  <div class="eyebrow" style="margin-top:8px;font-size:9px">${esc(item.src)} · ${esc(item.h)}${item.feed === "review" ? ` · <span class="acc">${reviewScoreLabel(item)}</span>` : ""}</div>
+                  <div class="eyebrow" style="margin-top:8px;font-size:12px">${esc(item.src)} · ${esc(item.h)}${item.feed === "review" ? ` · <span class="acc">${reviewScoreLabel(item)}</span>` : ""}</div>
                 </div>`).join("")}</div>
             </article>`;
           }).join("")}
         </div>
       </section>
-    `, `<div style="margin-top:56px">${marquee(["Insert coin", "1986 -> 2026", "GameTrackDaily - built for players who watch the card", "Windows PC · Xbox · PlayStation", "Studio slate in brand red"], "brand")}</div>`);
+    `;
   }
 
   function releaseRow(release, index = 1) {
     const primary = release.platforms[0] || "pc";
     const colour = platformColour(primary);
-    const d = release.date ? dateBlock(release.date, colour) : `<div class="date-block" style="--platform:${colour}"><span class="bignum date-block__day">TBD</span><span class="date-block__month">DATE</span></div>`;
+    const d = release.date ? dateBlock(release.date, colour) : `<div class="date-block date-block--undated">Date to be announced</div>`;
     return `
       <article class="release-row ${release.ours ? "is-ours" : ""}" data-platforms="${esc(release.platforms.join(" "))}" data-ours="${release.ours ? "true" : "false"}" data-release-card style="--platform:${colour}">
         <div class="stripe-cell" style="background:${colour}">${String(index).padStart(2, "0")}</div>
         <div class="cell" style="padding:0">${d}</div>
         <div class="cell">
           <h3 class="display glitch row-title">${esc(release.title)}${release.ours ? " <span class='acc'>★</span>" : ""}</h3>
-          <div class="eyebrow" style="margin-top:6px;font-size:10px">${esc(release.genre)}${release.hype === "high" ? " · <span class='acc'>High signal</span>" : ""}${release._example ? " · example" : ""}</div>
+          <div class="eyebrow" style="margin-top:6px;font-size:12px">${esc(release.genre)}${release.hype === "high" ? " · <span class='acc'>High signal</span>" : ""}${release._example ? " · example" : ""}</div>
           ${releaseAttribution(release)}
         </div>
         <div class="cell">${launcherList(release.launcher)}</div>
@@ -641,11 +675,11 @@
     return `
       <article class="release-card" data-platforms="${esc(release.platforms.join(" "))}" data-ours="${release.ours ? "true" : "false"}" data-release-card style="--platform:${colour}">
         <div style="display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-top:8px">
-          ${release.date ? dateBlock(release.date, colour) : `<span class="tag">TBD</span>`}
+          ${release.date ? dateBlock(release.date, colour) : `<span class="tag">Date to be announced</span>`}
           ${platformPills(release.platforms)}
         </div>
         <h3 class="display glitch row-title" style="margin-top:14px">${esc(release.title)}${release.ours ? " <span class='acc'>★</span>" : ""}</h3>
-        <div class="eyebrow" style="margin-top:8px;font-size:10px">${esc(release.genre)}${release._example ? " · example" : ""}</div>
+        <div class="eyebrow" style="margin-top:8px;font-size:12px">${esc(release.genre)}${release._example ? " · example" : ""}</div>
         <div style="margin-top:14px">${launcherList(release.launcher)}</div>
         ${releaseAttribution(release)}
       </article>
@@ -656,7 +690,7 @@
     const textAlign = side === "L" ? "left" : "right";
     return `
       <article style="padding:22px 26px;background:${release.ours ? "color-mix(in oklab, var(--brand) 14%, transparent)" : "transparent"};text-align:${textAlign}">
-        <div class="eyebrow">${release.date ? `${fmtDate(release.date).dow} ${fmtDate(release.date).day} ${fmtDate(release.date).month}` : "Date pending"}</div>
+        <div class="eyebrow">${release.date ? `${fmtDate(release.date).dow} ${fmtDate(release.date).day} ${fmtDate(release.date).month}` : "Date to be announced"}</div>
         <h3 class="display glitch" style="font-size:36px;line-height:.95;margin:6px 0 0">${esc(release.title)}${release.ours ? " <span class='acc'>★</span>" : ""}</h3>
         ${releaseAttribution(release)}
         <div style="margin-top:12px;display:flex;gap:10px;align-items:center;justify-content:${side === "L" ? "flex-start" : "flex-end"};flex-wrap:wrap">
@@ -667,7 +701,7 @@
     `;
   }
 
-  function rosterCard(game, index) {
+  function rosterCard(game, index, priority) {
     const flagship = game.stage === "Flagship";
     const destination = game.play || game.repo;
     const titleId = `game-title-${game.id}`;
@@ -680,7 +714,7 @@
       game.summary,
       ...game.platforms,
     ].filter(Boolean).join(" ").toLowerCase();
-    const art = gameArt(game.art, game.status, 216, platformColour(game.platforms[0]));
+    const art = gameArt(game.art, game.status, 216, platformColour(game.platforms[0]), priority);
     const linkedArt = destination
       ? `<a class="game-plate__art" href="${esc(destination)}" target="_blank" rel="noreferrer" aria-label="Open ${esc(game.title)}${game.status ? `, ${esc(game.status)}` : ""}">${art}</a>`
       : `<div class="game-plate__art">${art}</div>`;
@@ -712,18 +746,19 @@
     `;
   }
 
-  function gameIndex(data) {
+  function gameIndex(data, priority = false) {
     const count = data.games.length;
     return `
       <section class="game-index shell" id="games" tabindex="-1" aria-labelledby="games-title">
-        ${lineupStaleNotice(data.meta.gamesUpdated)}
+        <div data-lineup-status>${lineupStaleNotice(data.meta.gamesUpdated)}</div>
         <header class="game-index__head">
           <div>
             <div class="eyebrow"><span class="acc">// Game index</span> Public studio slate</div>
             <h1 class="display game-index__title" id="games-title">Games <span class="acc">&amp; interactive experiments</span></h1>
           </div>
-          <p class="copy game-index__lede">Search the actual playable demos, desktop builds, and proof slices. Every plate below is backed by the public game manifest.</p>
+          <p class="copy game-index__lede">Explore playable browser prototypes and desktop game projects from E-lusion Studios.</p>
         </header>
+        ${priority ? '<p class="copy lineup-archive"><a href="games.html#games">Browse the last published studio lineup</a>.</p>' : ""}
         <form class="game-toolbar" data-game-controls role="search">
           <label class="game-search">
             <span>Search projects</span>
@@ -736,25 +771,27 @@
           </div>
           <output class="game-count" data-game-count aria-live="polite">${count} projects</output>
         </form>
-        <div class="game-grid rise-stagger" data-game-grid>
-          ${data.games.map((game, index) => rosterCard(game, index + 1)).join("")}
+        <div class="game-grid" data-game-grid>
+          ${data.games.map((game, index) => rosterCard(game, index + 1, priority && index === 0)).join("")}
         </div>
         <div class="notice is-hidden" data-game-empty><span class="acc">No matches</span><span>Try another title, genre, stage, or platform.</span></div>
       </section>
     `;
   }
 
-  function renderReleases(data, alias = false) {
-    const grouped = groupByMonth(data.releases);
+  function renderReleases(data) {
+    const currentMonth = monthKey(`${ukDay.format(NOW()).slice(0, 7)}-01`);
+    const grouped = groupByMonth(data.releases.filter((release) => release.date >= ukDay.format(NOW())));
+    const months = [[currentMonth, grouped[currentMonth] || []],
+      ...Object.entries(grouped).filter(([month]) => month !== currentMonth)];
     return pageFrame("releases", `
       <section class="hero shell">
         <div class="eyebrow"><span class="acc">// 01</span> Release radar · Windows PC · Xbox · PlayStation</div>
         <h1 class="display hero-title">The card, <br><span class="acc">ninety days</span> out.</h1>
-        <p class="hero-lede">Every tracked release on the three platforms we cover. Filter by platform to scan one slate at a time. Brand-red rows are E-lusion Studios drops or provisional studio slots.</p>
+        <p class="hero-lede">Browse upcoming PC, Xbox and PlayStation releases. Filter by platform or switch to the grid. Release dates may change.</p>
         ${sourceTimestamp(data.meta.releaseUpdated, "Release calendar")}
         ${dataFreshnessNotice(data.meta.releaseUpdated, "Release calendar", "release")}
         ${igdbCredit()}
-        ${alias ? `<div class="notice"><span class="acc">Route note</span><span><code>calendar.html</code> is kept as a public-safe alias. The arcade design's canonical release surface is <a href="releases.html">releases.html</a>.</span></div>` : ""}
         ${data.meta.usingProvisionalReleases ? `<div class="notice"><span class="acc">◇ PROVISIONAL</span><span>The public release manifest is currently seeded and has no future dated release rows. The visible dated slate uses handoff examples until the release tracker is refreshed.</span></div>` : ""}
         <div class="filter-row" style="margin-top:26px">
           ${filterButton("all", "All", "var(--ink)", true)}
@@ -771,8 +808,8 @@
 
       <section class="shell" style="margin-top:36px" data-release-section>
         <div data-release-list>
-          ${Object.entries(grouped).map(([month, items], monthIndex) => `
-            <section style="margin-bottom:36px" data-release-month>
+          ${months.map(([month, items], monthIndex) => `
+            <section style="margin-bottom:36px" data-release-month${monthIndex === 0 ? " data-current-month" : ""}>
               <div style="display:flex;align-items:baseline;justify-content:space-between;gap:18px;border-bottom:2px solid var(--ink);padding-bottom:12px;margin-bottom:16px;flex-wrap:wrap">
                 <div style="display:flex;align-items:baseline;gap:18px">
                   <span class="eyebrow" style="color:var(--brand)">// ${String(monthIndex + 1).padStart(2, "0")}</span>
@@ -780,6 +817,7 @@
                 </div>
                 <span class="tag">${items.length} drops</span>
               </div>
+              ${items.length ? "" : '<p class="copy">No upcoming dated releases are listed this month.</p>'}
               <div class="row-grid" data-view-list>${items.map((release, i) => releaseRow(release, i + 1)).join("")}</div>
               <div class="grid-view is-hidden" data-view-grid>${items.map(releaseCard).join("")}</div>
             </section>
@@ -798,7 +836,7 @@
       <section class="shell" style="margin-top:40px">
         ${sectionHead("//", "Platform legend")}
         <div class="cols-4">
-          ${Object.values(PLATFORMS).map((p) => `<article style="padding:22px"><div style="width:36px;height:36px;background:${p.css};margin-bottom:14px"></div><h3 class="display" style="font-size:22px;line-height:1;color:${p.css};margin:0">${esc(p.long)}</h3><p class="eyebrow" style="font-size:10px;margin-top:10px">${legendCopy(p.id)}</p></article>`).join("")}
+          ${Object.values(PLATFORMS).map((p) => `<article style="padding:22px"><div style="width:36px;height:36px;background:${p.css};margin-bottom:14px"></div><h3 class="display" style="font-size:22px;line-height:1;color:${p.css};margin:0">${esc(p.long)}</h3><p class="eyebrow" style="font-size:12px;margin-top:10px">${legendCopy(p.id)}</p></article>`).join("")}
         </div>
       </section>
     `);
@@ -839,7 +877,7 @@
         ${sourceTimestamp(data.meta.releaseUpdated, "Release calendar")}
         ${dataFreshnessNotice(data.meta.releaseUpdated, "Release calendar", "release")}
         ${next ? `
-          <article class="card" style="margin-top:32px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;padding:0">
+          <article class="card next-event" style="margin-top:32px;padding:0">
             <div style="padding:26px 28px;background:var(--brand);color:#0a0a0c;display:flex;flex-direction:column;align-items:center;min-width:140px">
               <span class="bignum" style="font-size:48px">${fmtDate(next.date).day}</span>
               <span style="font-family:var(--mono);font-weight:800;font-size:12px;letter-spacing:.22em;margin-top:6px">${fmtDate(next.date).month}</span>
@@ -864,7 +902,7 @@
     if (!events.length) return "";
     return `
       <section class="shell" style="margin-top:56px">
-        ${sectionHead(`// ${no}`, title, `<span class="tag">${events.length} events</span>`)}
+        ${sectionHead(`// ${no}`, title, `<span class="tag">${events.length} ${events.length === 1 ? "event" : "events"}</span>`)}
         ${mode === "rows" ? `<div class="row-grid">${events.map(eventRow).join("")}</div>` : `<div class="${mode === "grid2" ? "cols-2" : "cols-3"} rise-stagger">${events.map(eventCard).join("")}</div>`}
       </section>
     `;
@@ -895,8 +933,8 @@
     return `
       <article class="event-row" style="--platform:${colour}">
         <div class="stripe-cell" style="background:${colour}"></div>
-        <div class="cell" style="align-items:center;text-align:center"><span class="bignum" style="font-size:26px">${fmtDate(event.date).day}</span><span class="eyebrow" style="font-size:9px;color:${colour}">${fmtDate(event.date).month}</span></div>
-        <div class="cell"><h3 class="display glitch row-title">${esc(event.title)}</h3><span class="eyebrow" style="margin-top:6px;font-size:9px">${esc(event.kind)} · ${esc(event.where)}</span></div>
+        <div class="cell" style="align-items:center;text-align:center"><span class="bignum" style="font-size:26px">${fmtDate(event.date).day}</span><span class="eyebrow" style="font-size:12px;color:${colour}">${fmtDate(event.date).month}</span></div>
+        <div class="cell"><h3 class="display glitch row-title">${esc(event.title)}</h3><span class="eyebrow" style="margin-top:6px;font-size:12px">${esc(event.kind)} · ${esc(event.where)}</span></div>
         <div class="cell">${eventTiming(event)}</div>
         <div class="cell">${platformPills(event.platforms)}</div>
         <div class="cell"><a class="btn btn--ghost btn--small" href="${esc(event.watch)}" target="_blank" rel="noreferrer">Watch <span class="arrow">-></span></a></div>
@@ -910,11 +948,12 @@
   }
 
   function renderNews(data, forcedRail = null) {
-    const visibleRails = forcedRail ? RAILS.filter((rail) => rail.id === forcedRail) : RAILS;
+    const activeRails = RAILS.filter((rail) => currentCoverage(data.news, rail.id).length);
+    const visibleRails = forcedRail ? activeRails.filter((rail) => rail.id === forcedRail) : activeRails;
     return pageFrame("news", `
       <section class="hero shell">
         <div class="eyebrow"><span class="acc">// 03</span> Curated wire · public rails</div>
-        <h1 class="display hero-title">Four feeds, <br><span class="acc">one watch desk.</span></h1>
+        <h1 class="display hero-title">Games news, <br><span class="acc">one watch desk.</span></h1>
         <p class="hero-lede">${data.meta.usingProvisionalNews
           ? "Game-dev craft, platform and industry stories, review coverage, and previews. Example rows stay labelled until a rail has a real public item."
           : "Game-dev craft, platform and industry stories, review coverage, and previews. Headlines open the outlet that published them."}</p>
@@ -922,12 +961,13 @@
         ${newsFreshnessNotice(data.meta.newsUpdated)}
         <div class="tabs-row" style="margin-top:28px">
           <button class="tab-button" style="--filter:var(--ink)" data-rail-tab="all" aria-pressed="${forcedRail ? "false" : "true"}">All rails</button>
-          ${RAILS.map((rail) => `<button class="tab-button" style="--filter:${rail.colour}" data-rail-tab="${rail.id}" aria-pressed="${forcedRail === rail.id ? "true" : "false"}">${esc(rail.title)}</button>`).join("")}
+          ${activeRails.map((rail) => `<button class="tab-button" style="--filter:${rail.colour}" data-rail-tab="${rail.id}" aria-pressed="${forcedRail === rail.id ? "true" : "false"}">${esc(rail.title)}</button>`).join("")}
         </div>
         ${data.meta.usingProvisionalNews ? `<div class="notice"><span class="acc">◇ PROVISIONAL</span><span>Items shown are examples in the brand voice. The public news pipeline has not yet populated all four rails.</span></div>` : ""}
       </section>
       <div data-rail-sections>
-        ${visibleRails.map((rail, idx) => railBlock(rail, data.news.filter((item) => item.feed === rail.id), idx + 1)).join("")}
+        ${visibleRails.map((rail, idx) => railBlock(rail, currentCoverage(data.news, rail.id), idx + 1)).join("")}
+        ${visibleRails.length ? "" : '<p class="shell copy">No recent stories are available here. <a href="news.html">Browse the latest news</a>.</p>'}
       </div>
     `);
   }
@@ -955,8 +995,8 @@
     return `
       <article class="news-row" style="--rail:${colour}">
         <div class="stripe-cell" style="background:${colour}"></div>
-        <div class="cell"><span class="eyebrow" style="color:${colour}">${esc(item.h)}</span><span class="eyebrow" style="font-size:9px">${esc(item.tag)}</span></div>
-        <div class="cell"><h3 class="display glitch row-title" style="font-size:24px">${sourceAnchor(item.url, item.t)}</h3><div class="eyebrow" style="margin-top:8px;font-size:10px">${esc(item.src)}${item.feed === "review" ? ` · <span class="acc">${reviewScoreLabel(item)}</span>` : ""}${item._example ? " · example" : ""}</div></div>
+        <div class="cell"><span class="eyebrow" style="color:${colour}">${esc(item.h)}</span><span class="eyebrow" style="font-size:12px">${esc(item.tag)}</span></div>
+        <div class="cell"><h3 class="display glitch row-title" style="font-size:24px">${sourceAnchor(item.url, item.t)}</h3><div class="eyebrow" style="margin-top:8px;font-size:12px">${esc(item.src)}${item.feed === "review" ? ` · <span class="acc">${reviewScoreLabel(item)}</span>` : ""}${item._example ? " · example" : ""}</div></div>
         <div class="cell">${item.platforms?.length ? platformPills(item.platforms) : "<span class='eyebrow'>Multi-platform</span>"}</div>
         <div class="row-arrow" style="color:${colour}">-></div>
       </article>
@@ -964,8 +1004,8 @@
   }
 
   function renderReviews(data) {
-    const reviews = data.news.filter((item) => item.feed === "review");
-    const previews = data.news.filter((item) => item.feed === "preview");
+    const reviews = currentCoverage(data.news, "review");
+    const previews = currentCoverage(data.news, "preview");
     const featured = reviews[0];
     return pageFrame("reviews", `
       <section class="hero shell">
@@ -992,14 +1032,14 @@
             </div>
           </article>
         </section>` : ""}
-      <section class="shell" style="margin-top:50px">
-        ${sectionHead("// 05", "More reviews", `<span class="tag">${reviews.length} articles</span>`)}
+      ${reviews.length > 1 ? `<section class="shell" style="margin-top:50px">
+        ${sectionHead("// 05", "More reviews", `<span class="tag">${reviews.length - 1} articles</span>`)}
         <div class="cols-3 rise-stagger">${reviews.filter((r) => r !== featured).map(reviewCard).join("")}</div>
-      </section>
-      <section class="shell" style="margin-top:50px">
+      </section>` : ""}
+      ${previews.length ? `<section class="shell" style="margin-top:50px">
         ${sectionHead("// 06", "Previews & first-looks", `<span class="tag">${previews.length} unscored</span>`)}
         <div class="row-grid">${previews.map(previewRow).join("")}</div>
-      </section>
+      </section>` : ""}
       <section class="shell" style="margin-top:64px">
         ${sectionHead("// 07", "How we read scores", `<span class="tag">Review literacy · ${data.literacy.length} guides</span>`)}
         <div class="cols-2 rise-stagger" style="margin-bottom:-2px">${data.literacy.slice(0, 2).map((item, i) => literacyCard(item, i + 1)).join("")}</div>
@@ -1236,11 +1276,12 @@
         card.classList.toggle("is-hidden", !show);
       });
       $$("[data-release-month]").forEach((month) => {
-        month.classList.toggle("is-hidden", $$("[data-release-card]:not(.is-hidden)", month).length === 0);
+        month.classList.toggle("is-hidden", !month.hasAttribute("data-current-month") &&
+          $$("[data-release-card]:not(.is-hidden)", month).length === 0);
       });
       const visible = $$("[data-release-card]:not(.is-hidden)").length;
       const empty = $("[data-release-empty]");
-      if (empty) empty.classList.toggle("is-hidden", visible !== 0);
+      if (empty) empty.classList.toggle("is-hidden", active === "all" || visible !== 0);
       $$("[data-view-list]").forEach((el) => el.classList.toggle("is-hidden", view !== "list"));
       $$("[data-view-grid]").forEach((el) => el.classList.toggle("is-hidden", view !== "grid"));
       $$("[data-release-view]").forEach((button) => {
@@ -1299,12 +1340,12 @@
     const el = $("[data-clock]");
     if (!el) return;
     const parts = new Intl.DateTimeFormat("en-GB", {
-      timeZone: "Europe/London",
+      timeZone: UK_ZONE,
       hour: "2-digit",
       minute: "2-digit",
       timeZoneName: "short",
     }).format(new Date());
-    el.textContent = `Local · ${parts}`;
+    el.textContent = `UK · ${parts}`;
   }
 
   function updateCountdowns() {
@@ -1359,43 +1400,38 @@
     const frame = $("#site-frame");
     if (!frame) return;
     const rail = document.body.dataset.rail;
-    const html = {
-      home: () => renderHome(data),
-      releases: () => renderReleases(data),
-      calendar: () => renderReleases(data, true),
-      events: () => renderEvents(data),
-      news: () => renderNews(data),
-      reviews: () => renderReviews(data),
-      games: () => renderGames(data),
-      development: () => renderDevelopment(data),
-      privacy: () => renderPrivacy(),
-      rail: () => renderNews(data, rail || "dev"),
-    }[page]?.() || renderHome(data);
-    frame.innerHTML = html;
+    const homeUpdates = page === "home" && $("[data-home-updates]", frame);
+    if (homeUpdates) {
+      homeUpdates.innerHTML = renderHomeUpdates(data);
+      $("[data-lineup-status]", frame).innerHTML = lineupStaleNotice(data.meta.gamesUpdated);
+    } else {
+      frame.innerHTML = {
+        home: () => renderHome(data),
+        releases: () => renderReleases(data),
+        calendar: () => renderReleases(data),
+        events: () => renderEvents(data),
+        news: () => renderNews(data),
+        reviews: () => renderReviews(data),
+        games: () => renderGames(data),
+        development: () => renderDevelopment(data),
+        privacy: () => renderPrivacy(),
+        about: () => pageFrame("about", $("#about-content").innerHTML),
+        rail: () => renderNews(data, rail || "dev"),
+      }[page]?.() || renderHome(data);
+    }
     injectJsonLd(page, data);
     wireReleaseControls();
     wireNewsTabs();
     wireGameControls();
     wireHashFocus();
-    wireNavFocus();
     wireScanlines();
     bootTimers();
-  }
-
-  // On narrow screens the primary nav scrolls sideways; keep a keyboard-focused link fully in view.
-  function wireNavFocus() {
-    const links = $(".nav__links");
-    if (!links) return;
-    links.addEventListener("focusin", (event) => {
-      if (links.scrollWidth <= links.clientWidth) return;
-      event.target.scrollIntoView({ block: "nearest", inline: "nearest" });
-    });
   }
 
   document.addEventListener("DOMContentLoaded", async () => {
     const page = document.body.dataset.page || "home";
     const frame = $("#site-frame");
-    if (frame) frame.innerHTML = `<div class="shell" style="padding:40px 0"><span class="eyebrow">Loading GameTrackDaily arcade desk...</span></div>`;
+    if (frame && !frame.firstElementChild) frame.innerHTML = `<div class="shell" style="padding:40px 0"><span class="eyebrow">Loading GameTrackDaily arcade desk...</span></div>`;
     const data = await loadData();
     state.data = data;
     render(page, data);

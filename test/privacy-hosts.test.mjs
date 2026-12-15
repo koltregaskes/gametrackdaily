@@ -43,7 +43,24 @@ test('all routes share the privacy footer and privacy content renders in the com
   assert.match(context.footerHTML, /href="privacy.html">Privacy and storage/);
   assert.match(context.privacyHTML, /<h1[^>]*>Privacy and storage/);
   assert.match(context.privacyHTML, /gtd-scanlines/);
-  assert.match(context.privacyHTML, /site.s code contains no analytics/);
+  assert.match(context.privacyHTML, /When enabled.*GoatCounter/);
+  assert.match(context.footerHTML, /href="about.html">About/);
+  assert.match(fs.readFileSync('sitemap.xml', 'utf8'), /about.html<\/loc>/);
   assert.match(fs.readFileSync('sitemap.xml', 'utf8'), /privacy.html<\/loc>/);
   assert.match(fs.readFileSync('llms.txt', 'utf8'), /privacy.html/);
+});
+
+test('analytics script and collector permission are gated together in the Pages build', () => {
+  const enabled = path.join(input, 'analytics');
+  execFileSync(process.execPath, [path.resolve('scripts/build.mjs'), '--output', enabled], {
+    cwd: input, env: {...process.env, GAMETRACKDAILY_GOATCOUNTER: '1'},
+  });
+  for (const page of fs.readdirSync(built).filter(file => file.endsWith('.html'))) {
+    const ordinary = fs.readFileSync(path.join(built, page), 'utf8');
+    const active = fs.readFileSync(path.join(enabled, page), 'utf8');
+    assert.doesNotMatch(ordinary, /src="assets\/goatcounter.js"|connect-src [^;]+goatcounter/);
+    assert.match(active, /src="assets\/goatcounter.js"/);
+    assert.match(active, /connect-src 'self' https:\/\/gametrackdaily.goatcounter.com;/);
+  }
+  checkPrivacyHosts(enabled);
 });

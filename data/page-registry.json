@@ -194,6 +194,16 @@
         "refresh-status"
       ],
       "visibility": "public"
+    },
+    {
+      "id": "about",
+      "title": "About GameTrackDaily",
+      "publicRoute": "about.html",
+      "sharedDataSources": [],
+      "pageType": "documentation",
+      "primaryContentRegion": "about",
+      "allowedRailWidgets": [],
+      "visibility": "public"
     }
   ]
 }
