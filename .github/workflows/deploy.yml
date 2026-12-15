@@ -38,6 +38,12 @@ jobs:
 
       - run: npm run build
 
+      - name: Include published articles
+        run: python3 scripts/article-queue.py copy-public dist
+
+      - name: Include published articles
+        run: python3 scripts/article-queue.py copy-public dist
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
