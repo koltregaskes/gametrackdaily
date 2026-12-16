@@ -1,11 +1,227 @@
 {
-  "generated": "2026-12-16T00:00:00.000Z",
+  "generated": "2026-12-16T15:33:18.000Z",
   "feeds": [
     {
       "id": "gaming",
       "title": "Gaming News",
-      "generatedAt": "2026-12-16T00:00:00.000Z",
+      "generatedAt": "2026-12-16T15:33:18.000Z",
       "items": [
+        {
+          "title": "Matthew Mercer says his first role in Warframe was the result of a long 'social dance' between himself and creative director Rebecca Ford",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/mmo/matthew-mercer-says-his-first-role-in-warframe-was-the-result-of-a-long-social-dance-between-himself-and-creative-director-rebecca-ford/",
+          "summary": "\"This is one with the right kind of people, I want to be a part of this.\"",
+          "publishedAt": "2026-12-16T15:33:18.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "EA is merging with Saudi Arabia's Savvy Games Group to create Savvy Entertainment",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/",
+          "summary": "EA CEO Andrew Wilson will oversee the new company.",
+          "publishedAt": "2026-12-16T15:30:34.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Solitaire Players Have Been Dealt Another Bad Hand By Microsoft",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/solitaire-players-have-been-dealt-another-bad-hand-by-microsoft/",
+          "summary": "Once upon a time, Solitaire was the distraction of choice for procrastinators worldwide. It was free, came preinstalled on Windows desktops, and you could watch the falling-cards animation for hours after you finished a run. Things changed in 2013 with Windows 8, when Microsoft introduced an ad-supported version of Solitaire, but you could cough up some cash every month—or annually—to ditch the commercials. But in 2026? Microsoft Solitaire's fee to play without being bombarded by ads has doubled , as it'll now cost you $20 a year for something that used to be free. To make things worse, that c",
+          "publishedAt": "2026-12-16T15:05:26.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "DokeV &#8211; 2026 Development Update Gameplay Trailer",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/videos/dokev-2026-development-update-gameplay-trailer/",
+          "summary": "Here is a quick update with a look at DokeV's latest development progress and gameplay. There's more to reveal before the release in 2028. (This trailer contains actual in-game and gameplay footage. As a work-in-progress, the content is subject to change.) About DokeV DokeV is an upcoming creature-collecting open-world action-adventure game from Pearl Abyss set in a unique, vibrant world. Get ready to meet the charming and personality-filled Dokebi, embark on an adventure, and rock the world!",
+          "publishedAt": "2026-12-16T14:59:10.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Path of Exile 2 dev details post launch fixes as players complain that its endgame is too hard: 'There were quite a few things in the endgame that didn't get enough balance attention before launch'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-dev-details-post-launch-fixes-as-players-complain-that-its-endgame-is-too-hard-there-were-quite-a-few-things-in-the-endgame-that-didnt-get-enough-balance-attention-before-launch/",
+          "summary": "Changes will be implemented \"over the coming days\".",
+          "publishedAt": "2026-12-16T14:06:53.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Get The Entire Tomb Raider Reboot Trilogy For Less Than $8 Right Now",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/get-the-entire-tomb-raider-reboot-trilogy-for-less-than-8-right-now/",
+          "summary": "What if I told you that you don’t need to travel to forgotten ruins, risk your life, and fight off rival treasure hunters to get the gold? The Tomb Raider reboot trilogy offers some of the best Lara Croft adventures (and I’ll die on that hill), and at below $8 for the entire trilogy, including all DLC, these games are a must-buy. If you don’t own them already, this is your chance—seriously, what are you waiting for? Kicking things off with the new trilogy is 2013’s Tomb Raider , which at the time turned the series into a grittier, harsher experience for our familiar heroine. Crash landing on a",
+          "publishedAt": "2026-12-16T14:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Cranky Watermelon removes Boomerang Fu from Xbox store in solidarity with BDS boycott, inspired by fellow indie studios House House and Maddy Makes Games",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/cranky-watermelon-removes-boomerang-fu-from-xbox-store-in-solidarity-with-bds-boycott-inspired-by-fellow-indie-studios-house-house-and-maddy-makes-games",
+          "summary": "The indie studio Cranky Watermelon, which released its debut party game Boomerang Fu back in 2020, has announced that it has delisted the game from the Xbox store. The dev-publishers say the move is in solidarity with the BDS movement and No Games for Genocide 's call to boycott Microsoft and Xbox specifically, due to their complicity in the ongoing genocide of the Palestinian people by Israel. As BDS note , \"Microsoft provides the Israeli military with Azure cloud and AI services that are crucial in empowering and accelerating Israel&rsquo;s genocidal war on 2.3 million Palestinians in the il",
+          "publishedAt": "2026-12-16T14:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Vampire Survivors has announced what its final update will be because 'we're stupid enough to announce something like this'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/vampire-survivors-has-announced-what-its-final-update-will-be-because-were-stupid-enough-to-announce-something-like-this/",
+          "summary": "\"This time we're not even trying to hide how much content we packed into the expansion.\"",
+          "publishedAt": "2026-12-16T13:49:23.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Tainted Grail: A King Foretold is the final entry in the Skyrim-esque RPG series, upping the Wyrdness by making its open world a more vertical climbing challenge",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/tainted-grail-a-king-foretold-is-the-final-entry-in-the-skyrim-esque-rpg-series-upping-the-wyrdness-by-making-its-open-world-a-more-vertical-climbing-challenge",
+          "summary": "A year and a half on from the release of Tainted Grail: The Fall of Avalon , developer Questline are back with a reveal of a sequel, Tainted Grail: A King Foretold. The follow-up is mixing things up in a number of ways, bringing you to the heart of Wyrdness, a \"realm of immortals fascinated by mortal life.\" Wyrdness is a lot more of a vertical world than the previous entry too, with a massive, hanging city-structure looming above you at all times and a plethora of locales to surmount. Read more",
+          "publishedAt": "2026-12-16T13:30:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "EA Changes Forever As It Becomes Savvy Entertainment Under Saudi Ownership",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/ea-is-changing-forever-as-it-combines-with-saudi-arabia-even-more-to-become-savvy-entertainment/",
+          "summary": "The future of gaming giant Electronic Arts continues to take shape following the company's acquisition led by Saudi Arabia's Public Investment Fund (PIF) for a record $55 billion . As reports indicated , EA is indeed combining with the PIF's Savvy Games and will henceforth be known as Savvy Entertainment. EA CEO Andrew Wilson will lead the newly formed company. Variety broke the news. EA CFO Stuart Canfield will become CFO of Savvy Entertainment. The other backers of the $55 billion buyout, Silver Lake and Affinity Partners, remain invested in Savvy Entertainment. https://twitter.com/PIF_en/st",
+          "publishedAt": "2026-12-16T13:16:53.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Finally, the moment we've all been waiting for: Windows 11 gets a fresh new Run dialog box",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/windows/finally-the-moment-weve-all-been-waiting-for-windows-11-gets-a-fresh-new-run-dialog-box/",
+          "summary": "Earth shattering, I know.",
+          "publishedAt": "2026-12-16T13:02:01.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Play It Now: This Pizza-Themed Platformer Is Giving Me Super Mario Sunshine Flashbacks",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/play-it-now-this-pizza-themed-platformer-is-giving-me-super-mario-sunshine-flashbacks/",
+          "summary": "The strongest 3D platformers make movement feel like its own reward. You don't necessarily need a destination or a collectible waiting at the end of a long jump. Sometimes it's enough to run around, experiment with your abilities, and see just how much freedom the game gives you. That's the feeling I get from playing Pizzapocalypse: A Slice of Hope, a colorful platformer that puts a pizza at the center of its moveset. Some downhill segments let you skate on your pizza, while other sections have you bounce off it like a trampoline or use it to cross gaps between distant platforms. Pizzapocalyps",
+          "publishedAt": "2026-12-16T13:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Crusader Kings 3 update rewrites Silk & Silver events that the game's director used AI to slap together, but it'll take more than that to earn back my trust",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/crusader-kings-3-update-rewrites-silk-silver-events-that-the-games-director-used-ai-to-slap-together-but-itll-take-more-than-that-to-earn-back-my-trust",
+          "summary": "I played Crusader Kings 3 's merchant-themed Silk & Silver expansion prior to release for some impressions . I had a nice time doing so, as I did with previous Pope-themed DLC By God Alone . Then, game director Alexander Oltner revealed that Silk & Silver included a bunch of text he'd slapped together with help from genAI , something I was learning for the first time after dumping a bunch of hours of my life into it. Paradox have now released a previously-promised update replacing this text, which they've taken to referring to as \"well below our quality standards\". I'm very much still going to",
+          "publishedAt": "2026-12-16T13:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Following a big 1.0 launch, Grinding Gear are tweaking Path of Exile 2's flawed Shadow and Duelist classes and rebalancing the oddball Conqueror's League strategy mode",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/following-a-big-10-launch-grinding-gear-are-tweaking-path-of-exile-2s-flawed-shadow-and-duelist-classes-and-rebalancing-the-oddball-conquerors-league-strategy-mode",
+          "summary": "It's been less than a week since Path of Exile 2 launched out of early access and into 1.0, and by most measures it seems to be doing pretty alright for itself. However, there's clearly enough people experiencing some difficulties with the action RPG, as Grinding Gear Games have outlined some incoming updates that addresses the likes of Conqueror's League, the Shadow and Duelist classes and more, with many of the issues being related to difficulty. Read more",
+          "publishedAt": "2026-12-16T12:30:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "World of Warcraft: Forever will continue to nerf its 'prohibitively expensive' raids, as pricey consumables could also see further adjustments",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forever-will-continue-to-nerf-its-prohibitively-expensive-raids-as-pricey-consumables-could-also-see-further-adjustments/",
+          "summary": "\"The launch difficulty of the raids missed the mark.\"",
+          "publishedAt": "2026-12-16T12:13:09.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Remedy Didn’t Want Control Resonant To Look Like Yet Another Open-World New York Game",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/remedy-didnt-want-control-resonant-to-look-like-yet-another-open-world-new-york-game/",
+          "summary": "Even if you've never visited New York City, you've likely explored it through video games. Manhattan has been a popular destination for open-world games for decades, and in Control Resonant , paranormal forces running amok have given the borough a physics-defying makeover. That direction was a bold move for Remedy Entertainment, as the developer ditched the beloved, claustrophobic Brutalism of the Oldest House for what is arguably an overused setting. But as game director Mikael Kasurinen and art director Elmeri Raitanen explained, Remedy bypassed typical open-world design clichés by focusing ",
+          "publishedAt": "2026-12-16T12:03:40.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "I loved Mewgenics so much, I made a feline family tree that crashed my computer",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/i-loved-mewgenics-so-much-i-made-a-feline-family-tree-that-crashed-my-computer",
+          "summary": "Some say that everybody wants to be a cat, on the grounds that cats are the only cats who know where it's at. Strong words. Unfortunately, these cats are entirely unaware of where it's at, where they are, or what's going on, beyond the need to clear some dungeons with poo attacks. Can't hold it against 'em, though. After all, we're the ones that created them. It's Mewgenics ! Read more",
+          "publishedAt": "2026-12-16T12:00:50.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Downloads from Keychron Launcher 'may not have been genuine' between 5–9 December – now I've unlocked a new fear for keyboard and mouse web apps",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/security/downloads-from-keychron-launcher-may-not-have-been-genuine-between-5-9-december-now-ive-unlocked-a-new-fear-for-keyboard-and-mouse-web-apps/",
+          "summary": "Keychron Assist and QMK Toolbox downloads might have been compromised.",
+          "publishedAt": "2026-12-16T11:52:09.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Pragmata surpasses 3 million copies sold, proving that players don't just want remakes and sequels",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/third-person-shooter/pragmata-surpasses-3-million-copies-sold-proving-that-players-dont-just-want-remakes-and-sequels/",
+          "summary": "What they want is Xbox 360-era third-person shooters with a cool twist.",
+          "publishedAt": "2026-12-16T11:38:46.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "\"No live service\": After years of hubristic decisions, Splitgate's devs will be keeping their next game small",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/no-live-service-after-years-of-hubristic-decisions-splitgates-devs-will-be-keeping-their-next-game-small",
+          "summary": "Ah, Splitgate . I remember the buzz when it started picking up steam a few years ago, a natural momentum propelling it from \"really good game you should be playing,\" to \"really good game everyone's playing,\" eventually landing on \"really good game no one's playing so the devs are making a sequel.\" And make a sequel 1047 Games did, not the first decision but one of many that led from the studio growing to 200 staffers to now shrinking to roughly 25. Now, in a postmortem of both shooters and this year's Empulse, 1047 have outlined what went wrong over the years, and how they got to this point. R",
+          "publishedAt": "2026-12-16T10:29:30.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "How To Drive Giorgio’s Granforma Zorrusso In GTA 6 Chapter 5",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/how-to-drive-giorgios-granforma-zorrusso-in-gta-6-chapter-5/",
+          "summary": "In Chapter 5 of Grand Theft Auto 6 , Jason and Lucia will move into Giorgio Gallo's penthouse atop Pegassi Tower on Tequesta Retreat. While the penthouse is absolutely incredible from a visual standpoint, it also gives you access to several high-end supercars that are yours for the taking. However, there's one supercar in Giorgio's penthouse that's seemingly off-limits, and it's his custom Granforma Zorrusso. This Zorrusso has a slick, rainbow livery and looks like one of Leonida's best cars. If you play normally, you'll never be able to drive the Zorrusso. Fortunately, there's a trick that le",
+          "publishedAt": "2026-12-16T10:03:23.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Meteorites In GTA 6 May Hold The Secret To Immortality",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-meteorites-immortality-secret/",
+          "summary": "Meteorites are akin to free money in Grand Theft Auto 6 . These tiny rocks from outer space can be sold for a measly $50, but there’s so many of them that you’re bound to earn thousands of bucks. That said, meteorites also have untold power. In fact, they might hold the secret to immortality itself. We’ve got a few details and theories in our guide, but be forewarned for spoilers , too. In This Article Where are meteorites usually found and who do you sell them to? The meteorites in the Sands of Time retirement home The sunbathing woman The emails and to-do lists The meteorite chunk on the roo",
+          "publishedAt": "2026-12-16T10:02:58.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Capri In GTA 6 Has Corrupt Cops And Cursed Compounds",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-capri-cops-ritual-belpoint-island/",
+          "summary": "You’ll visit many memorable locations in Grand Theft Auto 6 . From the beach parties of Key Lento and the quiet suburbs of Port Gellhorn, to the lights and lewdness of Vice City, you’ll experience everything that the state of Leonida has to offer. Still, there’s one particular town that might seem perfect on the outside. But if you look deeper, you’ll notice that it’s rotten to the core. We’re talking about Capri, with its corrupt cops, cursed compounds, and islands where bloodbaths took place. In This Article What happens in Capri stays in Capri The corrupt cops in By Invitation Only How to s",
+          "publishedAt": "2026-12-16T10:02:39.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Genshin Impact Dev Explains Why Snezhnaya&#8217;s Railway Isn&#8217;t Designed For Fast Travel",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/genshin-impact-dev-explains-why-snezhnayas-railway-isnt-designed-for-fast-travel/",
+          "summary": "Genshin Impact 's Snezhnaya introduces an extensive railway network connecting settlements across the frozen nation and gives players a new way to travel through Teyvat's seventh region. However, HoYoverse has clarified that the trains aren't supposed to replace traditional fast travel, instead offering a more relaxed way to traverse the open world. https://youtu.be/v-8PXQzDsRg Speaking to GameSpot during a recent interview, the Genshin Impact development team explained that the railway has been designed around enjoying the journey instead of just reaching a destination. \"Traveling by train is",
+          "publishedAt": "2026-12-16T04:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "The Witcher 4 Ciri and Zayin Actors Talk Living Up To Expectations",
           "source": "GameSpot",
@@ -59,229 +275,13 @@
           "publishedAt": "2026-12-15T20:29:46.000Z",
           "tag": "News",
           "_example": false
-        },
-        {
-          "title": "As s&box goes free-to-play, its creator Garry Newman is yet to figure out how to properly monetise it, but he's okay with that: \"I'm happy to just break even\"",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/as-sbox-goes-free-to-play-its-creator-garry-newman-is-yet-to-figure-out-how-to-properly-monetise-it-but-hes-okay-with-that-im-happy-to-just-break-even",
-          "summary": "The follow-up to the ever-popular physics sandbox Garry's Mod , s&box , notoriously got off to a rough start when it launched earlier this year. From AI slop to those pretty ugly sausage characters, it just wasn't working for a lot of people. In October, as part of a remedy to this, developer Facepunch announced s&box would be going free-to-play , amongst a suite of other changes, and today is that day! Read more",
-          "publishedAt": "2026-12-15T20:22:30.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only take a few months",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
-          "summary": "Daniel Vogel, chief operating officer at Epic, believes the recent release of OpenAI's GPT-6.3 Astra model represents \"a fundamental shift in artistic expression.\"",
-          "publishedAt": "2026-12-15T20:18:58.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Xbox Will Begin Spin-Off Process In 2027, Analyst Predicts",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/xbox-will-begin-spin-off-process-in-2027-analyst-predicts/",
-          "summary": "Microsoft will begin the process of spinning off Xbox in 2027, according to a prediction from Rhys Elliott of Alinea Analytics. He said he believes 2027 will be the year that \"Microsoft stops pretending Xbox is a console business and starts treating it as what it already is: a publisher. And a damn good one at that.\" Elliott went on to say that he agrees with Xbox co-founder Seamus Blackley's position that Xbox CEO Asha Sharma was hired to become a \"palliative care doctor\" whose job is to lay Xbox to rest. \"The deeper issue for Xbox is that its parent company is a tech giant, and a hits-driven",
-          "publishedAt": "2026-12-15T19:49:55.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "'We probably made an easy and fun-to-use game engine at the worst time in human history': Garry's Mod successor s&box goes free-to-play",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/",
-          "summary": "\"Game development is a completely different world to how it was six months ago,\" says Facepunch Studios founder Garry Newman.",
-          "publishedAt": "2026-12-15T19:07:27.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Ubisoft have brought aboard a former head of Total War to oversee the likes of Rayman, Beyond Good & Evil, and Prince of Persia",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/ubisoft-have-brought-aboard-a-former-head-of-total-war-to-oversee-the-likes-of-rayman-beyond-good-evil-and-prince-of-persia",
-          "summary": "There's been a lot of change at Ubisoft over the past year, mainly negative, given all of the layoffs they've been doing and that AI-focused studio they set up. Today brings some what I would describe as neutral news for the company, in that they've brought aboard Roger Collum, the former vice president of the Total War series, to oversee Creative House 4, meaning games like Rayman, Prince of Persia and Beyond Good & Evil. Read more",
-          "publishedAt": "2026-12-15T18:07:40.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Subnautica 2 creative director reveals he had a contingency plan for its story if the early access launch went badly: 'If someone told me I had to end the game in 6 months, here's what I would do'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2-creative-director-reveals-he-had-a-contingency-plan-for-its-story-if-the-early-access-launch-went-badly-if-someone-told-me-i-had-to-end-the-game-in-6-months-heres-what-i-would-do/",
-          "summary": "\"I always keep the A, B, C version of a battle plan.\"",
-          "publishedAt": "2026-12-15T17:50:41.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Marvel Rivals has a throwing epidemic, but NetEase has acted quickly, banning 'several accounts' found guilty of intentional deranking",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/third-person-shooter/marvel-rivals-has-a-throwing-epidemic-but-netease-has-acted-quickly-banning-several-accounts-found-guilty-of-intentional-deranking/",
-          "summary": "It's a minefield out there.",
-          "publishedAt": "2026-12-15T17:39:14.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Xbox Labs' first project is a faster PC app, which the company claims improves initial load times by up to 60%",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/game-development/xbox-labs-first-project-is-a-faster-pc-app-which-the-company-claims-improves-initial-load-times-by-up-to-60-percent/",
-          "summary": "Some suspect the app has been vibe-coded.",
-          "publishedAt": "2026-12-15T17:38:10.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Total War: Warhammer's new siege rework includes gates that fight back, rats climbing walls, and ghost units ignoring them entirely",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/strategy/total-war-warhammers-new-siege-rework-includes-gates-that-fight-back-rats-climbing-walls-and-ghost-units-ignoring-them-entirely/",
-          "summary": "The rework is coming in update 9.1 planned for February.",
-          "publishedAt": "2026-12-15T17:37:24.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "World Of Warcraft Is Slowing Down Its Patch Cycles, As Blizzard Delays Major Update",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/world-of-warcraft-is-slowing-down-its-patch-cycles-as-blizzard-delays-major-update/",
-          "summary": "World of Warcraft: Midnight's next major update, titled Eclipse, will be coming several weeks later than originally expected, with Blizzard stating it's giving the patch \"more time to bake.\" Originally, Blizzard planned for Eclipse to arrive towards the end of January, bringing with it a final confrontation against the villain of the MMORPG's last few expansions, Xal'atath. Instead, it will likely arrive February 17, Blizzard said. In a blog , the game's newly appointed executive producer, former game director Ion Hazzikostas, said modern WoW's roughly every-eight-week-patch cadence the last f",
-          "publishedAt": "2026-12-15T17:36:15.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Vampire Survivors is getting its Final Update in February, 2027, a cheekily named Terraria collab DLC that I'm angry at for lying to me",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/vampire-survivors-is-getting-its-final-update-in-february-2027-a-cheekily-named-terraria-collab-dlc-that-im-angry-at-for-lying-to-me",
-          "summary": "Progenitor of the bullet heaven Vampire Survivors is somehow celebrating its fifth anniversary since launching into early access later this week. There have been countless updates and scores of DLC over the years, but alas, next year will see the arrival of its Final Update&hellip; And by that I mean the cheekily named Final Update expansion, a piece of DLC that is crossing over with Terraria . \"Ah right, 'Final Update,' because Terraria keeps on having its final update,\" I hear you say. Exactly! This means they lied to me! Rude! Read more",
-          "publishedAt": "2026-12-15T17:30:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "A New Halo Movie Is On The Way, But It&#8217;s Not What You Think",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/a-new-halo-movie-is-on-the-way-but-its-not-what-you-think/",
-          "summary": "A new Halo movie has been announced, but it's not the kind of movie that Peter Jackson tried to make decades ago . Instead, Halo'd, is a satirical comedy about Bungie, the studio that created the Halo franchise. The new Halo movie will tell the story of how a small team in Chicago \"accidentally made one of the biggest game franchises of all time,\" according to the logline shared by Deadline . The movie will also go into how Bungie \"got swallowed whole by Microsoft and very nearly destroyed themselves in the process.\" Actor Ólafur Darri Ólafsson, who is set to play Thor in the upcoming God of W",
-          "publishedAt": "2026-12-15T17:24:12.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The Best Xbox Games Of 2026 According To Metacritic",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/the-best-xbox-games-of-2026-according-to-metacritic/",
-          "summary": "As the Xbox Series X|S era continued, 2026 was something of a mixed year for Microsoft’s gaming brand. The company saw new leadership step in and start making some drastic changes to the business of Xbox, including mass layoffs. As far as new releases went, the best games released under the Xbox banner weren’t just first-party exclusives. Instead, blockbusters, sequels, and remakes dominated, with a healthy selection of distinct mid-sized games sandwiched between them. As our sister site Metacritic highlights, the best-reviewed Xbox games of 2026 included several centered on bleak settings, ps",
-          "publishedAt": "2026-12-15T17:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Final Fantasy VII: Revelation wants a whopping 250GB of SSD space, which sucks when these Shinra-esque corps are making memory so expensive",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/final-fantasy-vii-revelation-wants-a-whopping-250gb-of-ssd-space-which-sucks-when-these-shinra-esque-corps-are-making-memory-so-expensive",
-          "summary": "You don't need me to tell you that the Final Fantasy VII remake series comprises some big games , both in regards to their scope &mdash; who knew you could make an entire game just out of Midgar? &mdash; and their file size. FF7 Remake came in at 94GB, which was certainly hefty for a game in 2020, but not fully unreasonable. Rebirth , meanwhile, required 155GB of free space, which was starting to push it, and placed it alongside games like Call of Duty: Warzone in the 'am I seriously devoting this much of my limited space to one game?' rankings. And finally, Revelation , the trilogy's grand co",
-          "publishedAt": "2026-12-15T17:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Total War: Warhammer 40k gives us our first look at the Aeldari and Orks going toe-to-toe, including Ghazghkull Thraka",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/strategy/total-war-warhammer-40k-gives-us-our-first-look-at-the-aeldari-and-orks-going-toe-to-toe-including-ghazghkull-thraka/",
-          "summary": "This is the first time we've seen the Ghazghkull.",
-          "publishedAt": "2026-12-15T16:59:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The Witcher 4&#8217;s Matthew Lewis Discusses His First Gaming Role And If He&#8217;s Team Triss Or Yennefer",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/the-witcher-4s-matthew-lewis-discusses-his-first-gaming-role-and-if-hes-team-triss-or-yennefer/",
-          "summary": "The Witcher 4 features a celebrity cast, including Harry Potter actor Matthew Lewis in his first video game role. Lewis plays King Tankred, and he voices the character and provided the motion-capture. Lewis said in an interview that he's a big fan of the series, playing the games and then reading the books, and he would have signed on for any role that CD Projekt Red offered. \"I’d have been a little goblin that’s being slaughtered in a cave somewhere,” he told Kotaku . “I’d have been very happy with any of that. So to be given a role like Tankred, who comes from the mind of Sapkowski originall",
-          "publishedAt": "2026-12-15T16:47:53.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Generations of AMD Radeon GPUs have a potentially nasty vBIOS vulnerability but only a handful of cards will actually get a fix for it",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/graphics-cards/generations-of-amd-radeon-gpus-have-a-potentially-nasty-vbios-vulnerability-but-only-a-handful-of-cards-will-actually-get-a-fix-for-it/",
-          "summary": "RX 7000-series cards can get a firmware update to fix, though.",
-          "publishedAt": "2026-12-15T16:45:47.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "KOTOR Remake devs say they aren't using AI, even for coding",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/ai/kotor-remake-devs-say-they-arent-using-ai-even-for-coding/",
-          "summary": "\"We like to say that we love Droids, but we don't use AI,\" says one of the game directors.",
-          "publishedAt": "2026-12-15T16:41:36.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Wikipedia's hardware costs tripled this year 'with no sign of easing in the near future' as 'costly bot and scraper traffic' hit",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/wikipedias-hardware-costs-tripled-this-year-with-no-sign-of-easing-in-the-near-future-as-costly-bot-and-scraper-traffic-hit/",
-          "summary": "The memory crisis is truly hitting everyone.",
-          "publishedAt": "2026-12-15T16:35:09.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "KOTOR Remake Has No Game Pass Deal Or Release Window, Dev Clarifies",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/kotor-remake-has-no-game-pass-deal-or-release-window-dev-clarifies/",
-          "summary": "A trailer for the Knights of the Old Republic remake that leaked ahead of schedule showed a 2027 release window and alluded to the game releasing into Xbox Game Pass. When the trailer debuted at The Game Awards , however, there was no mention of a date or a Game Pass launch. So what gives? Tim Willits, the CCO of KOTOR co-developer Saber, said the information in the leaked trailer was \"a simple mistake.\" “We have not announced a release date, and we have not signed any Xbox Game Pass Day One deals yet,” he told IGN . “There are lots of people that interact with the assets that get uploaded so ",
-          "publishedAt": "2026-12-15T15:53:39.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "GTA 6&#8217;s Crudest Achievement Is Getting Xbox Players Banned",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6s-crudest-achievement-is-getting-xbox-players-in-trouble/",
-          "summary": "GTA 6 players on Xbox might want to set their profiles to private, as completing Chapter 2 could earn you a two-day ban. Apparently thanks to AI moderation tools not working as intended, players who unlocked the \"Tits Ass Drug Money\" achievement found that little triumph was shared online publicly by default, which has led to some bad actors reporting those users. The achievement is also linked to a quote in GTA 6 by the character Boobie, so the digital kudos isn't being crude simply for the sake of it. As detailed on Reddit , anyone can view your profile and flag it with Xbox, at which point ",
-          "publishedAt": "2026-12-15T15:50:54.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Street Fighter V is back online after a month of its online functionality being knocked out, with the game available for purchase and online matchmaking once more",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/street-fighter-v-is-back-online-after-a-month-of-its-online-functionality-being-knocked-out-with-the-game-available-for-purchase-and-online-matchmaking-once-more",
-          "summary": "Following a little over a month of downtime, since October 27th, Street Fighter V is finally back online and fully functional, alongside being relisted on Steam and the Playstation Store. In case you missed it, the fighting game was previously delisted and its online functions were removed due to a vulnerability related to the global PHP programming language vulnerability in October. Capcom were quick to take the game offline to stay on the safe side, putting it under maintenance to address the security issues on the backend. Evidently, that kink has been worked out, as the game is now up and ",
-          "publishedAt": "2026-12-15T15:36:20.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Yakuza Meets Crimson Desert In Stranger Than Heaven, And You Can Preorder It At A Discount Already",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/yakuza-meets-crimson-desert-in-stranger-than-heaven-and-you-can-preorder-it-at-a-discount-already/",
-          "summary": "The Yakuza (or Like a Dragon, depending on who you ask) series is now over two decades old, and while there’s already been one prequel in the form of Yakuza 0, it's now going further back with Stranger Than Heaven . Taking us back to 1915, but spanning 50 years, you play as Makoto Daito, a Japanese-American orphan who moves to Japan. If you love the series, or you’re looking to start from the earliest point in its chronology, you can already preorder the prequel at a great discount, weeks before launch. So, where does the Crimson Desert comparison come in? Like earlier Yakuza games, the combat",
-          "publishedAt": "2026-12-15T15:35:52.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Call Of Duty Dev Infinity Ward Has &#8220;Definitely&#8221; Discussed Single-Player Expansions",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/call-of-duty-dev-infinity-ward-has-definitely-discussed-single-player-expansions/",
-          "summary": "The very first Call of Duty game got a single-played expansion called United Offensive, but since then, the franchise has focused exclusively on adding multiplayer content after launch. Now, Infinity Ward co-studio head Jack O'Hara has revealed that new single-player expansions for its own Call of Duty games have been discussed, but the studio focuses on multiplayer add-ons because that's what fans want. “It's definitely something we've talked about experimenting with over the years,\" O'Hara told IGN . \"Once we go live, the audience definitely tends to skew more towards the online experiences.",
-          "publishedAt": "2026-12-15T15:07:51.000Z",
-          "tag": "News",
-          "_example": false
         }
       ]
     },
     {
       "id": "review",
       "title": "Reviews",
-      "generatedAt": "2026-12-16T00:00:00.000Z",
+      "generatedAt": "2026-12-16T15:33:18.000Z",
       "items": [
         {
           "title": "Tanuki: Pon’s Summer review – an adorable raccoon mends the world, one parcel at a time",
@@ -351,13 +351,13 @@
     {
       "id": "preview",
       "title": "Previews",
-      "generatedAt": "2026-12-16T00:00:00.000Z",
+      "generatedAt": "2026-12-16T15:33:18.000Z",
       "items": []
     },
     {
       "id": "dev",
       "title": "Game Dev",
-      "generatedAt": "2026-12-16T00:00:00.000Z",
+      "generatedAt": "2026-12-16T15:33:18.000Z",
       "items": [
         {
           "title": "'If you’re a minority or a woman, they've got chainsaws out' Saros lead actor says harassment may halt his work in games",
@@ -455,15 +455,6 @@
           "url": "https://www.gamedeveloper.com/business/report-saudi-private-investment-fund-seeks-to-merge-electronic-arts-with-savvy-games-group",
           "summary": "The new deal would reportedly merge both companies under one banner under familiar leadership.",
           "publishedAt": "2026-12-09T18:41:15.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Obituary: LucasArts veteran Hal Barwood has passed away at 86",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/design/obituary-lucasarts-veteran-hal-barwood-has-passed-away-at-86",
-          "summary": "A legendary filmmaker that took his wealth of knowledge to make enduring video game classics at LucasArts and as a consultant, Barwood has passed away.",
-          "publishedAt": "2026-12-09T15:29:36.000Z",
           "tag": "News",
           "_example": false
         }
