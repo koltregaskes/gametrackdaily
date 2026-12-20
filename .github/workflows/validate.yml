@@ -19,6 +19,7 @@ jobs:
       - name: Check required pages exist
         run: |
           test -s index.html
+          test -s about.html
           test -s releases.html
           test -s calendar.html
           test -s events.html
@@ -30,6 +31,8 @@ jobs:
           test -s reviews.html
           test -s games.html
           test -s game-development.html
+
+      - run: node scripts/render-home.mjs --check
 
       - name: Test guarded public-data staging
         run: node --test test/public-data-stage.test.mjs

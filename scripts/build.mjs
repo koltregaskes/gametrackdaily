@@ -12,7 +12,15 @@ for(const p of files) {
  const source=path.resolve(root,p);
  if(!source.startsWith(root+path.sep)||!fs.lstatSync(source).isFile())throw Error(`Expected a regular public file: ${p}`);
  fs.mkdirSync(path.dirname(path.join(out,p)),{recursive:true});
- fs.copyFileSync(source,path.join(out,p));
+ const destination = path.join(out, p);
+ if (p.endsWith('.html') && process.env.GAMETRACKDAILY_GOATCOUNTER === '1') {
+   const html = fs.readFileSync(source, 'utf8')
+     .replace("connect-src 'self';", "connect-src 'self' https://gametrackdaily.goatcounter.com;")
+     .replace('</head>', '  <script src="assets/goatcounter.js" defer></script>\n</head>');
+   fs.writeFileSync(destination, html);
+ } else {
+   fs.copyFileSync(source, destination);
+ }
 }
 await checkPublishAllowlist(out);
 console.log(`Built ${files.length} explicitly allowlisted public files; historical data retained in the repository only.`);
