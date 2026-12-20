@@ -1,11 +1,227 @@
 {
-  "generated": "2026-12-19T08:00:00.000Z",
+  "generated": "2026-12-20T10:00:00.000Z",
   "feeds": [
     {
       "id": "gaming",
       "title": "Gaming News",
-      "generatedAt": "2026-12-19T08:00:00.000Z",
+      "generatedAt": "2026-12-20T10:00:00.000Z",
       "items": [
+        {
+          "title": "The Sunday Papers",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-sunday-papers-841",
+          "summary": "Freed from the shackles of the working year, I bounce with a fiddle-de-dee and a toodle-ooo to the top of the nearest Xmas tree, wrapping myself in green tinsel, that I may gaze merrily at all the other poor saps who have to carry on labouring for a few more days. What is this feeling I am feeling? This fizzing in my veins and reddening of my cheeks? Is it seasonal goodwill and love for all humankind? No! It is rage and envy. Bitterness and spite, endless and unreasonable. Other writers! How I hate them. How I despise their eloquence and insight. How I loathe their principle and rigour. Let&rs",
+          "publishedAt": "2026-12-20T10:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
+          "summary": "\"I appreciate that they asked me, but I'm not really involved with it.\"",
+          "publishedAt": "2026-12-20T00:19:38.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
+          "summary": "I have to wonder if the mission statement of Vampire Survivors developer poncle is just something along the lines of \"wouldn't it be funny if we did [insert random thing here]?\" You know, like cart racing , or pretending a piece of DLC is the final update to their very popular game , or, uh, making a \"couch-like\" party game that is, for some reason, an indie version of Konami's slightly niche PS1 game Poy Poy. This is, against all odds, what Vampire Party is, a game where \"accidents happen while up to 4 players throw rocks at each other.\" Read more",
+          "publishedAt": "2026-12-19T22:55:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
+          "summary": "\"Just swap 'em around, it'll work this time for sure.\"",
+          "publishedAt": "2026-12-19T22:50:57.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
+          "summary": "Don't take it Persona-lly.",
+          "publishedAt": "2026-12-19T22:41:42.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
+          "summary": "CD Projekt and BioWare have a lot of shared history.",
+          "publishedAt": "2026-12-19T22:41:17.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Pokemon&#8217;s Promise Of Lifelong Companions Faces A New Test",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/pokemons-promise-of-lifelong-companions-faces-a-new-test/",
+          "summary": "Josh Vasquez left a GameStop midnight launch in Pacifica, California on November 18, 2016, with a new Pokemon game in hand and one very specific pocket monster on his mind. After nearly two decades of playing the series, he knew exactly which starter he wanted waiting for him when he got home: Popplio. \"As time went on and I learned more lore about Popplio, I identified with him more,\" Josh said. The sea lion's inspiration also reminded him of his California home. \"He longs to perform and to make people happy with his talents. I was a singer and in bands growing up. I love being on stage, so I",
+          "publishedAt": "2026-12-19T22:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
+          "summary": "Money, unfortunately, is life. Without it, you can't have a life, but with it, it controls your life! You already hate capitalism though I'm sure, so I don't need to explain this to you. In Coinflict, by contrast, however, money is quite literally your life, as in this roguelite RPG, every coin you have represents your health, and if you want to make any progress, you gotta spend that moola. Read more",
+          "publishedAt": "2026-12-19T21:33:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
+          "summary": "\"Being beautiful should be the least interesting thing about this new species.\"",
+          "publishedAt": "2026-12-19T20:09:16.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
+          "summary": "Like a Thanksgiving meal, the sides are the best part.",
+          "publishedAt": "2026-12-19T18:43:29.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
+          "summary": "A tale of two Dwangos.",
+          "publishedAt": "2026-12-19T18:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
+          "summary": "60 Famas Per Second.",
+          "publishedAt": "2026-12-19T18:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
+          "summary": "Get clapped, Clocky.",
+          "publishedAt": "2026-12-19T18:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities",
+          "summary": "As a child myself and a friend were treated to a trip to Legoland by my parents. I got my drivers licence, I waited as my friend and dad went on a rollercoaster (I chickened out), and I went&hellip; on a log flume. As all log flumes start, it was a peaceful experience that slowly brought us towards the big drop. By the time I got there, it was too late. Everything went white. I had died. Read more",
+          "publishedAt": "2026-12-19T17:55:10.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick/",
+          "summary": "Indie RPGs have to work so much harder to get a nod, and this year some all-timers got snubbed.",
+          "publishedAt": "2026-12-19T17:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still",
+          "summary": "Last month, Valve shared that they were cancelling the upcoming February edition of their now fairly regular Steam Next Fest. At one point in time the event was quite a useful way of getting demos in front of more eyeballs, but in recent years (as in the years where genAI has become an increasingly difficult to ignore problem) the event has been flooded with submission, drastically reducing visibility. Valve cited the reason for the cancellation being the large backlog of submissions they're having to deal with, and now as a result of this ongoing issue, they've shared how they're changing thi",
+          "publishedAt": "2026-12-19T16:52:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The 12 Best Family-Friendly Video Games Of 2026 To Play With Your Kids Or Siblings",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/best-family-friendly-video-games/",
+          "summary": "The holidays are upon us, and for many, it's time to dust off your spare controllers and fire up some games with your non-gamer siblings, cousins, and other family members at the next gathering. Or maybe you're like me and my family, a group composed of enthusiastic gamers all the way down the family tree. Maybe you even have a gamer on your shopping list and don't know what to get them without upsetting their parents--no, Grand Theft Auto 6 probably isn't the right choice for your niece or nephew, though you could try one of the many kid-friendly games like GTA instead. In all these cases, fi",
+          "publishedAt": "2026-12-19T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "My Christmas list of dream MMOs that'll probably never happen",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen/",
+          "summary": "On the first day of Christmas, my true love game to me.",
+          "publishedAt": "2026-12-19T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Top 10 New Board Games Of 2026",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/top-10-new-board-games-of-2026/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. People can’t just stop themselves when it comes to enjoying delightful, colorful cardboard, and 2026 saw the release of some amazing new board games. These included games that can be enjoyed by folks who haven’t played a game in decades and those who have weekly game nights. They cater to those who prefer to play at their local brewery or coffee house and those who have invested in a large board-game table.&nbsp; Similarly to last year’s list, despite some ama",
+          "publishedAt": "2026-12-19T14:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
+          "summary": "\"We have something in mind in particular.\"",
+          "publishedAt": "2026-12-19T13:52:23.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
+          "summary": "Redbeet Interactive invites players to explore The Deep early next year.",
+          "publishedAt": "2026-12-19T12:16:41.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Marathon's bold design and lore outshines even Bungie's legendary gunplay",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/marathons-bold-design-and-lore-outshines-even-bungies-legendary-gunplay",
+          "summary": "Today's door isn't a door. It's a cocoon, and you're on the inside. Synthsilk threads strain against you as you push through the skin of your prison. You tear and part the threads, and eventually you are free! Your synthetic wings unfurl in triumph. You turn around, and behold the bold lettering printed across the outside of the cocoon skin. Sekiguchi Genetics. It's Marathon ! Read more",
+          "publishedAt": "2026-12-19T12:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "New Halo Movie And Warcraft TV Series Announced By Skydance",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/",
+          "summary": "Skydance and Xbox announced a deal on Friday to expand their existing partnership with a new Halo movie and a Warcraft TV series. Skydance was already working with Xbox on the Call of Duty movie , and Skydance also now owns the A Minecraft Movie series by way of its acquisition of Warner Bros. Discovery. The expansion of the Xbox deal comes not long after Skydance, led by CEO David Ellison, made headline-grabbing news for its new deals with Leonardo DiCaprio's Appian Way and Avatar director James Cameron. Almost nothing is known about the new Halo movie, but the Skydance press release states t",
+          "publishedAt": "2026-12-19T11:28:15.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
+          "summary": "Toss your friends in Vampire Party.",
+          "publishedAt": "2026-12-19T11:00:27.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "What are we all playing this weekend?",
           "source": "Rock Paper Shotgun",
@@ -59,229 +275,13 @@
           "publishedAt": "2026-12-18T18:10:17.000Z",
           "tag": "News",
           "_example": false
-        },
-        {
-          "title": "Vampire Survivors Dev&#8217;s New Party Game Is Free For A Limited Time",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/vampire-survivor-devs-new-party-game-is-free-for-a-limited-time/",
-          "summary": "The studio behind the mega-hit Vampire Survivors has surprise-launched a new game, and it's free for a limited time. Vampire Party is now available on Steam and is free through December 20. The regular price, which was briefly displayed before Poncle adjusted it to be free, appears to be $2. Vampire Party is a simple game modeled after classic N64 and PlayStation-era party games. You pick your survivor, pick a weapon, and run around a small arena throwing things at each other. Some objects include rocks and rockets, along with your chosen weapon, and you can pick up other players and toss them",
-          "publishedAt": "2026-12-18T18:03:44.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The spirit of '90s FMV games is alive and well in China",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/adventure/the-spirit-of-90s-fmv-games-is-alive-and-well-in-china/",
-          "summary": "The road to empress is long and winding.",
-          "publishedAt": "2026-12-18T18:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Hipfire is the best-fire: How 'aim-down-sights' made shooters boring",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/hipfire-is-the-best-fire-how-aim-down-sights-made-shooters-boring/",
-          "summary": "Why must we aim down sights?",
-          "publishedAt": "2026-12-18T17:51:53.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Rand Miller is leaving Cyan Worlds, after 40 years - he will be Myst",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/rand-miller-is-leaving-cyan-worlds-after-40-years-he-will-be-myst",
-          "summary": "Original Myst co-creator Rand Miller is retiring from Cyan Worlds, 40 years after the company's founding, and around 25 years after The Sims finally broke Myst's record as the best-selling PC game ever. His last day will be 1st January 2027, with Hannah Gamiel succeeding him as chief executive officer, and Eric A. Anderson taking on the mantle of chief creative officer. Read more",
-          "publishedAt": "2026-12-18T17:47:40.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "CD Projekt will introduce whole new monsters in The Witcher 4 and is redesigning the old ones: 'We've made the entire beauty pass over them'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-will-introduce-whole-new-monsters-in-the-witcher-4-and-is-redesigning-the-old-ones-weve-made-the-entire-beauty-pass-over-them/",
-          "summary": "CD Projekt wants you to be fully immersed in \"being a professional monster hunter.\"",
-          "publishedAt": "2026-12-18T17:20:22.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Where To Get The Best Gray Sweatpants For Jason In GTA 6",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/where-to-get-the-best-gray-sweatpants-for-jason-in-gta-6/",
-          "summary": "Jason, our nonchalant king, has plenty of outfits available to compile in Grand Theft Auto 6 , but there's one staple piece that belongs in every player's wardrobe. While there are many reasons Jason needs to wear gray sweatpants that I may lose my job for explaining on the internet, they're essential for stylish comfort. Thankfully, there's an easy way to grab some--here's how. Where to buy gray sweatpants Endzone Ocean Beach location. If you've scrolled through the many sportswear sweatpants on offer and not quite found the right pair, you're not alone. The best gray sweatpants for Jason are",
-          "publishedAt": "2026-12-18T17:17:11.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/",
-          "summary": "GTA 6 might be a low-key sequel to The Sims, because as many players have discovered, it's pretty easy to do a little role-playing in Vice City. From being a remorseless six-star criminal to pretending that you're the Punisher , all the tools you need to enjoy this third space are waiting to be discovered, and for some players, the digital dream is to inhabit the Italian loafers of a Mafiaso-- capisce ? Lately, the GTA 6 forums and threads have seen a small number of well-groomed made men and ladies appear online. This role-playing is based on your stereotypical Mafia goon, as players are dres",
-          "publishedAt": "2026-12-18T17:11:37.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The producer behind Cregger's Resident Evil film and the distributor of Exit 8 are joining forces with Red Barrels for an Outlast film",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/movies-tv/the-producer-behind-creggers-resident-evil-film-and-the-distributor-of-exit-8-are-joining-forces-with-red-barrels-for-an-outlast-film/",
-          "summary": "I hope The Groom makes an appearance.",
-          "publishedAt": "2026-12-18T17:01:25.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The Best Co-Op Games Of 2026 According To Metacritic",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/the-best-co-op-games-of-2026-according-to-metacritic/",
-          "summary": "Video games have made for some of the best social experiences for decades, and in 2026, grabbing a controller and a friend for some high-resolution chaos felt better than ever. Looking back at the year in co-op games, several trends have emerged. For starters, there was heavy reliance on upgrades, ports, and 1.0 graduations, as roughly half of the highest-rated co-op experiences aren't brand-new standalone releases. Instead, enhanced versions of Super Mario Bros. Wonder, Elden Ring, Ghost of Yotei, and Pikmin 4 have popped up, while games like Enshrouded, Valheim, and Mycopunk left early acces",
-          "publishedAt": "2026-12-18T17:00:30.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "007 First Light Studio Embraces AI For Workflows, But Stresses Importance Of &#8220;Humanity&#8221; In Making Games",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/007-first-light-studio-embraces-ai-for-workflows-but-stresses-importance-of-humanity-in-making-games/",
-          "summary": "007 First Light used \"zero AI,\" but developer IO Interactive is interested in using the technology to improve workflows to make games more efficiently, according to IO CEO Hakan Abrak. He told IGN that First Light was \"completely done without AI.\" At the same time, Abrak said it's \"difficult to underestimate or ignore the boosts for workflows\" of using artificial intelligence systems in some ways. \"This is something we continuously talk about internally. We are R&amp;Ding a lot of workflows and figuring out how we can boost some workflows, but it's extremely important for us that everything we",
-          "publishedAt": "2026-12-18T16:40:02.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Hooded Horse release new trailer for long-awaited space RTS Falling Frontier, with the devs now working on a demo after a \"huge and productive\" 2026",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/hooded-horse-release-new-trailer-for-long-awaited-space-rts-falling-frontier-with-the-devs-now-working-on-a-demo-after-a-very-productive-2026",
-          "summary": "Of all the many strategy games massing in the gravity well of publishers Hooded Horse, Falling Frontier is the most alluring&hellip; and the most frustrating, because it's been six years since Australian developer Stutter Fox announced it, and we still don't have a firm release date. It's an interplanetary RTS with a tactical dollop of simulated physics, sexy camera zoom, and a thoughtful emphasis on reconnaissance. It seems very systems-heavy. Shots may richochet from hulls, for example, striking other vessels. You can hide entire fleets behind moons, ambushing the enemy's supply lines. You c",
-          "publishedAt": "2026-12-18T16:37:40.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "007 First Light Sequel Not Connected At All To New Robert Pattinson James Bond Movie",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/007-first-light-sequel-not-connected-at-all-to-new-robert-pattinson-james-bond-movie/",
-          "summary": "The newly announced 007 First Light sequel from IO Interactive and Amazon MGM Studios is not connected to the upcoming James Bond movie starring Robert Pattinson . IO boss Hakan Abrak said in an interview IO's game and Denis Villeneuve's movie are \"two completely different things.\" Abrak told Variety that he believes Pattinson is an \"amazing choice\" for Bond and that he's excited by Villeneuve directing. \"I am confident that they are going to knock it out of the ballpark,\" Abrak said. However, IO's James Bond game is \"Bond for the gamers,\" so it's a different thing. Similarly, the Tomb Raider ",
-          "publishedAt": "2026-12-18T16:18:46.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Queen's Domain, 2026's best metroidvania, has sold half a million copies",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies/",
-          "summary": "\"Thank you so much for all the support!\"",
-          "publishedAt": "2026-12-18T16:11:57.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "All Main Story Deaths In GTA 6",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/all-main-story-deaths-in-gta-6/",
-          "summary": "Throughout the entire main story in Grand Theft Auto 6 , hundreds of NPCs will meet their doom in one way or another. A majority of these NPCs are unnamed characters who don't play a major role in the story, but there are a handful who you'll spend quite a lot of time with in Leonida. Today, we'll reveal every major main-story death in GTA 6. This means we'll be spilling the beans about who dies, when they die, and how they meet their end, so a full spoiler alert is in effect . We should also note that we'll mainly list primary side-character deaths instead of covering every single death in GT",
-          "publishedAt": "2026-12-18T16:10:22.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "007 First Light Devs Rank Bond Villians",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/videos/007-first-light-devs-rank-bond-villians/",
-          "summary": "Emma is joined by 007 First Light's Audio and Mission Director Dominic Vega and Narrative Lead Michael Vogt, to rank Emma's favorite James Bond villains. Find out what tier Oddjob, Jaws, Alec Trevelyan, and other 007 villians rank. You can make your own tier list with Fandom's Tier List utility here: https://utilities.fandom.com/wiki/Special:GameUtility/TierListMaker",
-          "publishedAt": "2026-12-18T16:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "A First Light sequel is in the works, and IO Interactive is making it",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/a-first-light-sequel-is-in-the-works-and-io-interactive-is-making-it/",
-          "summary": "Announcement arrives after speculation that Amazon might take over the series.",
-          "publishedAt": "2026-12-18T15:34:33.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "James Bond And Lara Croft In The Same Game? Never Say Never, IO Says",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/james-bond-and-lara-croft-in-the-same-game-never-say-never-io-says/",
-          "summary": "Amazon plays a major role in developing the Tomb Raider and James Bond IPs, and if the stars ever aligned, those pop-culture icons could cross paths. In a new interview, IO Interactive CEO Hakan Abrak ( 007 First Light ) said Amazon could pave the way for Bond to meet Croft. \"Maybe,\" Abrak said to IGN . \"It could be cool. Well, there are no concrete talks about that, but we know the Crystal Dynamics guys. We've been independent now for 10 years, but we were with Square Enix before, and they were a sister company. So I know those guys, I know how good they are, and I wish them all the best of l",
-          "publishedAt": "2026-12-18T15:33:28.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Bond romp 007 First Light is getting a sequel, with IO promising a \"creative approach\" and yet more gadgets but presumably no Robert Pattinson",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/bond-romp-007-first-light-is-getting-a-sequel-with-io-promising-a-creative-approach-and-yet-more-gadgets-but-presumably-no-robert-pattinson",
-          "summary": "007 First Light and Hitman creators IO Interactive are making another James Bond game. 007 Second Light, I guess? Gosh, I hope I'm the only news writer to have made that crack. The new game will \"expand on everything players loved about Bond&rsquo;s first adventure,\" according to a press release I've just retrieved from one of the secret compartments in the heels of my Crockett & Jones Highbury kicks. That's to say: \"a globe-trotting cinematic story, memorable characters, action set-pieces, gadgets, and creative approach at the heart of the gameplay.\" Read more",
-          "publishedAt": "2026-12-18T15:27:50.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "GTA 6: 10 Of The Best Lucia Outfits And Where To Find Them",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-10-of-the-best-lucia-outfits-and-where-to-find-them/",
-          "summary": "To make the most of Grand Theft Auto 6 you need a pretty relentless passion for fashion. Yes, you could get by with simply wearing whatever outfits the game gives you or provides in each apartment wardrobe, but true joy comes from going shopping and experimenting with a wide range of drip. You can look sexy, stylish, spooky, gothic, and badass in so many ways.&nbsp; After putting 100+ hours into Rockstar’s open world masterpiece I’ve assembled outfits which run the entire spectrum, filling my wardrobe with everything I can so I have a solid foundation to experiment with whenever I fancy someth",
-          "publishedAt": "2026-12-18T15:08:06.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Dune Awakening Is Better Than Ever, And You Can Now Get The Entire Survival Experience At Its Lowest Price",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/dune-awakening-is-better-than-ever-and-you-can-now-get-the-entire-survival-experience-at-its-lowest-price/",
-          "summary": "As the cold weather hits, you may be dreaming of warmer weather. Dune Awakening is an excellent adventure through the scorching, sandworm-filled world of Arrakis, and with the entire experience (including all DLC) at a lower price than ever, maybe it’s time to take a trip to the Fremen’s homeworld. Just close your eyes and imagine it’s the Maldives. Starting as a custom character and crash-landing on the world of Arrakis, your goal is to find the Fremen. However, that’s your long-term goal; to start, you need to actually survive on the forsaken planet, dealing with dehydration, sandworms, and ",
-          "publishedAt": "2026-12-18T15:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "GTA 5 Saw Sales Surge During GTA 6 Launch Month",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month/",
-          "summary": "Rockstar's GTA 6 was the biggest video game launch in US history and the No. 1 best-selling game in November 2026. The game's predecessor, GTA 5, also saw a sales spike in November, surging up the charts, possibly due to its lower price. GTA 5 rose from No. 18 in October 2026 to No. 9 in November. Circana's Mat Piscatella told Kotaku that the game's average selling price in November was $23, and this relatively lower price--GTA 6 costs $80 to start--may have helped spur sales. People who got swept up in the GTA 6 hype but weren't sure yet if they wanted to buy GTA 6 might have seen GTA 5 as an",
-          "publishedAt": "2026-12-18T14:54:50.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Every female Like A Dragon player ditching the series would be fine as long as plenty of blokes stick around, RGG studio head says for reasons I can't fathom",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/every-female-like-a-dragon-player-ditching-the-series-would-be-fine-as-long-as-plenty-of-blokes-stick-around-rgg-studio-head-says-for-reasons-i-cant-fathom",
-          "summary": "'That's no way he's actually said that, right? It has to be a mistranslation.' That's been my immediate reaction to a couple of things that Masayoshi Yokoyama, head of Like A Dragon makers RGG Studio, is reported to have said this year. Sayings such as how he didn't intend the studio's recent casting choices to \"take the spotlight and overshadow everything else\", when that's exactly what's happened , or when he yapped about sicking Tupac's likeness in the upcoming Stranger Than Heaven so that game can explore the dead rapper's \"potential future\" . Now, Yokoyama's intimated that he'd be perfect",
-          "publishedAt": "2026-12-18T14:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "PS1 classic RPG Alundra finally hits PC as a cynical cash-in mired in accusations of generative AI use and creative theft",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/ps1-classic-rpg-alundra-finally-hits-pc-as-a-cynical-cash-in-mired-in-accusations-of-generative-ai-use-and-creative-theft",
-          "summary": "Venerable PS1 RPG Alundra, one of my own childhood favourites, is being re-released on Steam with some updated graphics and controls. Except... Except that the people behind the PC remaster aren't original creators Matrix Corporation, and don't seem to have been in touch with publishers Sony. The project's screens are riddled with graphical errors such as characters appearing on top of fences and walls, together with weirdly upscaled, smoothed-out portraits; predictably, they've attracted accusations of generative AI use. The developers, meanwhile, are on the warpath in the Steam forums, delet",
-          "publishedAt": "2026-12-18T13:28:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Epic Games exec doubles down on an AI-generated GTA 6-tier game taking only a few months to make by early 2027: 'You want a small AI-pilled core team of people'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/",
-          "summary": "\"The best time to adjust as a game developer was a year or two ago, and the second best time is now.\"",
-          "publishedAt": "2026-12-18T13:27:54.000Z",
-          "tag": "News",
-          "_example": false
         }
       ]
     },
     {
       "id": "review",
       "title": "Reviews",
-      "generatedAt": "2026-12-19T08:00:00.000Z",
+      "generatedAt": "2026-12-20T10:00:00.000Z",
       "items": [
         {
           "title": "Tanuki: Pon’s Summer review – an adorable raccoon mends the world, one parcel at a time",
@@ -351,13 +351,13 @@
     {
       "id": "preview",
       "title": "Previews",
-      "generatedAt": "2026-12-19T08:00:00.000Z",
+      "generatedAt": "2026-12-20T10:00:00.000Z",
       "items": []
     },
     {
       "id": "dev",
       "title": "Game Dev",
-      "generatedAt": "2026-12-19T08:00:00.000Z",
+      "generatedAt": "2026-12-20T10:00:00.000Z",
       "items": [
         {
           "title": "007 First Light sequel announced in conjunction with Amazon MGM",
