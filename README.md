@@ -132,6 +132,18 @@ Run npm ci, npx playwright install chromium, npm test, node scripts/seo.mjs --ch
 
 The daily Actions refresh reads data/news-sources.json, writes real gaming sources into games-news.json, preserves unaffected rails, and records failed sources. All-source failure retains the prior file. Partial failures publish successful data and make the run red with a deduplicated issue alert. Only article/source-state changes create a commit; run timestamps stay in the uncommitted report. The workflow dispatches deploy.yml rather than copying Pages deployment steps.
 
+## Release calendar and studio lineup
+
+The Rooms OS Mac job `gametrackdaily-calendar-export` runs at 17:30 and stages a JSON export from local Postgres. Its upstream entertainment ingest has its own dependencies. The Mac export remains available for private use. The public calendar has a separate writer in `.github/workflows/refresh-release-calendar.yml`.
+
+Provision the repository Actions secrets `TWITCH_CLIENT_ID` and `TWITCH_CLIENT_SECRET` for an owner-managed Twitch app. The workflow runs at 06:37 UTC on `main` and supports manual dispatch. It fetches the next 90 days of exact-day IGDB releases, keeps the curated events and undated watchlist, validates the result, and commits the calendar before dispatching the Pages deploy. A credential, source or validation failure leaves the prior calendar in place. After the first successful scheduled run, verify that the public `data/release-calendar.json` timestamp matches the committed one. The public freshness guard remains at 72 hours.
+
+Review the studio listings against the public game repositories and demos before updating `data/games-manifest.json` and its date. Run `node scripts/render-home.mjs` after editing the manifest or home markup. The checked-in HTML includes the first card and its priority preload for the branch-source deployment. After 30 days the home page links to the last published lineup, which remains available on Games with its date. Reviews and previews are shown on the home and news pages only when there is coverage from the past 14 days.
+
+## Optional analytics
+
+The owner can provision `gametrackdaily.goatcounter.com` and set the GitHub Actions repository variable `GAMETRACKDAILY_GOATCOUNTER` to `1`. The Actions build includes the collector only with that value and adds its host to `connect-src`. The legacy branch-source files always have analytics off. Confirm which Pages deployment serves the live site before activation, and obtain the owner's approval for any Pages-source change. To disable analytics, clear the variable and redeploy. Verify the public Privacy page and confirm one normal browser visit in the owner's dashboard after enabling it.
+
 ## GitHub Pages security
 
 GitHub Pages serves the existing project URL and supplies HSTS. It does not support repository-defined response headers: _headers files would have no effect. Each page therefore uses a CSP meta policy and strict-origin-when-cross-origin referrer metadata. CSP allows only local scripts, local data requests, required Google Fonts, HTTPS images and existing inline styles; objects and forms are disabled. GitHub Pages cannot enforce frame-ancestors, X-Frame-Options or X-Content-Type-Options from repository code. Those remain host limitations for owner acceptance, not claimed response headers. No host, DNS or account change is included. This static site has no form receiver, payment handler or API endpoint.
