@@ -1,11 +1,236 @@
 {
-  "generated": "2026-12-20T10:00:00.000Z",
+  "generated": "2026-12-21T13:00:00.000Z",
   "feeds": [
     {
       "id": "gaming",
       "title": "Gaming News",
-      "generatedAt": "2026-12-20T10:00:00.000Z",
+      "generatedAt": "2026-12-21T13:00:00.000Z",
       "items": [
+        {
+          "title": "What have you bought in the Steam Winter Sale? (And why?)",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/what-have-you-bought-in-the-steam-winter-sale-and-why",
+          "summary": "Valve are once again running their Steam Winter Sale, which means many great games across the store have received chunky discounts. While I normally try to resist a big sale because I can end up buying quite a few games I don't actually want, I've bought several this year and I don't feel bad about it. I think it's because I'm trying to have a clear reason for buying a game beyond vague interest coupled with a deep discount. And I wanted to hear if you've been doing the same. Admittedly, I've been less caught by Steam sales since their heyday about ten years ago. The sales seem like less of an",
+          "publishedAt": "2026-12-21T13:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "New 3D printer remote controlled to produce Christmas tat, Santa’s elves sought for questioning",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/security/new-3d-printer-remote-controlled-to-produce-christmas-tat-santas-elves-sought-for-questioning/",
+          "summary": "That's one way to celebrate.",
+          "publishedAt": "2026-12-21T12:27:40.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Zero Parades is this year's best videogame bazaar",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/zero-parades-is-this-years-best-videogame-bazaar",
+          "summary": "I once played a spy RPG. It was brilliant, erratic, cursed. An anti-personnel mine in videogame form. Its enemies, that whole sick crew , called it a cynical counterfeit and an insult to the memory of Disco Elysium . Certainly, it has baggage to spare , and creative debts that are obvious from the opening cinematic. But somewhere along the road of treachery and Balkanisation , the project became something distinctive, something special. It became... Zero Parades: For Dead Spies. Read more",
+          "publishedAt": "2026-12-21T12:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Lance Henriksen, actor in Aliens, The Terminator and Mass Effect, has died",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/movies-tv/lance-henriksen-actor-in-aliens-the-terminator-and-mass-effect-has-died/",
+          "summary": "Henriksen was 86.",
+          "publishedAt": "2026-12-21T11:52:37.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "TIL: My Christmas tree may have been vulnerable to cyberattack, as security flaw affecting 37 million Govee smart devices exposed",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/lighting/til-my-christmas-tree-may-have-been-vulnerable-to-cyberattack-as-security-flaw-affecting-37-million-govee-smart-devices-exposed/",
+          "summary": "You'd better watch out, you'd better not cry...",
+          "publishedAt": "2026-12-21T11:30:39.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Lance Henriksen, Star Of Aliens And Voice Of Mass Effect&#8217;s Admiral Hackett, Dies At 86",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/lance-henriksen-star-of-aliens-and-voice-of-mass-effects-admiral-hackett-dies-at-86/",
+          "summary": "Actor Lance Henriksen, the face and voice behind several iconic pop culture characters, has died at age 86. News of Henriksen's passing was shared through his official Facebook page . \"Family and friends will remember his generous spirit, his impish and often irreverent sense of humor, and his fearless heart. He was--and will remain--larger than life,\" a statement on his page read. With hundreds of acting credits to his name, Henriksen appeared in films, TV shows, and video games throughout his long career. Well-known for his gravelly voice and intense performances, the actor shot to fame in t",
+          "publishedAt": "2026-12-21T10:36:38.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Strategy game Terror: Endless Night asks the age-old maritime question: when is it okay to start eating your crew?",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/strategy-game-terror-endless-night-asks-the-age-old-maritime-question-when-is-it-okay-to-start-eating-your-crew",
+          "summary": "Spare a thought for the first sailor to suggest cannibalism when aboard a ship lost at sea. Can you imagine how difficult it is to pick the right moment to say to your friends, 'Look lads, we're all hungry. Perhaps, for the benefit of everyone, we consider eating Gerry.' Pick the moment right and you'll be met with choruses of agreement. You might even have people come up to you later to privately commend you on being brave enough to say it. Not Gerry, of course. He'll be seething. Judge it wrong, though, and suddenly you're forever the guy who wanted to eat their mates because they got a litt",
+          "publishedAt": "2026-12-21T10:31:50.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Turns out 'StarCraft with words' is so good I've played it for 109 hours in one month",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/towers-of-babble-impressions-2026/",
+          "summary": "Crushing hordes of enemies with damaging diction like CUDDLES (11 pts) and REPUBLICANIZING (32 pts).",
+          "publishedAt": "2026-12-21T10:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
+          "summary": "Alundra and Team Buddies both have Steam pages, but no official announcement.",
+          "publishedAt": "2026-12-21T01:05:14.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Hellraiser: Revival Features The Most Interesting LBGT Representation Of 2026",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/hellraiser-revival-features-the-most-interesting-lbgt-representation-of-2026/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Earlier this year, Saber Interactive and Boss Team Games released Hellraiser: Revival, a video game adaptation of the beloved horror series about the pleasures of pain and leather-clad villains from the depths of hell. In addition to being a fantastic addition to the survival horror genre, the game served as a great return to form for a horror franchise that had seemed to lose its way over the years due to a plethora of bad direct-to-video sequels and the loss",
+          "publishedAt": "2026-12-20T23:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
+          "summary": "The Path's a little more crowded than it was before.",
+          "publishedAt": "2026-12-20T22:13:44.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/",
+          "summary": "\"It's a great example of the saying, 'a rising tide lifts all boats.'\"",
+          "publishedAt": "2026-12-20T21:27:12.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
+          "summary": "Grand Theft Articuno.",
+          "publishedAt": "2026-12-20T20:41:10.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
+          "summary": "What could it mean?",
+          "publishedAt": "2026-12-20T19:59:36.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "What's your top videogame track of 2026?",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
+          "summary": "Looking back on the year.",
+          "publishedAt": "2026-12-20T18:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/",
+          "summary": "The artist and games designer talks us through the games on her PC.",
+          "publishedAt": "2026-12-20T18:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
+          "summary": "Ocean House Hotel, is that you?",
+          "publishedAt": "2026-12-20T18:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Witcher review (2007)",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
+          "summary": "Something slightly tedious this way comes",
+          "publishedAt": "2026-12-20T18:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/",
+          "summary": "Set sail on Pharloom's underseas.",
+          "publishedAt": "2026-12-20T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Dang, League of Legends players sure do love ARAM Mayhem",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/",
+          "summary": "Sometimes I forget just how many people play this game.",
+          "publishedAt": "2026-12-20T15:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/",
+          "summary": "Why make one Renegade successor when you can make two?",
+          "publishedAt": "2026-12-20T14:19:48.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
+          "summary": "DaniDev is vedinad.",
+          "publishedAt": "2026-12-20T12:41:58.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Hitman influences helped, but 007 First Light was a spy story all of Bond's own",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-hitman-influences-helped-but-007-first-light-was-a-spy-story-all-of-bonds-own",
+          "summary": "A mere five doors remain, which makes it all the more surprising when one of them is booted open by a rakish young man with the finest of custom-strapped Omega&trade; timepieces. He drizzles some honeyed words about being a plainclothes Advent Calendar surveyor and although he absolutely, definitely should not be back here, you believe him. An Advent Calendar surveyor, he said? Oh, okay. It's 007 First Light ! Read more",
+          "publishedAt": "2026-12-20T12:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
+          "summary": "Stratagem bouncing and hellpod steering will be fixed in February next year.",
+          "publishedAt": "2026-12-20T11:09:28.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Control Resonant Raises The Bar On Open Worlds Going Underground",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/control-resonant-raises-the-bar-on-open-worlds-going-underground/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Spoilers for Control Resonant, Elden Ring, The Legend of Zelda: Tears of the Kingdom , and The Elder Scrolls V: Skyrim, of all things. There was one time that Elden Ring truly blew my mind. I was cruising around in the woods, fighting random soldiers and avoiding giant rune bears, when I happened across an elevator in the middle of the forest. It seemed to just appear there, reasonless, like that creepypasta story about the stairs to nowhere in American nation",
+          "publishedAt": "2026-12-20T11:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "The Sunday Papers",
           "source": "Rock Paper Shotgun",
@@ -50,238 +275,13 @@
           "publishedAt": "2026-12-19T22:41:42.000Z",
           "tag": "News",
           "_example": false
-        },
-        {
-          "title": "The Witcher 4's game director is still grieving the death of BioWare: 'It's a big loss to me and to the industry'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/",
-          "summary": "CD Projekt and BioWare have a lot of shared history.",
-          "publishedAt": "2026-12-19T22:41:17.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Pokemon&#8217;s Promise Of Lifelong Companions Faces A New Test",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/pokemons-promise-of-lifelong-companions-faces-a-new-test/",
-          "summary": "Josh Vasquez left a GameStop midnight launch in Pacifica, California on November 18, 2016, with a new Pokemon game in hand and one very specific pocket monster on his mind. After nearly two decades of playing the series, he knew exactly which starter he wanted waiting for him when he got home: Popplio. \"As time went on and I learned more lore about Popplio, I identified with him more,\" Josh said. The sea lion's inspiration also reminded him of his California home. \"He longs to perform and to make people happy with his talents. I was a singer and in bands growing up. I love being on stage, so I",
-          "publishedAt": "2026-12-19T22:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Your life is literally your money in Coinflict, a competitive Pokemon influenced roguelite RPG about betting it all on the contents of your wallet",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/your-life-is-literally-your-money-in-coinflict-a-competitive-pokemon-influenced-roguelite-rpg-about-betting-it-all-on-the-contents-of-your-wallet",
-          "summary": "Money, unfortunately, is life. Without it, you can't have a life, but with it, it controls your life! You already hate capitalism though I'm sure, so I don't need to explain this to you. In Coinflict, by contrast, however, money is quite literally your life, as in this roguelite RPG, every coin you have represents your health, and if you want to make any progress, you gotta spend that moola. Read more",
-          "publishedAt": "2026-12-19T21:33:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
-          "summary": "\"Being beautiful should be the least interesting thing about this new species.\"",
-          "publishedAt": "2026-12-19T20:09:16.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
-          "summary": "Like a Thanksgiving meal, the sides are the best part.",
-          "publishedAt": "2026-12-19T18:43:29.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/how-one-of-the-worlds-first-internet-gaming-services-came-to-own-one-of-japans-most-famous-developers/",
-          "summary": "A tale of two Dwangos.",
-          "publishedAt": "2026-12-19T18:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Metal Gear Solid 1 gets 60fps rendering as heroic fans hit a new mod milestone",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/metal-gear-solid-1-gets-60fps-rendering-as-heroic-fans-hit-a-new-mod-milestone/",
-          "summary": "60 Famas Per Second.",
-          "publishedAt": "2026-12-19T18:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The best game I played all year was a puzzling horror fever dream full of clowns, musicals, and legally-distinct Animal Crossing characters",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/horror/the-best-game-i-played-all-year-was-a-puzzling-horror-fever-dream-full-of-clowns-musicals-and-legally-distinct-animal-crossing-characters/",
-          "summary": "Get clapped, Clocky.",
-          "publishedAt": "2026-12-19T18:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Raft's first expansion The Deep looks like a thalassophobic nightmare and perfect for those with a penchant for sunken cities",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/rafts-first-expansion-the-deep-looks-like-a-thalassophobic-nightmare-and-perfect-for-those-with-a-penchant-for-sunken-cities",
-          "summary": "As a child myself and a friend were treated to a trip to Legoland by my parents. I got my drivers licence, I waited as my friend and dad went on a rollercoaster (I chickened out), and I went&hellip; on a log flume. As all log flumes start, it was a peaceful experience that slowly brought us towards the big drop. By the time I got there, it was too late. Everything went white. I had died. Read more",
-          "publishedAt": "2026-12-19T17:55:10.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Of course The Blood of Dawnwalker won Best RPG at The Game Awards—it's the conventional pick",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/of-course-the-blood-of-dawnwalker-won-best-rpg-at-the-game-awards-its-the-conventional-pick/",
-          "summary": "Indie RPGs have to work so much harder to get a nod, and this year some all-timers got snubbed.",
-          "publishedAt": "2026-12-19T17:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Valve say no to devs wanting to set up their own Steam Next Fest style events citing their ongoing backlog problem they won't say is probably due to AI still",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/valve-say-no-to-devs-wanting-to-set-up-their-own-steam-next-fest-style-events-citing-their-ongoing-backlog-problem-they-wont-say-is-probably-due-to-ai-still",
-          "summary": "Last month, Valve shared that they were cancelling the upcoming February edition of their now fairly regular Steam Next Fest. At one point in time the event was quite a useful way of getting demos in front of more eyeballs, but in recent years (as in the years where genAI has become an increasingly difficult to ignore problem) the event has been flooded with submission, drastically reducing visibility. Valve cited the reason for the cancellation being the large backlog of submissions they're having to deal with, and now as a result of this ongoing issue, they've shared how they're changing thi",
-          "publishedAt": "2026-12-19T16:52:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The 12 Best Family-Friendly Video Games Of 2026 To Play With Your Kids Or Siblings",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/best-family-friendly-video-games/",
-          "summary": "The holidays are upon us, and for many, it's time to dust off your spare controllers and fire up some games with your non-gamer siblings, cousins, and other family members at the next gathering. Or maybe you're like me and my family, a group composed of enthusiastic gamers all the way down the family tree. Maybe you even have a gamer on your shopping list and don't know what to get them without upsetting their parents--no, Grand Theft Auto 6 probably isn't the right choice for your niece or nephew, though you could try one of the many kid-friendly games like GTA instead. In all these cases, fi",
-          "publishedAt": "2026-12-19T16:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "My Christmas list of dream MMOs that'll probably never happen",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/mmo/my-christmas-list-of-dream-mmos-thatll-probably-never-happen/",
-          "summary": "On the first day of Christmas, my true love game to me.",
-          "publishedAt": "2026-12-19T16:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Top 10 New Board Games Of 2026",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/top-10-new-board-games-of-2026/",
-          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. People can’t just stop themselves when it comes to enjoying delightful, colorful cardboard, and 2026 saw the release of some amazing new board games. These included games that can be enjoyed by folks who haven’t played a game in decades and those who have weekly game nights. They cater to those who prefer to play at their local brewery or coffee house and those who have invested in a large board-game table.&nbsp; Similarly to last year’s list, despite some ama",
-          "publishedAt": "2026-12-19T14:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Doom's game director thinks there's still potential in the series' current design philosophy: 'There's definitely another one in there for sure, probably two or six'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/dooms-game-director-thinks-theres-still-potential-in-the-series-current-design-philosophy-theres-definitely-another-one-in-there-for-sure-probably-two-or-six/",
-          "summary": "\"We have something in mind in particular.\"",
-          "publishedAt": "2026-12-19T13:52:23.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Four years since it left early access, popular survival sim Raft is getting its first expansion",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/",
-          "summary": "Redbeet Interactive invites players to explore The Deep early next year.",
-          "publishedAt": "2026-12-19T12:16:41.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Marathon's bold design and lore outshines even Bungie's legendary gunplay",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/marathons-bold-design-and-lore-outshines-even-bungies-legendary-gunplay",
-          "summary": "Today's door isn't a door. It's a cocoon, and you're on the inside. Synthsilk threads strain against you as you push through the skin of your prison. You tear and part the threads, and eventually you are free! Your synthetic wings unfurl in triumph. You turn around, and behold the bold lettering printed across the outside of the cocoon skin. Sekiguchi Genetics. It's Marathon ! Read more",
-          "publishedAt": "2026-12-19T12:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "New Halo Movie And Warcraft TV Series Announced By Skydance",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/",
-          "summary": "Skydance and Xbox announced a deal on Friday to expand their existing partnership with a new Halo movie and a Warcraft TV series. Skydance was already working with Xbox on the Call of Duty movie , and Skydance also now owns the A Minecraft Movie series by way of its acquisition of Warner Bros. Discovery. The expansion of the Xbox deal comes not long after Skydance, led by CEO David Ellison, made headline-grabbing news for its new deals with Leonardo DiCaprio's Appian Way and Avatar director James Cameron. Almost nothing is known about the new Halo movie, but the Skydance press release states t",
-          "publishedAt": "2026-12-19T11:28:15.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
-          "summary": "Toss your friends in Vampire Party.",
-          "publishedAt": "2026-12-19T11:00:27.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "What are we all playing this weekend?",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-413",
-          "summary": "Things are winding down for the holiday break here in the Treehouse. Most of the team finished for the holidays yesterday, packing up their suitcases with gaming-related knick knacks and heading out into the cold winter winds to spend time with their \"loved ones\". Those of us that are left will keep the fires stoked until Christmas Eve and then we're closing the shutters until January 4th. There will still be scheduled articles going out over the holidays. Everyone's been hard at work putting together their selection boxes, picking their most anticipated games for new year year, and the RPS 10",
-          "publishedAt": "2026-12-19T08:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Dean Hall has a new submarine management game out, and a new games store to launch it on",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
-          "summary": "Torpedia enters early access after almost nine years of development, on a games platform that's only a couple of months old.",
-          "publishedAt": "2026-12-19T00:11:02.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to be cancelled in the first place",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
-          "summary": "Rules for third-party events on Steam are being changed to make things better for organizers, and to avoid the problem that brought down the Next Fest planned for February.",
-          "publishedAt": "2026-12-18T22:18:01.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Ace Combat 8: Wings of Theve launches a free demo on Steam",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/sim/ace-combat-8-wings-of-theve-launches-a-free-demo-on-steam/",
-          "summary": "Fly before you buy.",
-          "publishedAt": "2026-12-18T20:04:21.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Spligate Dev Teases New Games After Last Projects Failed, And They Won&#8217;t Be Live-Service",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/spligate-dev-teases-new-games-after-last-projects-failed-and-they-wont-be-live-service/",
-          "summary": "Developer 1047 Games has teased what it's making next, and it's not going to be anything like the studio's past games, it appears. In a statement , the studio said it is currently prototyping multiple games in different genres, and they are \"much smaller than anything\" the studio has made before. None of them are competitive live-service shooters like 1047's best-known game, Splitgate. The new projects will be \"indie games\" that will likely sell for under $10 and can be purchased once and owned forever, 1047 says. \"They’re all peer-to-peer, with no live-service roadmap, and none of them depend",
-          "publishedAt": "2026-12-18T19:07:55.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/platforms/we-messed-something-up-epic-says-as-it-removes-palworld-from-its-store-just-3-days-after-launch-and-cancels-a-planned-fortnite-crossover/",
-          "summary": "Epic hasn't said what kind of issue, whether technical or administrative, has created the problem.",
-          "publishedAt": "2026-12-18T18:10:17.000Z",
-          "tag": "News",
-          "_example": false
         }
       ]
     },
     {
       "id": "review",
       "title": "Reviews",
-      "generatedAt": "2026-12-20T10:00:00.000Z",
+      "generatedAt": "2026-12-21T13:00:00.000Z",
       "items": [
         {
           "title": "Tanuki: Pon’s Summer review – an adorable raccoon mends the world, one parcel at a time",
@@ -351,13 +351,13 @@
     {
       "id": "preview",
       "title": "Previews",
-      "generatedAt": "2026-12-20T10:00:00.000Z",
+      "generatedAt": "2026-12-21T13:00:00.000Z",
       "items": []
     },
     {
       "id": "dev",
       "title": "Game Dev",
-      "generatedAt": "2026-12-20T10:00:00.000Z",
+      "generatedAt": "2026-12-21T13:00:00.000Z",
       "items": [
         {
           "title": "007 First Light sequel announced in conjunction with Amazon MGM",
