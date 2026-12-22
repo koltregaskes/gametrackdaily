@@ -365,12 +365,22 @@
     }));
   }
 
-  async function loadData() {
+  async function loadData(page) {
+    // Fetch only the manifests each page renders; the release calendar is
+    // ~220KB and most pages never read it.
+    const wants = page === undefined ? {
+      games: true, releases: true, news: true, literacy: true,
+    } : {
+      games: page === "home" || page === "games",
+      releases: page === "home" || page === "releases" || page === "calendar" || page === "events",
+      news: page === "home" || page === "news" || page === "rail" || page === "reviews",
+      literacy: page === "reviews",
+    };
     const [gamesManifest, releaseCalendar, gamesNews, reviewsManifest] = await Promise.all([
-      readJson("data/games-manifest.json", { games: [] }),
-      readJson("data/release-calendar.json", { releases: [], undated: [], events: [] }),
-      readJson("data/games-news.json", { feeds: [] }),
-      readJson("data/reviews-manifest.json", { sections: fallbackLiteracy }),
+      wants.games ? readJson("data/games-manifest.json", { games: [] }) : { games: [] },
+      wants.releases ? readJson("data/release-calendar.json", { releases: [], undated: [], events: [] }) : { releases: [], undated: [], events: [] },
+      wants.news ? readJson("data/games-news.json", { feeds: [] }) : { feeds: [] },
+      wants.literacy ? readJson("data/reviews-manifest.json", { sections: fallbackLiteracy }) : { sections: fallbackLiteracy },
     ]);
 
     const datedFutureReleases = (releaseCalendar.releases || [])
@@ -1432,7 +1442,7 @@
     const page = document.body.dataset.page || "home";
     const frame = $("#site-frame");
     if (frame && !frame.firstElementChild) frame.innerHTML = `<div class="shell" style="padding:40px 0"><span class="eyebrow">Loading GameTrackDaily arcade desk...</span></div>`;
-    const data = await loadData();
+    const data = await loadData(page);
     state.data = data;
     render(page, data);
   });
