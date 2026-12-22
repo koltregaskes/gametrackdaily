@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       gate_probe:
-        description: Rehearsal only (ignored on main). "broken" empties the built home page.
+        description: Rehearsal that never publishes. "broken" empties the built home page.
         type: choice
         options: [none, broken]
         default: none
@@ -24,9 +24,9 @@ permissions:
 env:
   FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 
-# Rehearsals on other branches get their own group so they never cancel a deploy.
+# Rehearsals get their own group, on main too, so they never cancel a deploy.
 concurrency:
-  group: ${{ github.ref == 'refs/heads/main' && 'pages' || format('pages-rehearsal-{0}', github.ref) }}
+  group: ${{ github.ref == 'refs/heads/main' && inputs.gate_probe != 'broken' && 'pages' || format('pages-rehearsal-{0}-{1}', github.ref, inputs.gate_probe) }}
   cancel-in-progress: true
 
 jobs:
@@ -55,7 +55,7 @@ jobs:
         uses: actions/configure-pages@v5
 
       - name: Break the artifact for a rehearsal
-        if: github.ref != 'refs/heads/main' && inputs.gate_probe == 'broken'
+        if: inputs.gate_probe == 'broken'
         run: ': > dist/index.html'
 
       - name: Record that the release gate was skipped
@@ -67,7 +67,7 @@ jobs:
         uses: actions/checkout@v6
         with:
           repository: koltregaskes/ai-resource-hub
-          ref: be5612f112a750d0fc8c18b1e3088764fd2e6b1b
+          ref: 1f7d4d007fcfe95c028ded1369126719a62a2664
           path: .release-gate
           sparse-checkout: shared/website-tools/release-gate
           persist-credentials: false
@@ -99,7 +99,7 @@ jobs:
           path: dist
 
   deploy:
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && inputs.gate_probe != 'broken'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -113,7 +113,7 @@ jobs:
   # Other branches never publish. This stands in for deploy and proves the
   # artifact that passed the gate is complete and servable.
   rehearse:
-    if: github.ref != 'refs/heads/main'
+    if: github.ref != 'refs/heads/main' || inputs.gate_probe == 'broken'
     needs: build
     runs-on: ubuntu-latest
     steps:
