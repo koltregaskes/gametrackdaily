@@ -1,278 +1,278 @@
 {
-  "generated": "2026-12-21T13:00:00.000Z",
+  "generated": "2026-12-22T12:00:20.000Z",
   "feeds": [
     {
       "id": "gaming",
       "title": "Gaming News",
-      "generatedAt": "2026-12-21T13:00:00.000Z",
+      "generatedAt": "2026-12-22T12:00:20.000Z",
       "items": [
         {
-          "title": "What have you bought in the Steam Winter Sale? (And why?)",
+          "title": "Resident Evil Requiem unleashes the spookiest stalker I faced this year, and she's proof Capcom's still got it",
           "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/what-have-you-bought-in-the-steam-winter-sale-and-why",
-          "summary": "Valve are once again running their Steam Winter Sale, which means many great games across the store have received chunky discounts. While I normally try to resist a big sale because I can end up buying quite a few games I don't actually want, I've bought several this year and I don't feel bad about it. I think it's because I'm trying to have a clear reason for buying a game beyond vague interest coupled with a deep discount. And I wanted to hear if you've been doing the same. Admittedly, I've been less caught by Steam sales since their heyday about ten years ago. The sales seem like less of an",
-          "publishedAt": "2026-12-21T13:00:00.000Z",
+          "url": "https://www.rockpapershotgun.com/resident-evil-requiem-unleashes-the-spookiest-stalker-i-faced-this-year-and-shes-proof-capcoms-still-got-it",
+          "summary": "A door, huh? Time to shut you up. Calendars? Guess today ain&rsquo;t your day. Ranking PC games? Sorry, but playtime&rsquo;s over. That's right: it's the one-liner factory, slash terrified whimpering inducer, that is Resident Evil Requiem ! Read more",
+          "publishedAt": "2026-12-22T12:00:20.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "New 3D printer remote controlled to produce Christmas tat, Santa’s elves sought for questioning",
+          "title": "Steam fan turns actual valve into gift card for their brother's Christmas present: 'it quickly escalated'",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/security/new-3d-printer-remote-controlled-to-produce-christmas-tat-santas-elves-sought-for-questioning/",
-          "summary": "That's one way to celebrate.",
-          "publishedAt": "2026-12-21T12:27:40.000Z",
+          "url": "https://www.pcgamer.com/hardware/steam-fan-turns-actual-valve-into-gift-card-for-their-brothers-christmas-present-it-quickly-escalated/",
+          "summary": "My friends are lucky to get a bow on their presents.",
+          "publishedAt": "2026-12-22T11:47:35.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Zero Parades is this year's best videogame bazaar",
+          "title": "World of Warcraft: Forever's rapid-fire balance changes 'will not be the norm' going forward, say devs",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forevers-rapid-fire-balance-changes-will-not-be-the-norm-going-forward-say-devs/",
+          "summary": "The patches keep comin' and they don't stop comin'.",
+          "publishedAt": "2026-12-22T11:43:27.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Doom developer confirms that it looked into making a Perfect Dark reboot: 'There was some exploration happening'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening/",
+          "summary": "\"We do that kind of stuff all the time.\"",
+          "publishedAt": "2026-12-22T11:37:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Organisers of Parallels indie game event apologise to Unpacking developer after investigation found Zionism allegations were \"baseless\"",
           "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/zero-parades-is-this-years-best-videogame-bazaar",
-          "summary": "I once played a spy RPG. It was brilliant, erratic, cursed. An anti-personnel mine in videogame form. Its enemies, that whole sick crew , called it a cynical counterfeit and an insult to the memory of Disco Elysium . Certainly, it has baggage to spare , and creative debts that are obvious from the opening cinematic. But somewhere along the road of treachery and Balkanisation , the project became something distinctive, something special. It became... Zero Parades: For Dead Spies. Read more",
-          "publishedAt": "2026-12-21T12:00:00.000Z",
+          "url": "https://www.rockpapershotgun.com/organisers-of-parallels-indie-game-event-apologise-to-unpacking-developer-after-investigation-found-zionism-allegations-were-baseless",
+          "summary": "The Freeplay board, organisers of the Australian gaming conference Parallels 2026, have issued an unequivocal apology to Unpacking developer Wren Brier. In October it emerged the group had revoked Brier's sponsorship of the event following an accusation of \"Zionism\". After an investigation into the claim, the board acknowledges that they \"unjustly removed Wren Brier from our list of donors\" and that the allegations were \"completely baseless\". Read more",
+          "publishedAt": "2026-12-22T11:30:00.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Lance Henriksen, actor in Aliens, The Terminator and Mass Effect, has died",
+          "title": "Alundra devs Matrix Corporation warn of \"firm action\" against the RPG's dodgy-looking Steam remaster, while confirming they weren't involved",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/alundra-devs-matrix-corporation-warn-of-firm-action-against-the-rpgs-dodgy-looking-steam-remaster-while-confirming-they-werent-involved",
+          "summary": "You know the saying: if it quacks like a duck, then it's probably a sloppily cobbled-together recompilation that's been poorly disguised as an authorised remaster. Matrix Corporation, the original developers of classic PS1 RPG Alundra, have confirmed that they had nothing to do with a supposedly updated version that recently appeared on Steam . According to a machine translation of this statement , the Japanese company are now investigating the now-confirmed unauthorised port, in tandem with OG publishers Sony. Read more",
+          "publishedAt": "2026-12-22T10:35:20.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Half-Life 3 subreddit has gone feral",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/movies-tv/lance-henriksen-actor-in-aliens-the-terminator-and-mass-effect-has-died/",
-          "summary": "Henriksen was 86.",
-          "publishedAt": "2026-12-21T11:52:37.000Z",
+          "url": "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/",
+          "summary": "After The Game Awards once again failed to deliver Half-Life news, r/HalfLife3 is speaking in tongues.",
+          "publishedAt": "2026-12-21T23:55:03.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "TIL: My Christmas tree may have been vulnerable to cyberattack, as security flaw affecting 37 million Govee smart devices exposed",
+          "title": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/lighting/til-my-christmas-tree-may-have-been-vulnerable-to-cyberattack-as-security-flaw-affecting-37-million-govee-smart-devices-exposed/",
-          "summary": "You'd better watch out, you'd better not cry...",
-          "publishedAt": "2026-12-21T11:30:39.000Z",
+          "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
+          "summary": "Josh Deane said earlier this month that the frustration of Destiny fans was \"justified,\" but he's ending the year on a more positive note.",
+          "publishedAt": "2026-12-21T22:16:23.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Lance Henriksen, Star Of Aliens And Voice Of Mass Effect&#8217;s Admiral Hackett, Dies At 86",
+          "title": "GTA 6 Has The Best Wheelchair Action Sequence Since Wolfenstein 2",
           "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/lance-henriksen-star-of-aliens-and-voice-of-mass-effects-admiral-hackett-dies-at-86/",
-          "summary": "Actor Lance Henriksen, the face and voice behind several iconic pop culture characters, has died at age 86. News of Henriksen's passing was shared through his official Facebook page . \"Family and friends will remember his generous spirit, his impish and often irreverent sense of humor, and his fearless heart. He was--and will remain--larger than life,\" a statement on his page read. With hundreds of acting credits to his name, Henriksen appeared in films, TV shows, and video games throughout his long career. Well-known for his gravelly voice and intense performances, the actor shot to fame in t",
-          "publishedAt": "2026-12-21T10:36:38.000Z",
+          "url": "https://www.gamespot.com/articles/gta-6-has-the-best-wheelchair-action-sequence-since-wolfenstein-2/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Released nearly a decade apart, Grand Theft Auto 6 and Wolfenstein 2: The New Colossus are both violent and provocative games, but their similarities mostly end at that base-level comparison. One way in which they unexpectedly overlap is how they handle a pivotal action scene near the beginning of their stories, and they both center around a particular mobility aid. GTA 6 Chapter 1 spoilers ahead. The final mission in GTA 6’s Chapter 1, titled “Discharge Time,",
+          "publishedAt": "2026-12-21T22:00:00.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Strategy game Terror: Endless Night asks the age-old maritime question: when is it okay to start eating your crew?",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/strategy-game-terror-endless-night-asks-the-age-old-maritime-question-when-is-it-okay-to-start-eating-your-crew",
-          "summary": "Spare a thought for the first sailor to suggest cannibalism when aboard a ship lost at sea. Can you imagine how difficult it is to pick the right moment to say to your friends, 'Look lads, we're all hungry. Perhaps, for the benefit of everyone, we consider eating Gerry.' Pick the moment right and you'll be met with choruses of agreement. You might even have people come up to you later to privately commend you on being brave enough to say it. Not Gerry, of course. He'll be seething. Judge it wrong, though, and suddenly you're forever the guy who wanted to eat their mates because they got a litt",
-          "publishedAt": "2026-12-21T10:31:50.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Turns out 'StarCraft with words' is so good I've played it for 109 hours in one month",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/towers-of-babble-impressions-2026/",
-          "summary": "Crushing hordes of enemies with damaging diction like CUDDLES (11 pts) and REPUBLICANIZING (32 pts).",
-          "publishedAt": "2026-12-21T10:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
-          "summary": "Alundra and Team Buddies both have Steam pages, but no official announcement.",
-          "publishedAt": "2026-12-21T01:05:14.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Hellraiser: Revival Features The Most Interesting LBGT Representation Of 2026",
+          "title": "GTA 6 Players May Have Discovered Leonida’s Own Version Of Atlantis",
           "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/hellraiser-revival-features-the-most-interesting-lbgt-representation-of-2026/",
-          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Earlier this year, Saber Interactive and Boss Team Games released Hellraiser: Revival, a video game adaptation of the beloved horror series about the pleasures of pain and leather-clad villains from the depths of hell. In addition to being a fantastic addition to the survival horror genre, the game served as a great return to form for a horror franchise that had seemed to lose its way over the years due to a plethora of bad direct-to-video sequels and the loss",
-          "publishedAt": "2026-12-20T23:00:00.000Z",
+          "url": "https://www.gamespot.com/articles/gta-6-atlantis-underwater-ruins/",
+          "summary": "There are secrets within secrets and mysteries that lead to new mysteries in Grand Theft Auto 6 . One recent discovery involves underwater ruins off the coast of Leonida, with long-forgotten structures that may once have been part of a city or town. Indeed, players have even dubbed this location GTA 6's very own Atlantis. In This Article GTA 6 Atlantis underwater ruins location Rhythm of the Night clues and the significance of the ruins What can you find in the underwater ruins? GTA 6 Atlantis underwater ruins location The underwater ruins can be found due west of the Grassrivers and northeast",
+          "publishedAt": "2026-12-21T21:47:40.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are coping with'",
+          "title": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
-          "summary": "The Path's a little more crowded than it was before.",
-          "publishedAt": "2026-12-20T22:13:44.000Z",
+          "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/",
+          "summary": "The judge on the case dismissed the complaint entirely, although he gave the plaintiffs 45 days to amend and refile.",
+          "publishedAt": "2026-12-21T20:37:14.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Hooded Horse execs say any success for a niche genre helps everyone: 'We don't really see other companies as rivals'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/strategy/hooded-horse-execs-say-any-success-for-a-niche-genre-helps-everyone-we-dont-really-see-other-companies-as-rivals/",
-          "summary": "\"It's a great example of the saying, 'a rising tide lifts all boats.'\"",
-          "publishedAt": "2026-12-20T21:27:12.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The Pearl Abyss game that looks like a creature collecting GTA re-emerges after 5 years to confirm a 2028 release window",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/adventure/the-pearl-abyss-game-that-looks-like-a-creature-collecting-gta-re-emerges-after-5-years-to-confirm-a-2028-release-window/",
-          "summary": "Grand Theft Articuno.",
-          "publishedAt": "2026-12-20T20:41:10.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The Witcher 4's director says there are clues about the new Lynx School in its latest trailer you'd have to watch '20 times' to even notice",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/",
-          "summary": "What could it mean?",
-          "publishedAt": "2026-12-20T19:59:36.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "What's your top videogame track of 2026?",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/whats-your-top-videogame-track-of-2026/",
-          "summary": "Looking back on the year.",
-          "publishedAt": "2026-12-20T18:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Witch Beam's Wren Brier discusses the design behind Unpacking's heartbreaking boyfriend level: 'He wasn't meant to be this much of a jerk, but game design necessitated it'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/witch-beams-wren-brier-discusses-the-design-behind-unpackings-heartbreaking-boyfriend-level-he-wasnt-meant-to-be-this-much-of-a-jerk-but-game-design-necessitated-it/",
-          "summary": "The artist and games designer talks us through the games on her PC.",
-          "publishedAt": "2026-12-20T18:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Nighthawks is a vampire RPG that understands the value of one properly haunting quest that stays with you",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/nighthawks-is-a-vampire-rpg-that-understands-the-value-of-one-properly-haunting-quest-that-stays-with-you/",
-          "summary": "Ocean House Hotel, is that you?",
-          "publishedAt": "2026-12-20T18:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The Witcher review (2007)",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-review-2007/",
-          "summary": "Something slightly tedious this way comes",
-          "publishedAt": "2026-12-20T18:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Silksong’s Sea of Sorrow isn’t just the best DLC Team Cherry's made—it’s the easiest",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/silksongs-sea-of-sorrow-isnt-just-the-best-dlc-team-cherrys-made-its-the-easiest/",
-          "summary": "Set sail on Pharloom's underseas.",
-          "publishedAt": "2026-12-20T16:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Dang, League of Legends players sure do love ARAM Mayhem",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/",
-          "summary": "Sometimes I forget just how many people play this game.",
-          "publishedAt": "2026-12-20T15:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The creators of Command & Conquer: Renegade X just released a free follow up inspired by Tiberian Sun, and it looks spectacularly ambitious",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/the-creators-of-command-and-conquer-renegade-x-just-released-a-free-follow-up-inspired-by-tiberian-sun-and-it-looks-spectacularly-ambitious/",
-          "summary": "Why make one Renegade successor when you can make two?",
-          "publishedAt": "2026-12-20T14:19:48.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Megabonk's secretive creator revealed to be YouTuber DaniDev, who made the action roguelike to prove that his games aren't popular because he is",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/",
-          "summary": "DaniDev is vedinad.",
-          "publishedAt": "2026-12-20T12:41:58.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The Hitman influences helped, but 007 First Light was a spy story all of Bond's own",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-hitman-influences-helped-but-007-first-light-was-a-spy-story-all-of-bonds-own",
-          "summary": "A mere five doors remain, which makes it all the more surprising when one of them is booted open by a rakish young man with the finest of custom-strapped Omega&trade; timepieces. He drizzles some honeyed words about being a plainclothes Advent Calendar surveyor and although he absolutely, definitely should not be back here, you believe him. An Advent Calendar surveyor, he said? Oh, okay. It's 007 First Light ! Read more",
-          "publishedAt": "2026-12-20T12:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Arrowhead Games is finally addressing Helldivers 2's most annoying pair of problems: 'these systems were starting to crumble under their own weight'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/",
-          "summary": "Stratagem bouncing and hellpod steering will be fixed in February next year.",
-          "publishedAt": "2026-12-20T11:09:28.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Control Resonant Raises The Bar On Open Worlds Going Underground",
+          "title": "BioShock Creator Was Asked About Things He&#8217;d Fix In Remake, But He&#8217;s Not Very Involved",
           "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/control-resonant-raises-the-bar-on-open-worlds-going-underground/",
-          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Spoilers for Control Resonant, Elden Ring, The Legend of Zelda: Tears of the Kingdom , and The Elder Scrolls V: Skyrim, of all things. There was one time that Elden Ring truly blew my mind. I was cruising around in the woods, fighting random soldiers and avoiding giant rune bears, when I happened across an elevator in the middle of the forest. It seemed to just appear there, reasonless, like that creepypasta story about the stairs to nowhere in American nation",
-          "publishedAt": "2026-12-20T11:00:00.000Z",
+          "url": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/",
+          "summary": "A BioShock remake was announced at The Game Awards , and one of the questions people had was if the franchise's creator, Ken Levine, is involved. He told IGN that he's not, though he was asked for his input. Levine said he had a 30-minute discussion with people at BioShock publisher 2K, during which he was asked what things he would fix. That was the extent of his involvement so far, and he won't work on it going ahead, it seems. \"You can't really be involved at [a] half-an-hour level. I appreciate that they asked me, but I'm not really involved with it,\" he said. \"But those guys know what the",
+          "publishedAt": "2026-12-21T19:52:50.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "The Sunday Papers",
+          "title": "A Lot Went Into Making Onimusha: Way Of The Sword Sound So Good",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/a-lot-went-into-making-onimusha-way-of-the-sword-sound-so-good/",
+          "summary": "Onimusha: Way of the Sword is a fantastic game, capturing a spot on GameSpot's top 10 list for 2026 and garnering plenty of acclaim around the industry. Much of the praise has been directed at the game's sword-combat mechanics thus far, but the way Onimusha uses sound also plays a key role in bringing its vision to life. As detailed by Jean-Luc Seipke in a new GameSpot video, Capcom's push for authenticity in audio came from wanting to recreate historically significant Japanese temples as accurately as possible. This meant not just recreating the way they looked, but also accounting for how th",
+          "publishedAt": "2026-12-21T19:18:01.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Microsoft Getting Rid Of Dishonored Studio Didn&#8217;t Surprise BioShock Creator",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",
+          "summary": "One of the biggest stories in gaming this year was the Xbox \"reset,\" which included mass layoffs, game cancellations, and studio divestitures. One studio that Microsoft is getting rid of is Arkane Lyon, the team best known for the Dishonored series. Microsoft dumping Arkane was no surprise to BioShock creator Ken Levine, who said in an interview that the types of games that Arkane Lyon makes--immersive sims--can be a tough sell to a wide audience. Levine told IGN that he knows this very well having worked on many immersive sim games over the years, including System Shock and BioShock. \"I wasn'",
+          "publishedAt": "2026-12-21T18:57:56.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
+          "summary": "Larkspur Interactive will announce its debut title next year.",
+          "publishedAt": "2026-12-21T17:49:40.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Oh, so THIS is how Dune: Awakening will lure me back in 2027: It's adding companions",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/survival-crafting/oh-so-this-is-how-dune-awakening-will-lure-me-back-in-2027-its-adding-companions/",
+          "summary": "\"Recruit companions. Level them up into powerful allies.\" That's all I need to hear.",
+          "publishedAt": "2026-12-21T17:45:38.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "'You goddamn cockroach computer': A YouTuber left their Mac Classic on a roof for two years to brave the Canadian weather",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/you-goddamn-cockroach-computer-a-youtuber-left-their-mac-classic-on-a-roof-for-two-years-to-brave-the-canadian-weather/",
+          "summary": "Now do it with a 90s Windows computer.",
+          "publishedAt": "2026-12-21T17:35:59.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Lo-fi train simulator Retro Rail: Japan! looks cosy, but really it's like playing curling with a 100-tonne rock",
           "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-sunday-papers-841",
-          "summary": "Freed from the shackles of the working year, I bounce with a fiddle-de-dee and a toodle-ooo to the top of the nearest Xmas tree, wrapping myself in green tinsel, that I may gaze merrily at all the other poor saps who have to carry on labouring for a few more days. What is this feeling I am feeling? This fizzing in my veins and reddening of my cheeks? Is it seasonal goodwill and love for all humankind? No! It is rage and envy. Bitterness and spite, endless and unreasonable. Other writers! How I hate them. How I despise their eloquence and insight. How I loathe their principle and rigour. Let&rs",
-          "publishedAt": "2026-12-20T10:00:00.000Z",
+          "url": "https://www.rockpapershotgun.com/lo-fi-train-simulator-retro-rail-japan-looks-cosy-but-really-its-like-playing-curling-with-100-tonne-rock",
+          "summary": "To look at Retro Rail: Japan!, you might think this lo-fi train simulator would be a charming, cosy way of exploring the Japanese countryside. After all, with only four buttons &ndash; speed up, slow down, emergency brake, and honk the horn &ndash; driving a train down a straight track between the stations of a local service must be simple, right? Well, my friend, if you have designs on S-ranking the Okitama line: very hard. Read more",
+          "publishedAt": "2026-12-21T17:20:50.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
+          "title": "Hatsune Miku's 'husband' receives a medal of honor from the Emperor of Japan for a generous donation to Miku's hometown",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
-          "summary": "\"I appreciate that they asked me, but I'm not really involved with it.\"",
-          "publishedAt": "2026-12-20T00:19:38.000Z",
+          "url": "https://www.pcgamer.com/software/ai/hatsune-mikus-husband-receives-a-medal-of-honor-from-the-emperor-of-japan-for-a-generous-donation-to-mikus-hometown/",
+          "summary": "Sapporo City is where Crypton Future Media, the company that created Miku, is headquartered.",
+          "publishedAt": "2026-12-21T17:00:46.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Vampire Party is the latest Vampire Survivors spin-off that is seemingly, of all things, an homage to a PS1 party game from Konami you probably haven't heard of",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/vampire-party-is-the-latest-vampire-survivors-spin-off-that-is-seemingly-of-all-things-an-homage-to-a-ps1-party-game-from-konami-you-probably-havent-heard-of",
-          "summary": "I have to wonder if the mission statement of Vampire Survivors developer poncle is just something along the lines of \"wouldn't it be funny if we did [insert random thing here]?\" You know, like cart racing , or pretending a piece of DLC is the final update to their very popular game , or, uh, making a \"couch-like\" party game that is, for some reason, an indie version of Konami's slightly niche PS1 game Poy Poy. This is, against all odds, what Vampire Party is, a game where \"accidents happen while up to 4 players throw rocks at each other.\" Read more",
-          "publishedAt": "2026-12-19T22:55:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
+          "title": "Mass Effect: Universe prototype footage shows off a planned biotic ability and a 'more cinematic camera'",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
-          "summary": "\"Just swap 'em around, it'll work this time for sure.\"",
-          "publishedAt": "2026-12-19T22:50:57.000Z",
+          "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-universe-prototype-footage-shows-off-a-planned-biotic-ability-and-a-more-cinematic-camera/",
+          "summary": "The prototype biotic \"was designed as a versatile secondary ability\".",
+          "publishedAt": "2026-12-21T16:40:47.000Z",
           "tag": "News",
           "_example": false
         },
         {
-          "title": "Persona 4 Revival's new graphics come with some beefy recommended hardware",
+          "title": "Logitech G Pro X3 Superstrike review",
           "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/persona-4-revivals-new-graphics-come-with-some-beefy-recommended-hardware/",
-          "summary": "Don't take it Persona-lly.",
-          "publishedAt": "2026-12-19T22:41:42.000Z",
+          "url": "https://www.pcgamer.com/hardware/gaming-mice/logitech-g-pro-x3-superstrike-review/",
+          "summary": "More speedy clicks, for more money.",
+          "publishedAt": "2026-12-21T16:37:30.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Lady Gaga Won&#8217;t Sing In The Witcher 4, But You&#8217;ll Be Impressed By Her Presence, Director Says",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/lady-gaga-wont-sing-in-the-witcher-4-but-youll-be-impressed-by-her-presence-director-says/",
+          "summary": "The Witcher 4 features acclaimed singer-songwriter Lady Gaga as Aurelia, but will she sing in the highly anticipated RPG? Game director Sebastian Kalemba told Bloomberg that no, she won't, though he didn't elaborate as to why. That being said, Kalemba teased that her talents will be on full display in The Witcher 4. \"I cannot reveal much, but we’ll make sure people won’t be disappointed when it comes to her presence,” Kalemba said. https://www.youtube.com/watch?v=Dfq9fCx0HTY Lady Gaga is a Tony Award short of EGOT status, having previously won an Emmy, an Oscar, and numerous Grammy awards. She",
+          "publishedAt": "2026-12-21T16:32:17.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "GTA 6 Players Are In No Rush To Finish The Game, And The Numbers Prove It",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it/",
+          "summary": "A month is usually enough time to finish a single game, but for almost 90% of GTA 6 players, they still haven't rolled credits on the massive open-world experience. According to PSNProfiles (via Dexerto ), only 11% of PlayStation players have earned the trophy for completing GTA 5's campaign, which consists of dozens of missions across five chapters. On Xbox, it's the same number, as the tracking site TrueAchievements also indicates that only 11% of the playerbase have unlocked that achievement. So far, it looks like once players hit Chapter 3 of the campaign, that's when they get distracted b",
+          "publishedAt": "2026-12-21T16:09:46.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Bubsy 4D Made Gaming&#8217;s Biggest Punching Bag Cool For The First Time",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/bubsy-4d-made-gamings-biggest-punching-bag-cool-for-the-first-time/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. For over three decades, Bubsy the Bobcat was a name met with mockery and derision among gaming circles. Conceived during the heyday of edgy animal mascot characters trying to look cool, Bubsy ended up being anything but. It all culminated in 1996's Bubsy 3D, widely regarded as one of the worst games of all time, cementing the bobcat's reputation as nothing more than a joke. But in 2026, the impossible happened. Somehow, Bubsy returned. And he was, dare I say, ",
+          "publishedAt": "2026-12-21T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "This is Why Onimusha Won An Award For Best Audio",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/videos/this-is-why-onimusha-won-an-award-for-best-audio/",
+          "summary": "How Capcom went to great lengths to capture the specific reverb of an 824 year old Temple.",
+          "publishedAt": "2026-12-21T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Lucky GameStop shopper gets 16 GB of PNY RAM for just 'five dollars and some change'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/memory/lucky-gamestop-shopper-gets-16-gb-of-pny-ram-for-just-five-dollars-and-some-change/",
+          "summary": "'Congratulations', I say through my teeth.",
+          "publishedAt": "2026-12-21T15:51:38.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "BioShock Creator Says AI Has No Idea What Fun Is But Is Useful For Some Elements Of Game Development",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/bioshock-creator-says-ai-has-no-idea-what-fun-is-but-is-useful-for-some-elements-of-game-development/",
+          "summary": "Game developer Ken Levine has shared his thoughts on the hot-button issue of artificial intelligence in game development. In an interview, Levine said he is using AI for mundane, data-driven tasks like identifying and solving bugs or to analyze story scripts to help make games more efficiently. In the context of testing a game like Levine's upcoming Judas , which has \"so many states\" that players can reach through its \"narrative Lego\" structure, AI has been useful, he told IGN . \"We've developed something that can play the game even in a headless mode. It doesn't even render the game when it's",
+          "publishedAt": "2026-12-21T15:41:19.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "It's a Christmas miracle! The last AMD GPU price hike of the year has been cancelled... to save more misery until 2027",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/graphics-cards/its-a-christmas-miracle-the-last-amd-gpu-price-hike-of-the-year-has-been-cancelled-to-save-more-misery-until-2027/",
+          "summary": "A planned December price rise is reportedly being postponed in favour of an even bigger bump in the new year.",
+          "publishedAt": "2026-12-21T15:35:22.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "IO Interactive confirms that its First Light sequel won't be related to Robert Pattinson's James Bond films: 'They're two completely different things'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/",
+          "summary": "\"It was very important for us that we could put some part of ourselves into it.\"",
+          "publishedAt": "2026-12-21T15:29:37.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "SoulCalibur Turns 30, And All Fans Got Was A Reminder That &#8220;The Legend Will Never Die&#8221;",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/soulcalibur-turns-30-and-all-fans-got-was-a-reminder-that-the-legend-will-never-die/",
+          "summary": "December 21 marks the 30th anniversary of SoulCalibur--first released in Japan as Soul Edge--Bandai Namco's beloved fighting game franchise, which has been missing in action for almost a decade. In an anniversary post , the message was simple: \"The Legend Will Never Die. 30 years ago today, the console version of Soul Edge, known overseas as Soul Blade, was released on PlayStation in Japan,\" it reads. \"Thank you to everyone around the world who has journeyed with us through this tale of swords and souls.\" The attached video featured text, an animation of fan-favorite character Mitsurugi showin",
+          "publishedAt": "2026-12-21T15:21:29.000Z",
           "tag": "News",
           "_example": false
         }
@@ -281,7 +281,7 @@
     {
       "id": "review",
       "title": "Reviews",
-      "generatedAt": "2026-12-21T13:00:00.000Z",
+      "generatedAt": "2026-12-22T12:00:20.000Z",
       "items": [
         {
           "title": "Tanuki: Pon’s Summer review – an adorable raccoon mends the world, one parcel at a time",
@@ -351,13 +351,13 @@
     {
       "id": "preview",
       "title": "Previews",
-      "generatedAt": "2026-12-21T13:00:00.000Z",
+      "generatedAt": "2026-12-22T12:00:20.000Z",
       "items": []
     },
     {
       "id": "dev",
       "title": "Game Dev",
-      "generatedAt": "2026-12-21T13:00:00.000Z",
+      "generatedAt": "2026-12-22T12:00:20.000Z",
       "items": [
         {
           "title": "007 First Light sequel announced in conjunction with Amazon MGM",
@@ -509,15 +509,6 @@
           "url": "https://www.gamedeveloper.com/business/opinion-why-it-s-hard-to-estimate-the-budget-of-grand-theft-auto-vi",
           "summary": "What can we learn even though Rockstar's financial reports cloak many of Grand Theft Auto VI's actual development costs, and what info is hidden in plain sight?",
           "publishedAt": "2026-12-15T15:11:02.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Power Rangers: Battle for the Grid developer nWay is shutting down",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down",
-          "summary": "Shortly after announcing it is delisting its two Power Rangers titles, nWay has revealed that it is closing down completely.",
-          "publishedAt": "2026-12-14T16:31:00.000Z",
           "tag": "News",
           "_example": false
         }
