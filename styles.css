@@ -1757,6 +1757,13 @@ main[tabindex="-1"]:focus {
   }
 }
 
+/* Below 360px the header controls leave too little room for one line. */
+@media (max-width: 359px) {
+  .nav__wordmark {
+    white-space: normal;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
