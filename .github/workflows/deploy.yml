@@ -67,7 +67,7 @@ jobs:
         uses: actions/checkout@v6
         with:
           repository: koltregaskes/ai-resource-hub
-          ref: 1f7d4d007fcfe95c028ded1369126719a62a2664
+          ref: 5be267e4ad1c51f2a81cc81c73ffd49fb0ac6eea
           path: .release-gate
           sparse-checkout: shared/website-tools/release-gate
           persist-credentials: false
