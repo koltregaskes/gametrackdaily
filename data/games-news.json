@@ -1,11 +1,146 @@
 {
-  "generated": "2026-12-22T12:00:20.000Z",
+  "generated": "2026-12-22T19:00:00.000Z",
   "feeds": [
     {
       "id": "gaming",
       "title": "Gaming News",
-      "generatedAt": "2026-12-22T12:00:20.000Z",
+      "generatedAt": "2026-12-22T19:00:00.000Z",
       "items": [
+        {
+          "title": "2026 Saw Overwatch Become The King Of Hero Shooters All Over Again",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/2026-saw-overwatch-become-the-king-of-hero-shooters-all-over-again/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. There was a time when Overwatch was on top of the world. When the hero shooter launched back in 2016, it picked up Game of the Year awards at dozens of publications while attracting millions of players to Blizzard ’s beautifully imagined vision of the future. It was all anybody could talk about for months as new heroes were released, exciting seasonal events debuted, and the team-based formula made every match a joy. Although we might be accustomed to live-ser",
+          "publishedAt": "2026-12-22T19:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "xQc streams himself cloning someone else's game with AI, demonstrating why some indies no longer release demos",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/",
+          "summary": "Indie dev, who also uses AI, says it was \"discouraging\" to watch the streamer attempt to copy their game with AI.",
+          "publishedAt": "2026-12-22T18:40:04.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Star Citizen's Alpha 5.0 update is here just in time to suck up time you could be spending with friends and family over the holiday season",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season",
+          "summary": "Seems like December is a busy one for Cloud Imperium Games! Or at least for their trailer editors. Last week, they revealed that Star Citizen spinoff Squadron 42 actually has a release date . Shock horror! And now this week, and today specifically, they have released Star Citizen Alpha 5.0, just in time to help obsessives come up with a new reason to ignore their family over the holiday season for a game that happily charges you &pound;46,000 just for a few ships . Read more",
+          "publishedAt": "2026-12-22T18:39:50.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "You're all being too nice in Exodus' demo",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/youre-all-being-too-nice-in-exodus-demo/",
+          "summary": "Where are my rotters at?",
+          "publishedAt": "2026-12-22T18:15:51.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "After cancelling its planned demo over AI cloning fears, Drunken Goddess Reflux sells more than 3 million copies in just 2 weeks",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/",
+          "summary": "It all seems to have worked out for the best.",
+          "publishedAt": "2026-12-22T17:32:35.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Nonlinearity is a big priority for the The Witcher 4's Kovir and Cintra arcs: 'Most of the things you won't have to do in [a] super special order'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-witcher/nonlinearity-is-a-big-priority-for-the-the-witcher-4s-kovir-and-cintra-arcs-most-of-the-things-you-wont-have-to-do-in-a-super-special-order/",
+          "summary": "\"Both arcs are adding to each other in a very important way.\"",
+          "publishedAt": "2026-12-22T17:24:08.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "After a mission gone wrong, you must escape from an increasingly burning woods in the magical, crunchy roguelike Dez Mil (10,000)",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/after-a-mission-gone-wrong-you-must-escape-from-an-increasingly-burning-woods-in-the-magical-crunchy-roguelike-dez-mil-10000",
+          "summary": "There is a fear I have that the way I occasionally frame certain games comes across as derogatory because I liken them to something perhaps widely considered ugly or gauche or some other pejorative. The thing is, I am incapable of such a thing. Instead, I am just an annoying contrarian who genuinely believes in the power of aesthetic funkiness being something worth revering. So allow me to show you Dez Mil (10,000), a roguelike that looks like a tiny, crunchy screenshot from a '90s magazine of a game that got cancelled and that's the only surviving image of it about failing a mission in enemy ",
+          "publishedAt": "2026-12-22T17:14:20.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Microsoft has dropped two new Bliss-inspired wallpapers to thank Windows 11 Insiders, but you can download them as themes, too",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/windows/microsoft-has-dropped-two-new-bliss-inspired-wallpapers-to-thank-windows-11-insiders-but-you-can-download-them-as-themes-too/",
+          "summary": "A little end of year gift.",
+          "publishedAt": "2026-12-22T16:07:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Long-running MMORPG Aion is shutting down in North America next year",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year/",
+          "summary": "The MMO first debuted in the States way back in 2009.",
+          "publishedAt": "2026-12-22T16:04:34.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "GameSpot&#8217;s Top 10 Games of 2026",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/videos/gamespots-top-10-games-of-2026/",
+          "summary": "Here's GameSpot's 10 best games of 2026, as told by the passionate people that love them so.",
+          "publishedAt": "2026-12-22T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Modders making Crusader Kings 3's The Elder Scrolls total conversion mod announce split from series in protest of Paradox's gen AI use",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use",
+          "summary": "Following Paradox's admission to using generative AI tools across their games' development, the team behind Crusader Kings 3 's Elder Scrolls total conversion mod, Elden Kings 2, have announced they will no longer be making compatibility patches. These updates were released following each new expansion for the medieval grand strategy game to make sure the mod worked with all the newly updated gubbins. Development of the mod will continue, but it will now fork down its own path and no longer account for what's included in new DLC and updates from Paradox. Read more",
+          "publishedAt": "2026-12-22T15:43:30.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "PlayStation socials delete nostalgic Christmas post after it's pointed out the incoming no-disk mandate has killed that experience for good",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/playstation-socials-delete-nostalgic-christmas-post-after-its-pointed-out-the-incoming-no-disk-mandate-has-killed-that-experience-for-good/",
+          "summary": "\"You're all completely out of touch.\"",
+          "publishedAt": "2026-12-22T14:29:12.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Halo: Combat Evolved's development will be adapted into a satirical comedy movie about how Bungie 'got swallowed whole by Microsoft and very nearly destroyed themselves'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/halo/halo-combat-evolveds-development-will-be-adapted-into-a-satirical-comedy-movie-about-how-bungie-got-swallowed-whole-by-microsoft-and-very-nearly-destroyed-themselves/",
+          "summary": "Halo'd has a writer and a star, but no director confirmed yet.",
+          "publishedAt": "2026-12-22T14:27:19.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Redditor builds $5 board that wakes their PC and TV with just the Steam Controller, and you can build it too",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/",
+          "summary": "Just $5 to steal one of the Steam Machine's sweetest features.",
+          "publishedAt": "2026-12-22T13:44:09.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Relaxing gem cutting game Abyssal Lapidary reminds me of Hardspace Shipbreaker, another game where you become expert in skills you'll never need in real life",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/relaxing-gem-cutting-game-abyssal-lapidary-reminds-me-of-hardspace-shipbreaker-another-game-where-you-become-expert-in-skills-youll-never-need-in-real-life",
+          "summary": "The ore seller has laid out five rocks for me to inspect, but I've only enough money to buy one. I'm hoping that they contain valuable gemstones I'll be able to polish down and sell on to a jewellery maker for a hefty profit. The problem is, some of these rocks may be duds, holding little of value. Unfortunately for the ore seller, cosy game Abyssal Lapidary is turning me into something of an expert in identifying promising ore. So I suspect I may not only be able to identify a rock that's useful to me, I may be able to pick one the seller themselves doesn't know is valuable. Read more",
+          "publishedAt": "2026-12-22T13:19:40.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "Resident Evil Requiem unleashes the spookiest stalker I faced this year, and she's proof Capcom's still got it",
           "source": "Rock Paper Shotgun",
@@ -140,148 +275,13 @@
           "publishedAt": "2026-12-21T17:49:40.000Z",
           "tag": "News",
           "_example": false
-        },
-        {
-          "title": "Oh, so THIS is how Dune: Awakening will lure me back in 2027: It's adding companions",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/survival-crafting/oh-so-this-is-how-dune-awakening-will-lure-me-back-in-2027-its-adding-companions/",
-          "summary": "\"Recruit companions. Level them up into powerful allies.\" That's all I need to hear.",
-          "publishedAt": "2026-12-21T17:45:38.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "'You goddamn cockroach computer': A YouTuber left their Mac Classic on a roof for two years to brave the Canadian weather",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/you-goddamn-cockroach-computer-a-youtuber-left-their-mac-classic-on-a-roof-for-two-years-to-brave-the-canadian-weather/",
-          "summary": "Now do it with a 90s Windows computer.",
-          "publishedAt": "2026-12-21T17:35:59.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Lo-fi train simulator Retro Rail: Japan! looks cosy, but really it's like playing curling with a 100-tonne rock",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/lo-fi-train-simulator-retro-rail-japan-looks-cosy-but-really-its-like-playing-curling-with-100-tonne-rock",
-          "summary": "To look at Retro Rail: Japan!, you might think this lo-fi train simulator would be a charming, cosy way of exploring the Japanese countryside. After all, with only four buttons &ndash; speed up, slow down, emergency brake, and honk the horn &ndash; driving a train down a straight track between the stations of a local service must be simple, right? Well, my friend, if you have designs on S-ranking the Okitama line: very hard. Read more",
-          "publishedAt": "2026-12-21T17:20:50.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Hatsune Miku's 'husband' receives a medal of honor from the Emperor of Japan for a generous donation to Miku's hometown",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/ai/hatsune-mikus-husband-receives-a-medal-of-honor-from-the-emperor-of-japan-for-a-generous-donation-to-mikus-hometown/",
-          "summary": "Sapporo City is where Crypton Future Media, the company that created Miku, is headquartered.",
-          "publishedAt": "2026-12-21T17:00:46.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Mass Effect: Universe prototype footage shows off a planned biotic ability and a 'more cinematic camera'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/mass-effect/mass-effect-universe-prototype-footage-shows-off-a-planned-biotic-ability-and-a-more-cinematic-camera/",
-          "summary": "The prototype biotic \"was designed as a versatile secondary ability\".",
-          "publishedAt": "2026-12-21T16:40:47.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Logitech G Pro X3 Superstrike review",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/gaming-mice/logitech-g-pro-x3-superstrike-review/",
-          "summary": "More speedy clicks, for more money.",
-          "publishedAt": "2026-12-21T16:37:30.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Lady Gaga Won&#8217;t Sing In The Witcher 4, But You&#8217;ll Be Impressed By Her Presence, Director Says",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/lady-gaga-wont-sing-in-the-witcher-4-but-youll-be-impressed-by-her-presence-director-says/",
-          "summary": "The Witcher 4 features acclaimed singer-songwriter Lady Gaga as Aurelia, but will she sing in the highly anticipated RPG? Game director Sebastian Kalemba told Bloomberg that no, she won't, though he didn't elaborate as to why. That being said, Kalemba teased that her talents will be on full display in The Witcher 4. \"I cannot reveal much, but we’ll make sure people won’t be disappointed when it comes to her presence,” Kalemba said. https://www.youtube.com/watch?v=Dfq9fCx0HTY Lady Gaga is a Tony Award short of EGOT status, having previously won an Emmy, an Oscar, and numerous Grammy awards. She",
-          "publishedAt": "2026-12-21T16:32:17.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "GTA 6 Players Are In No Rush To Finish The Game, And The Numbers Prove It",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it/",
-          "summary": "A month is usually enough time to finish a single game, but for almost 90% of GTA 6 players, they still haven't rolled credits on the massive open-world experience. According to PSNProfiles (via Dexerto ), only 11% of PlayStation players have earned the trophy for completing GTA 5's campaign, which consists of dozens of missions across five chapters. On Xbox, it's the same number, as the tracking site TrueAchievements also indicates that only 11% of the playerbase have unlocked that achievement. So far, it looks like once players hit Chapter 3 of the campaign, that's when they get distracted b",
-          "publishedAt": "2026-12-21T16:09:46.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Bubsy 4D Made Gaming&#8217;s Biggest Punching Bag Cool For The First Time",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/bubsy-4d-made-gamings-biggest-punching-bag-cool-for-the-first-time/",
-          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. For over three decades, Bubsy the Bobcat was a name met with mockery and derision among gaming circles. Conceived during the heyday of edgy animal mascot characters trying to look cool, Bubsy ended up being anything but. It all culminated in 1996's Bubsy 3D, widely regarded as one of the worst games of all time, cementing the bobcat's reputation as nothing more than a joke. But in 2026, the impossible happened. Somehow, Bubsy returned. And he was, dare I say, ",
-          "publishedAt": "2026-12-21T16:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "This is Why Onimusha Won An Award For Best Audio",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/videos/this-is-why-onimusha-won-an-award-for-best-audio/",
-          "summary": "How Capcom went to great lengths to capture the specific reverb of an 824 year old Temple.",
-          "publishedAt": "2026-12-21T16:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Lucky GameStop shopper gets 16 GB of PNY RAM for just 'five dollars and some change'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/memory/lucky-gamestop-shopper-gets-16-gb-of-pny-ram-for-just-five-dollars-and-some-change/",
-          "summary": "'Congratulations', I say through my teeth.",
-          "publishedAt": "2026-12-21T15:51:38.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "BioShock Creator Says AI Has No Idea What Fun Is But Is Useful For Some Elements Of Game Development",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/bioshock-creator-says-ai-has-no-idea-what-fun-is-but-is-useful-for-some-elements-of-game-development/",
-          "summary": "Game developer Ken Levine has shared his thoughts on the hot-button issue of artificial intelligence in game development. In an interview, Levine said he is using AI for mundane, data-driven tasks like identifying and solving bugs or to analyze story scripts to help make games more efficiently. In the context of testing a game like Levine's upcoming Judas , which has \"so many states\" that players can reach through its \"narrative Lego\" structure, AI has been useful, he told IGN . \"We've developed something that can play the game even in a headless mode. It doesn't even render the game when it's",
-          "publishedAt": "2026-12-21T15:41:19.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "It's a Christmas miracle! The last AMD GPU price hike of the year has been cancelled... to save more misery until 2027",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/graphics-cards/its-a-christmas-miracle-the-last-amd-gpu-price-hike-of-the-year-has-been-cancelled-to-save-more-misery-until-2027/",
-          "summary": "A planned December price rise is reportedly being postponed in favour of an even bigger bump in the new year.",
-          "publishedAt": "2026-12-21T15:35:22.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "IO Interactive confirms that its First Light sequel won't be related to Robert Pattinson's James Bond films: 'They're two completely different things'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/io-interactive-confirms-that-its-first-light-sequel-wont-be-related-to-robert-pattinsons-james-bond-films-theyre-two-completely-different-things/",
-          "summary": "\"It was very important for us that we could put some part of ourselves into it.\"",
-          "publishedAt": "2026-12-21T15:29:37.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "SoulCalibur Turns 30, And All Fans Got Was A Reminder That &#8220;The Legend Will Never Die&#8221;",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/soulcalibur-turns-30-and-all-fans-got-was-a-reminder-that-the-legend-will-never-die/",
-          "summary": "December 21 marks the 30th anniversary of SoulCalibur--first released in Japan as Soul Edge--Bandai Namco's beloved fighting game franchise, which has been missing in action for almost a decade. In an anniversary post , the message was simple: \"The Legend Will Never Die. 30 years ago today, the console version of Soul Edge, known overseas as Soul Blade, was released on PlayStation in Japan,\" it reads. \"Thank you to everyone around the world who has journeyed with us through this tale of swords and souls.\" The attached video featured text, an animation of fan-favorite character Mitsurugi showin",
-          "publishedAt": "2026-12-21T15:21:29.000Z",
-          "tag": "News",
-          "_example": false
         }
       ]
     },
     {
       "id": "review",
       "title": "Reviews",
-      "generatedAt": "2026-12-22T12:00:20.000Z",
+      "generatedAt": "2026-12-22T19:00:00.000Z",
       "items": [
         {
           "title": "Tanuki: Pon’s Summer review – an adorable raccoon mends the world, one parcel at a time",
@@ -351,14 +351,23 @@
     {
       "id": "preview",
       "title": "Previews",
-      "generatedAt": "2026-12-22T12:00:20.000Z",
+      "generatedAt": "2026-12-22T19:00:00.000Z",
       "items": []
     },
     {
       "id": "dev",
       "title": "Game Dev",
-      "generatedAt": "2026-12-22T12:00:20.000Z",
+      "generatedAt": "2026-12-22T19:00:00.000Z",
       "items": [
+        {
+          "title": "Judge rules Sony has no obligation to pay tariff refunds back to customers",
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
+          "summary": "A lawsuit that sought to force Sony to refund customers who paid tariff prices for PlayStation 5 consoles has been dismissed by a US judge.",
+          "publishedAt": "2026-12-22T17:35:50.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "007 First Light sequel announced in conjunction with Amazon MGM",
           "source": "Game Developer",
@@ -473,42 +482,6 @@
           "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts",
           "summary": "EA CEO Andrew Wilson will be in charge of the merged company, now called Savvy Entertainment.",
           "publishedAt": "2026-12-16T17:09:02.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "'If you’re a minority or a woman, they've got chainsaws out' Saros lead actor says harassment may halt his work in games",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/console/saros-actor-rahul-kohli-suggests-he-may-never-act-in-video-games-again-if-you-re-a-minority-or-a-woman-they-ve-got-chainsaws-out-",
-          "summary": "Actor Rahul Kohli states that the community response to his casting in Housemarque's latest title has made him reconsider acting in video games.",
-          "publishedAt": "2026-12-15T19:10:07.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Obituary: Game accessibility advocate Thomas Westin passes away",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/design/obituary-game-accessibility-advocate-thomas-westin-passes-away",
-          "summary": "Westin, a co-founder of the IGDA's Game Accessibility Special Interest Group, was a notable champion for accessibility in the game industry.",
-          "publishedAt": "2026-12-15T18:28:46.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "007 First Light reaches over 5 million copies sold",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/007-first-light-reaches-over-5-million-copies-sold",
-          "summary": "IO Interactive's James Bond title hits a major milestone before the end of the year.",
-          "publishedAt": "2026-12-15T16:31:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Opinion: Why it's hard to estimate Grand Theft Auto VI's budget",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/opinion-why-it-s-hard-to-estimate-the-budget-of-grand-theft-auto-vi",
-          "summary": "What can we learn even though Rockstar's financial reports cloak many of Grand Theft Auto VI's actual development costs, and what info is hidden in plain sight?",
-          "publishedAt": "2026-12-15T15:11:02.000Z",
           "tag": "News",
           "_example": false
         }
