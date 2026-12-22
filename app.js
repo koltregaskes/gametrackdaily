@@ -498,7 +498,7 @@
       <header class="nav">
         <a class="nav__brand" href="index.html"${brandCurrent}>
           <span class="nav__monogram" aria-hidden="true">G/T/D</span>
-          <span class="nav__wordmark">Game<span class="slash">/</span>Track<span class="slash">/</span>Daily</span>
+          <span class="nav__wordmark">Game<span class="slash">/</span>Track<span class="slash">/</span><wbr>Daily</span>
         </a>
         <nav class="nav__links" aria-label="Primary">
           ${links.map(([id, label, href]) => `
