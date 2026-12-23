@@ -1,11 +1,155 @@
 {
-  "generated": "2026-12-22T19:00:00.000Z",
+  "generated": "2026-12-23T12:00:30.000Z",
   "feeds": [
     {
       "id": "gaming",
       "title": "Gaming News",
-      "generatedAt": "2026-12-22T19:00:00.000Z",
+      "generatedAt": "2026-12-23T12:00:30.000Z",
       "items": [
+        {
+          "title": "The Blood of Dawnwalker's volatile, intricate vampire realm helped make it one of 2026's most malleable RPGs",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-blood-of-dawnwalkers-volatile-intricate-vampire-realm-helped-make-it-one-of-2026s-most-malleable-rpgs",
+          "summary": "Egads. More vampires ? And this time you're feeling the thirst yourself: a craving for hot, sweet vein juice, with a strength matched only by your desire to go pick up mum and dad from their unplanned dungeon holiday. Best be quick about it, though. You've only got 30 days. It's The Blood of Dawnwalker ! Read more",
+          "publishedAt": "2026-12-23T12:00:30.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Best cheap PC controller deals",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/controllers/best-cheap-pc-controller-deals/",
+          "summary": "Kick back and ditch the mouse and keyboard with these gamepad deals.",
+          "publishedAt": "2026-12-23T11:23:38.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Gaming keyboard deals",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/gaming-keyboards/best-gaming-keyboard-deals-your-choice-of-thocky-chocky-or-clicky/",
+          "summary": "We test a lot of gaming keyboards, so let's find you a good deal on one.",
+          "publishedAt": "2026-12-23T11:22:47.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Hollow Knight: Silksong's next expansion Steelslayer sees Hornet hunted by mysterious assassins",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins",
+          "summary": "Hollow Knight: Silksong is still damp from its recent, rather enjoyable paddle in the Sea of Sorrow expansion , but devs Team Cherry have just revealed the next one: Steelslayer . Promising \"lethal boss fights, new tools to expand your arsenal, awesome new music from Chris [Larkin],\" and more besides, it's releasing next year and will - like Sea of Sorrow - cost nada. Read more",
+          "publishedAt": "2026-12-23T11:17:20.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The best gaming headset deals today - the biggest discounts at Amazon, Newegg, Best Buy and beyond",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/gaming-headsets/the-best-gaming-headset-deals-today-the-biggest-discounts-at-amazon-newegg-best-buy-and-beyond/",
+          "summary": "Don't underestimate how much more immersive a good headset can make your games.",
+          "publishedAt": "2026-12-23T11:00:59.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "After Ace Combat 8, all I want is more time in the cockpit",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/after-ace-combat-8-all-i-want-is-more-time-in-the-cockpit/",
+          "summary": "It's better up there.",
+          "publishedAt": "2026-12-23T11:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Gaming mouse deals 2026",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/gaming-mice/gaming-mouse-deals-the-biggest-discounts-on-logitech-razer-and-corsair-gaming-mice/",
+          "summary": "A new squeaker makes a big difference to your gaming setup.",
+          "publishedAt": "2026-12-23T10:56:07.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Best Games You Missed In 2026",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/the-best-games-you-missed-in-2026/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. The way in which we all discover games continues to evolve, particularly in an era where Steam and other storefronts are bursting at the seams with new releases each and every day. While we hope you can discover something new you love in our top 10 and personal favorites lists, we would be remiss to not call attention to many of the other, lesser-known games you might never have heard of. With that in mind, we set out to compile a list of what we deem to be hi",
+          "publishedAt": "2026-12-23T09:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "My favorite game this year is a timely reminder about the importance of human connection",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/",
+          "summary": "Art is an attempt to connect, and I'm thankful I answered Schrödinger's Call.",
+          "publishedAt": "2026-12-23T03:49:40.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
+          "summary": "The sort of casual FPS that's become far too rare.",
+          "publishedAt": "2026-12-23T00:27:32.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The 6 things we want most from GTA 6 Online",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
+          "summary": "Like proximity chat, proper criminal networks, and absolutely zero flying motorcycles.",
+          "publishedAt": "2026-12-23T00:18:56.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Forbidden Solitaire Is A Retro-Tinged Clean-&#8216;Em-Up Masquerading As Horror",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/forbidden-solitaire-is-a-retro-tinged-clean-em-up-masquerading-as-horror/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Crafted in the vein of ‘90s-era analog horror, the garishly purple, gratuitous B-movie gore of Forbidden Solitaire, alongside its menacing synths, are delightfully nostalgic. Even though it barely resembles games like Phantasmagoria and The 11th Hour mechanically, Forbidden Solitaire bears the campy horror graphics of these games, which are wonderfully exacerbated by the era’s technical limitations. Think low-res maggots crawling out of decaying bodies, gems t",
+          "publishedAt": "2026-12-22T23:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Ryn: And the Thread of Life is a metroidvania wearing the skin of a PS2 platformer, and once some loose ends are tied up, it might be a good combo of the two",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/ryn-and-the-thread-of-life-is-a-metroidvania-wearing-the-skin-of-a-ps2-platformer-and-once-some-loose-ends-are-tied-up-it-might-be-a-good-combo-of-the-two",
+          "summary": "There are few things I'm a mark for, but one of them is most definitely when a game reminds of my childhood PS2 games of yore that's Chappie style. Today's edition of that belongs to Ryn: And the Thread of Life, which on its surface looks like a blend between the likes of Kingdom Hearts , Jak and Daxter and Sly Cooper, but underneath is actually a metroidvania . Read more",
+          "publishedAt": "2026-12-22T22:51:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Schnudergoof is a beautifully incomprehensible collage of Y2K notebook drawings and the early internet viewed through the lens of a phone with demonic secrets",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets",
+          "summary": "There's a particular flavour of the internet that some of the oldheads reading this might be familiar with, but one that will be utterly mysterious to younger readers. It was that 2000s era of the internet, where it was becoming a lot more ubiquitous in the home, and teenagers would be warned by their parents not to talk to strangers and login to their favourite Sonic the Hedgehog forum and do it anyway. That's sort of what Schnudergoof is about, if it were also about finding a phone full of demonic secrets and being tasked with eating god. Read more",
+          "publishedAt": "2026-12-22T21:29:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Lost Ark players, it's time to get ready for the big handover in January",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
+          "summary": "The MMO is changing hands in just a few weeks, and new publisher Smilegate wants everyone to know what to expect.",
+          "publishedAt": "2026-12-22T21:10:20.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "FTC sues Roblox over 'empty promises' about child safety",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
+          "summary": "The latest headache for Roblox and CEO David Baszucki alleges that despite its promises, the platform \"made deliberate design choices that prioritized user interaction and revenue over child safety.\"",
+          "publishedAt": "2026-12-22T19:57:44.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "2026 Saw Overwatch Become The King Of Hero Shooters All Over Again",
           "source": "GameSpot",
@@ -100,7 +244,7 @@
           "title": "Modders making Crusader Kings 3's The Elder Scrolls total conversion mod announce split from series in protest of Paradox's gen AI use",
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use",
-          "summary": "Following Paradox's admission to using generative AI tools across their games' development, the team behind Crusader Kings 3 's Elder Scrolls total conversion mod, Elden Kings 2, have announced they will no longer be making compatibility patches. These updates were released following each new expansion for the medieval grand strategy game to make sure the mod worked with all the newly updated gubbins. Development of the mod will continue, but it will now fork down its own path and no longer account for what's included in new DLC and updates from Paradox. Read more",
+          "summary": "Following Paradox's admission to using generative AI tools across their games' development, the team behind Crusader Kings 3 's Elder Scrolls total conversion mod, Elder Kings 2, have announced they will no longer be making compatibility patches. These updates were released following each new expansion for the medieval grand strategy game to make sure the mod worked with all the newly updated gubbins. Development of the mod will continue, but it will now fork down its own path and no longer account for what's included in new DLC and updates from Paradox. Read more",
           "publishedAt": "2026-12-22T15:43:30.000Z",
           "tag": "News",
           "_example": false
@@ -131,157 +275,13 @@
           "publishedAt": "2026-12-22T13:44:09.000Z",
           "tag": "News",
           "_example": false
-        },
-        {
-          "title": "Relaxing gem cutting game Abyssal Lapidary reminds me of Hardspace Shipbreaker, another game where you become expert in skills you'll never need in real life",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/relaxing-gem-cutting-game-abyssal-lapidary-reminds-me-of-hardspace-shipbreaker-another-game-where-you-become-expert-in-skills-youll-never-need-in-real-life",
-          "summary": "The ore seller has laid out five rocks for me to inspect, but I've only enough money to buy one. I'm hoping that they contain valuable gemstones I'll be able to polish down and sell on to a jewellery maker for a hefty profit. The problem is, some of these rocks may be duds, holding little of value. Unfortunately for the ore seller, cosy game Abyssal Lapidary is turning me into something of an expert in identifying promising ore. So I suspect I may not only be able to identify a rock that's useful to me, I may be able to pick one the seller themselves doesn't know is valuable. Read more",
-          "publishedAt": "2026-12-22T13:19:40.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Resident Evil Requiem unleashes the spookiest stalker I faced this year, and she's proof Capcom's still got it",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/resident-evil-requiem-unleashes-the-spookiest-stalker-i-faced-this-year-and-shes-proof-capcoms-still-got-it",
-          "summary": "A door, huh? Time to shut you up. Calendars? Guess today ain&rsquo;t your day. Ranking PC games? Sorry, but playtime&rsquo;s over. That's right: it's the one-liner factory, slash terrified whimpering inducer, that is Resident Evil Requiem ! Read more",
-          "publishedAt": "2026-12-22T12:00:20.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Steam fan turns actual valve into gift card for their brother's Christmas present: 'it quickly escalated'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/steam-fan-turns-actual-valve-into-gift-card-for-their-brothers-christmas-present-it-quickly-escalated/",
-          "summary": "My friends are lucky to get a bow on their presents.",
-          "publishedAt": "2026-12-22T11:47:35.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "World of Warcraft: Forever's rapid-fire balance changes 'will not be the norm' going forward, say devs",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/world-of-warcraft-forevers-rapid-fire-balance-changes-will-not-be-the-norm-going-forward-say-devs/",
-          "summary": "The patches keep comin' and they don't stop comin'.",
-          "publishedAt": "2026-12-22T11:43:27.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Doom developer confirms that it looked into making a Perfect Dark reboot: 'There was some exploration happening'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/doom-developer-confirms-that-it-looked-into-making-a-perfect-dark-reboot-there-was-some-exploration-happening/",
-          "summary": "\"We do that kind of stuff all the time.\"",
-          "publishedAt": "2026-12-22T11:37:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Organisers of Parallels indie game event apologise to Unpacking developer after investigation found Zionism allegations were \"baseless\"",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/organisers-of-parallels-indie-game-event-apologise-to-unpacking-developer-after-investigation-found-zionism-allegations-were-baseless",
-          "summary": "The Freeplay board, organisers of the Australian gaming conference Parallels 2026, have issued an unequivocal apology to Unpacking developer Wren Brier. In October it emerged the group had revoked Brier's sponsorship of the event following an accusation of \"Zionism\". After an investigation into the claim, the board acknowledges that they \"unjustly removed Wren Brier from our list of donors\" and that the allegations were \"completely baseless\". Read more",
-          "publishedAt": "2026-12-22T11:30:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Alundra devs Matrix Corporation warn of \"firm action\" against the RPG's dodgy-looking Steam remaster, while confirming they weren't involved",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/alundra-devs-matrix-corporation-warn-of-firm-action-against-the-rpgs-dodgy-looking-steam-remaster-while-confirming-they-werent-involved",
-          "summary": "You know the saying: if it quacks like a duck, then it's probably a sloppily cobbled-together recompilation that's been poorly disguised as an authorised remaster. Matrix Corporation, the original developers of classic PS1 RPG Alundra, have confirmed that they had nothing to do with a supposedly updated version that recently appeared on Steam . According to a machine translation of this statement , the Japanese company are now investigating the now-confirmed unauthorised port, in tandem with OG publishers Sony. Read more",
-          "publishedAt": "2026-12-22T10:35:20.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The Half-Life 3 subreddit has gone feral",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/",
-          "summary": "After The Game Awards once again failed to deliver Half-Life news, r/HalfLife3 is speaking in tongues.",
-          "publishedAt": "2026-12-21T23:55:03.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
-          "summary": "Josh Deane said earlier this month that the frustration of Destiny fans was \"justified,\" but he's ending the year on a more positive note.",
-          "publishedAt": "2026-12-21T22:16:23.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "GTA 6 Has The Best Wheelchair Action Sequence Since Wolfenstein 2",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-has-the-best-wheelchair-action-sequence-since-wolfenstein-2/",
-          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Released nearly a decade apart, Grand Theft Auto 6 and Wolfenstein 2: The New Colossus are both violent and provocative games, but their similarities mostly end at that base-level comparison. One way in which they unexpectedly overlap is how they handle a pivotal action scene near the beginning of their stories, and they both center around a particular mobility aid. GTA 6 Chapter 1 spoilers ahead. The final mission in GTA 6’s Chapter 1, titled “Discharge Time,",
-          "publishedAt": "2026-12-21T22:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "GTA 6 Players May Have Discovered Leonida’s Own Version Of Atlantis",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/gta-6-atlantis-underwater-ruins/",
-          "summary": "There are secrets within secrets and mysteries that lead to new mysteries in Grand Theft Auto 6 . One recent discovery involves underwater ruins off the coast of Leonida, with long-forgotten structures that may once have been part of a city or town. Indeed, players have even dubbed this location GTA 6's very own Atlantis. In This Article GTA 6 Atlantis underwater ruins location Rhythm of the Night clues and the significance of the ruins What can you find in the underwater ruins? GTA 6 Atlantis underwater ruins location The underwater ruins can be found due west of the Grassrivers and northeast",
-          "publishedAt": "2026-12-21T21:47:40.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Sony beats lawsuit seeking tariff refunds on PlayStation price increases",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/sony-beats-lawsuit-seeking-tariff-refunds-on-playstation-price-increases/",
-          "summary": "The judge on the case dismissed the complaint entirely, although he gave the plaintiffs 45 days to amend and refile.",
-          "publishedAt": "2026-12-21T20:37:14.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "BioShock Creator Was Asked About Things He&#8217;d Fix In Remake, But He&#8217;s Not Very Involved",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/bioshock-creator-was-asked-about-things-hed-fix-in-remake-but-hes-not-very-involved/",
-          "summary": "A BioShock remake was announced at The Game Awards , and one of the questions people had was if the franchise's creator, Ken Levine, is involved. He told IGN that he's not, though he was asked for his input. Levine said he had a 30-minute discussion with people at BioShock publisher 2K, during which he was asked what things he would fix. That was the extent of his involvement so far, and he won't work on it going ahead, it seems. \"You can't really be involved at [a] half-an-hour level. I appreciate that they asked me, but I'm not really involved with it,\" he said. \"But those guys know what the",
-          "publishedAt": "2026-12-21T19:52:50.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "A Lot Went Into Making Onimusha: Way Of The Sword Sound So Good",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/a-lot-went-into-making-onimusha-way-of-the-sword-sound-so-good/",
-          "summary": "Onimusha: Way of the Sword is a fantastic game, capturing a spot on GameSpot's top 10 list for 2026 and garnering plenty of acclaim around the industry. Much of the praise has been directed at the game's sword-combat mechanics thus far, but the way Onimusha uses sound also plays a key role in bringing its vision to life. As detailed by Jean-Luc Seipke in a new GameSpot video, Capcom's push for authenticity in audio came from wanting to recreate historically significant Japanese temples as accurately as possible. This meant not just recreating the way they looked, but also accounting for how th",
-          "publishedAt": "2026-12-21T19:18:01.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Microsoft Getting Rid Of Dishonored Studio Didn&#8217;t Surprise BioShock Creator",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",
-          "summary": "One of the biggest stories in gaming this year was the Xbox \"reset,\" which included mass layoffs, game cancellations, and studio divestitures. One studio that Microsoft is getting rid of is Arkane Lyon, the team best known for the Dishonored series. Microsoft dumping Arkane was no surprise to BioShock creator Ken Levine, who said in an interview that the types of games that Arkane Lyon makes--immersive sims--can be a tough sell to a wide audience. Levine told IGN that he knows this very well having worked on many immersive sim games over the years, including System Shock and BioShock. \"I wasn'",
-          "publishedAt": "2026-12-21T18:57:56.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "After being laid off by Xbox in 2024, Portal designer Kim Swift has founded a new studio",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/after-being-laid-off-by-xbox-in-2024-portal-designer-kim-swift-has-founded-a-new-studio/",
-          "summary": "Larkspur Interactive will announce its debut title next year.",
-          "publishedAt": "2026-12-21T17:49:40.000Z",
-          "tag": "News",
-          "_example": false
         }
       ]
     },
     {
       "id": "review",
       "title": "Reviews",
-      "generatedAt": "2026-12-22T19:00:00.000Z",
+      "generatedAt": "2026-12-23T12:00:30.000Z",
       "items": [
         {
           "title": "Tanuki: Pon’s Summer review – an adorable raccoon mends the world, one parcel at a time",
@@ -351,14 +351,23 @@
     {
       "id": "preview",
       "title": "Previews",
-      "generatedAt": "2026-12-22T19:00:00.000Z",
+      "generatedAt": "2026-12-23T12:00:30.000Z",
       "items": []
     },
     {
       "id": "dev",
       "title": "Game Dev",
-      "generatedAt": "2026-12-22T19:00:00.000Z",
+      "generatedAt": "2026-12-23T12:00:30.000Z",
       "items": [
+        {
+          "title": "Steam tightens rules around third-party events, eliminates Next Fest replacements",
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
+          "summary": "Valve's cancellation of the next Steam Next Fest does not mean they are opening the door for third-parties to simply run their own, the store owner says.",
+          "publishedAt": "2026-12-22T23:45:57.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "Judge rules Sony has no obligation to pay tariff refunds back to customers",
           "source": "Game Developer",
