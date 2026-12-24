@@ -1,11 +1,155 @@
 {
-  "generated": "2026-12-23T12:00:30.000Z",
+  "generated": "2026-12-24T12:00:00.000Z",
   "feeds": [
     {
       "id": "gaming",
       "title": "Gaming News",
-      "generatedAt": "2026-12-23T12:00:30.000Z",
+      "generatedAt": "2026-12-24T12:00:00.000Z",
       "items": [
+        {
+          "title": "Mortal Shell 2 is a crushing action-RPG triumph, and our favourite game of 2026",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/mortal-shell-2-is-a-crushing-action-rpg-triumph-and-our-favourite-game-of-2026",
+          "summary": "It all comes down to this. Picking our top PC game of the year has taken 70 votes, dozens of contenders, and about two months of treehouse arguments, but the time has come to see what emerges from the blinding white light of this final Advent Calendar door. Join us, then, as we rest a crown of flowers upon the magnificent head of... Mortal Shell 2 ! Read more",
+          "publishedAt": "2026-12-24T12:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Fire Emblem: Fortune&#8217;s Weave Changed How I Think About My Army",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/fire-emblem-fortunes-weave-changed-how-i-think-about-my-army/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. I usually reset Fire Emblem battles the moment a character falls. I've spent too much time getting to know my soldiers and building relationships between them to let a careless mistake take someone away. But when Guzran died in Fortune's Weave, I let him stay dead. He was a mercenary who had joined my army to fight for his keep, and I hadn't spent much time getting to know him. When he fell in battle, it felt like a fitting end for someone who had made a livin",
+          "publishedAt": "2026-12-24T11:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Valve is terrorising its own MOBA with game-breaking items",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/",
+          "summary": "The naughty elves have run amok in Deadlock.",
+          "publishedAt": "2026-12-24T10:39:11.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/",
+          "summary": "This is my boomstick. No, trust me.",
+          "publishedAt": "2026-12-24T01:58:48.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "2026 Was A Golden Year For Warhammer 40K Games",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/2026-was-a-golden-year-for-warhammer-40k-games/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. 2026 had no shortage of great games, with industry heavyweights like The Legend of Zelda: Ocarina of Time remake and Grand Theft Auto 6 making for a standout year. But it was also a banner year for one franchise in particular: Warhammer 40,000. Warhammer 40K video game adaptations have been a staple of the industry for decades. Games from the early '90s like Space Crusade and Space Hulk adapted the tabletop wargames of Games Workshop's gothic space opera into ",
+          "publishedAt": "2026-12-24T00:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
+          "summary": "It had 87% positive user reviews, so it was probably one of the good ones.",
+          "publishedAt": "2026-12-23T23:59:30.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
+          "summary": "The suspension is temporary, but going forward Brotato mods will have to be approved by the game's developers before they're made available to the public.",
+          "publishedAt": "2026-12-23T19:48:39.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
+          "summary": "Steelslayer, like Sea of Sorrow before it, will be free for all players.",
+          "publishedAt": "2026-12-23T18:29:09.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
+          "summary": "There's been a lot of talk about the potential of AI this year, but talk is cheap.",
+          "publishedAt": "2026-12-23T17:42:30.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
+          "summary": "The first update since Project GG was announced nearly seven years ago may also be its last.",
+          "publishedAt": "2026-12-23T17:23:59.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Now-deleted monster that became an accidental Final Fantasy 14 hero memorialized with new merch",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch/",
+          "summary": "The creature known as \".\" now has an official T-shirt.",
+          "publishedAt": "2026-12-23T17:14:57.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Horsey Game Is The Most Human Game Of 2026",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/horsey-game-is-the-most-human-game-of-2026/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. I’m sick of reading about AI, and I’m sick of writing about AI, but there is no way to talk about 2026 in gaming without mentioning it. From hastily generated clones of indie hits flooding online stores to AAA studios getting caught cutting corners with sloppy generative AI, games both big and little could not escape the pull of AI. Many browser games that popped up this year, like Krillion, have some telltale signs of “vibe coding” in both gameplay and UI. Fu",
+          "publishedAt": "2026-12-23T17:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Nvidia's political melodrama makes more sense when you look at how it's sold graphics cards for the past 20 years",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/nvidias-political-melodrama-makes-more-sense-when-you-look-at-how-its-sold-graphics-cards-for-the-past-20-years",
+          "summary": "Way back around 2010, I was at a roundtable discussion with another six or seven lowly tech hacks and a certain Jensen Huang. Location? A glassy conference centre meeting room in San Francisco. Other details? Pretty hazy, I shall not claim otherwise. Was Huang clad in his now signature leathers? I don't think so. What did he say? I roughly recall the vibe, but certainly not the specifics. I'm not even absolutely sure it was 2010. It may have been a year or three earlier. Frankly, other tech leaders I met around the same time, for instance Intel's now ex-CEO Pat Gelsinger, made more of an impac",
+          "publishedAt": "2026-12-23T16:58:10.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "14 Features GTA 6 Needs In 2027",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/videos/14-features-gta-6-needs-in-2027/",
+          "summary": "Grand Theft Auto 6 already has an incomprehensible amount of content, from its sprawling recreation of Florida to the countless activities, mysteries, secrets, and vehicles you can discover. While Rockstar Games has put an extraordinary amount of work into making Leonida feel like a living, breathing world, the developer has also said that GTA 6 could easily get much bigger, so what might future updates or expansions look like? Whether it’s expanding the ways we can interact with the world, giving us more reasons to get distracted from the main story, or bringing features from past entries tha",
+          "publishedAt": "2026-12-23T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/",
+          "summary": "\"It's here, it's happening. There's gonna be a ton of sh*t.\"",
+          "publishedAt": "2026-12-23T15:57:53.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Steam is a strip mall now",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now/",
+          "summary": "It's bad out there.",
+          "publishedAt": "2026-12-23T15:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "The Blood of Dawnwalker's volatile, intricate vampire realm helped make it one of 2026's most malleable RPGs",
           "source": "Rock Paper Shotgun",
@@ -131,157 +275,13 @@
           "publishedAt": "2026-12-22T21:29:00.000Z",
           "tag": "News",
           "_example": false
-        },
-        {
-          "title": "Lost Ark players, it's time to get ready for the big handover in January",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/mmo/lost-ark-players-its-time-to-get-ready-for-the-big-handover-in-january/",
-          "summary": "The MMO is changing hands in just a few weeks, and new publisher Smilegate wants everyone to know what to expect.",
-          "publishedAt": "2026-12-22T21:10:20.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "FTC sues Roblox over 'empty promises' about child safety",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/platforms/ftc-sues-roblox-over-empty-promises-about-child-safety/",
-          "summary": "The latest headache for Roblox and CEO David Baszucki alleges that despite its promises, the platform \"made deliberate design choices that prioritized user interaction and revenue over child safety.\"",
-          "publishedAt": "2026-12-22T19:57:44.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "2026 Saw Overwatch Become The King Of Hero Shooters All Over Again",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/2026-saw-overwatch-become-the-king-of-hero-shooters-all-over-again/",
-          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. There was a time when Overwatch was on top of the world. When the hero shooter launched back in 2016, it picked up Game of the Year awards at dozens of publications while attracting millions of players to Blizzard ’s beautifully imagined vision of the future. It was all anybody could talk about for months as new heroes were released, exciting seasonal events debuted, and the team-based formula made every match a joy. Although we might be accustomed to live-ser",
-          "publishedAt": "2026-12-22T19:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "xQc streams himself cloning someone else's game with AI, demonstrating why some indies no longer release demos",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/",
-          "summary": "Indie dev, who also uses AI, says it was \"discouraging\" to watch the streamer attempt to copy their game with AI.",
-          "publishedAt": "2026-12-22T18:40:04.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Star Citizen's Alpha 5.0 update is here just in time to suck up time you could be spending with friends and family over the holiday season",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season",
-          "summary": "Seems like December is a busy one for Cloud Imperium Games! Or at least for their trailer editors. Last week, they revealed that Star Citizen spinoff Squadron 42 actually has a release date . Shock horror! And now this week, and today specifically, they have released Star Citizen Alpha 5.0, just in time to help obsessives come up with a new reason to ignore their family over the holiday season for a game that happily charges you &pound;46,000 just for a few ships . Read more",
-          "publishedAt": "2026-12-22T18:39:50.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "You're all being too nice in Exodus' demo",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/youre-all-being-too-nice-in-exodus-demo/",
-          "summary": "Where are my rotters at?",
-          "publishedAt": "2026-12-22T18:15:51.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "After cancelling its planned demo over AI cloning fears, Drunken Goddess Reflux sells more than 3 million copies in just 2 weeks",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/strategy/after-cancelling-its-planned-demo-over-ai-cloning-fears-drunken-goddess-reflux-sells-more-than-3-million-copies-in-just-2-weeks/",
-          "summary": "It all seems to have worked out for the best.",
-          "publishedAt": "2026-12-22T17:32:35.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Nonlinearity is a big priority for the The Witcher 4's Kovir and Cintra arcs: 'Most of the things you won't have to do in [a] super special order'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/the-witcher/nonlinearity-is-a-big-priority-for-the-the-witcher-4s-kovir-and-cintra-arcs-most-of-the-things-you-wont-have-to-do-in-a-super-special-order/",
-          "summary": "\"Both arcs are adding to each other in a very important way.\"",
-          "publishedAt": "2026-12-22T17:24:08.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "After a mission gone wrong, you must escape from an increasingly burning woods in the magical, crunchy roguelike Dez Mil (10,000)",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/after-a-mission-gone-wrong-you-must-escape-from-an-increasingly-burning-woods-in-the-magical-crunchy-roguelike-dez-mil-10000",
-          "summary": "There is a fear I have that the way I occasionally frame certain games comes across as derogatory because I liken them to something perhaps widely considered ugly or gauche or some other pejorative. The thing is, I am incapable of such a thing. Instead, I am just an annoying contrarian who genuinely believes in the power of aesthetic funkiness being something worth revering. So allow me to show you Dez Mil (10,000), a roguelike that looks like a tiny, crunchy screenshot from a '90s magazine of a game that got cancelled and that's the only surviving image of it about failing a mission in enemy ",
-          "publishedAt": "2026-12-22T17:14:20.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Microsoft has dropped two new Bliss-inspired wallpapers to thank Windows 11 Insiders, but you can download them as themes, too",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/windows/microsoft-has-dropped-two-new-bliss-inspired-wallpapers-to-thank-windows-11-insiders-but-you-can-download-them-as-themes-too/",
-          "summary": "A little end of year gift.",
-          "publishedAt": "2026-12-22T16:07:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Long-running MMORPG Aion is shutting down in North America next year",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/mmo/long-running-mmorpg-aion-is-shutting-down-in-north-america-next-year/",
-          "summary": "The MMO first debuted in the States way back in 2009.",
-          "publishedAt": "2026-12-22T16:04:34.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "GameSpot&#8217;s Top 10 Games of 2026",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/videos/gamespots-top-10-games-of-2026/",
-          "summary": "Here's GameSpot's 10 best games of 2026, as told by the passionate people that love them so.",
-          "publishedAt": "2026-12-22T16:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Modders making Crusader Kings 3's The Elder Scrolls total conversion mod announce split from series in protest of Paradox's gen AI use",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use",
-          "summary": "Following Paradox's admission to using generative AI tools across their games' development, the team behind Crusader Kings 3 's Elder Scrolls total conversion mod, Elder Kings 2, have announced they will no longer be making compatibility patches. These updates were released following each new expansion for the medieval grand strategy game to make sure the mod worked with all the newly updated gubbins. Development of the mod will continue, but it will now fork down its own path and no longer account for what's included in new DLC and updates from Paradox. Read more",
-          "publishedAt": "2026-12-22T15:43:30.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "PlayStation socials delete nostalgic Christmas post after it's pointed out the incoming no-disk mandate has killed that experience for good",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/playstation-socials-delete-nostalgic-christmas-post-after-its-pointed-out-the-incoming-no-disk-mandate-has-killed-that-experience-for-good/",
-          "summary": "\"You're all completely out of touch.\"",
-          "publishedAt": "2026-12-22T14:29:12.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Halo: Combat Evolved's development will be adapted into a satirical comedy movie about how Bungie 'got swallowed whole by Microsoft and very nearly destroyed themselves'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/halo/halo-combat-evolveds-development-will-be-adapted-into-a-satirical-comedy-movie-about-how-bungie-got-swallowed-whole-by-microsoft-and-very-nearly-destroyed-themselves/",
-          "summary": "Halo'd has a writer and a star, but no director confirmed yet.",
-          "publishedAt": "2026-12-22T14:27:19.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Redditor builds $5 board that wakes their PC and TV with just the Steam Controller, and you can build it too",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/controllers/redditor-builds-usd5-board-that-wakes-their-pc-and-tv-with-just-the-steam-controller-and-you-can-build-it-too/",
-          "summary": "Just $5 to steal one of the Steam Machine's sweetest features.",
-          "publishedAt": "2026-12-22T13:44:09.000Z",
-          "tag": "News",
-          "_example": false
         }
       ]
     },
     {
       "id": "review",
       "title": "Reviews",
-      "generatedAt": "2026-12-23T12:00:30.000Z",
+      "generatedAt": "2026-12-24T12:00:00.000Z",
       "items": [
         {
           "title": "Tanuki: Pon’s Summer review – an adorable raccoon mends the world, one parcel at a time",
@@ -351,13 +351,13 @@
     {
       "id": "preview",
       "title": "Previews",
-      "generatedAt": "2026-12-23T12:00:30.000Z",
+      "generatedAt": "2026-12-24T12:00:00.000Z",
       "items": []
     },
     {
       "id": "dev",
       "title": "Game Dev",
-      "generatedAt": "2026-12-23T12:00:30.000Z",
+      "generatedAt": "2026-12-24T12:00:00.000Z",
       "items": [
         {
           "title": "Steam tightens rules around third-party events, eliminates Next Fest replacements",
@@ -446,51 +446,6 @@
           "url": "https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada",
           "summary": "The studio behind Hardspace: Shipbreaker and Minecraft Legends unionizes with over 90 percent of the vote in some provinces.",
           "publishedAt": "2026-12-17T16:08:39.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Panic lowers price of Playdate to $199",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/console/panic-lowers-price-of-playdate-to-199",
-          "summary": "A video game console getting cheaper in 2026 is a rare sight indeed.",
-          "publishedAt": "2026-12-16T21:15:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Report: Don't Nod's Lost Records: Bloom and Rage is being adapted for TV",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/report-don-t-nod-s-lost-records-gets-a-tv-series-adaptation",
-          "summary": "Lost Records: Bloom &amp; Rage is another of Don't Nod's narrative titles getting adapted for television.",
-          "publishedAt": "2026-12-16T20:10:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Report: The Game Awards asked for cash to keep leaked Star Wars remake trailer in broadcast",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/pc/report-after-leak-a-star-wars-remake-trailer-nearly-got-bumped-from-the-game-awards",
-          "summary": "Star Wars: Knights of the Old Republic was supposed to be first revealed at The Game Awards, but a leak almost bumped it from the show, and the publisher had to argue to put it back.",
-          "publishedAt": "2026-12-16T19:01:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "1047 Games shares candid postmortem of Splitgate, Empulse struggles",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/splitgate-developers-1047-games-reveal-they-are-still-around-in-postmortem-assessment",
-          "summary": "Thought to be closed after layoffs and the failure of Empulse, 1047 Games is still around and sharing details about its struggles.",
-          "publishedAt": "2026-12-16T18:15:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Savvy Games Group and Electronic Arts officially merge, with Andrew Wilson as CEO",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts",
-          "summary": "EA CEO Andrew Wilson will be in charge of the merged company, now called Savvy Entertainment.",
-          "publishedAt": "2026-12-16T17:09:02.000Z",
           "tag": "News",
           "_example": false
         }
