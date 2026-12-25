@@ -11,7 +11,7 @@
 # locked to EXPECTED_SHA.
 #
 # Usage: publish-via-gate.sh "<pr title>" <branch-slug>
-# Requires: git, gh (GH_TOKEN), jq, python3 (with PyYAML), GITHUB_REPOSITORY.
+# Requires: git, gh (GH_TOKEN), jq, python3, GITHUB_REPOSITORY.
 set -euo pipefail
 
 TITLE="${1:?usage: publish-via-gate.sh <title> <branch-slug>}"
@@ -64,10 +64,365 @@ discover_expected_pr_workflows() {
 import itertools, json, os, re, sys
 
 try:
-    import yaml
-except Exception as exc:
-    sys.stderr.write(f"PyYAML is required for fail-closed workflow discovery: {exc}\n")
-    sys.exit(1)
+    import yaml as _pyyaml
+except Exception:
+    _pyyaml = None
+
+if os.environ.get("GATE_FORCE_STDLIB_YAML") == "1":
+    _pyyaml = None
+
+QUOTE_STARTERS = {" ", "\t", ":", "-", "[", "{", ","}
+
+def parse_yaml_stdlib(text):
+    if "\x00" in text:
+        raise ValueError("NUL byte in YAML")
+    raw_lines = text.splitlines()
+
+    def strip_comment(s):
+        in_sq = False
+        in_dq = False
+        esc = False
+        for idx, ch in enumerate(s):
+            if esc:
+                esc = False
+                continue
+            if in_dq:
+                if ch == "\\":
+                    esc = True
+                elif ch == '"':
+                    in_dq = False
+            elif in_sq:
+                if ch == "'":
+                    in_sq = False
+            else:
+                prev = s[idx - 1] if idx > 0 else " "
+                if ch == '"' and prev in QUOTE_STARTERS:
+                    in_dq = True
+                elif ch == "'" and prev in QUOTE_STARTERS:
+                    in_sq = True
+                elif ch == "#" and (idx == 0 or s[idx - 1].isspace()):
+                    return s[:idx].rstrip()
+        if in_sq or in_dq:
+            raise ValueError(f"unclosed quote in line: {s!r}")
+        return s.rstrip()
+
+    def parse_scalar(tok):
+        tok = tok.strip()
+        if not tok:
+            return None
+        if tok.startswith('"') and tok.endswith('"') and len(tok) >= 2:
+            return bytes(tok[1:-1], "utf-8").decode("unicode_escape")
+        if tok.startswith("'") and tok.endswith("'") and len(tok) >= 2:
+            return tok[1:-1].replace("''", "'")
+        if tok[0] in ('"', "'", "[", "]", "{", "}"):
+            raise ValueError(f"malformed scalar or flow token: {tok!r}")
+        low = tok.lower()
+        if low == "true":
+            return True
+        if low == "false":
+            return False
+        if low in ("null", "~"):
+            return None
+        if tok.isdigit() or (tok.startswith("-") and tok[1:].isdigit()):
+            return int(tok)
+        return tok
+
+    def split_flow_items(inner):
+        items = []
+        buf = []
+        depth = 0
+        in_sq = False
+        in_dq = False
+        esc = False
+        for idx, ch in enumerate(inner):
+            if esc:
+                buf.append(ch)
+                esc = False
+                continue
+            if in_dq:
+                buf.append(ch)
+                if ch == "\\":
+                    esc = True
+                elif ch == '"':
+                    in_dq = False
+                continue
+            if in_sq:
+                buf.append(ch)
+                if ch == "'":
+                    in_sq = False
+                continue
+            prev = inner[idx - 1] if idx > 0 else " "
+            if ch == '"' and prev in QUOTE_STARTERS:
+                in_dq = True
+                buf.append(ch)
+            elif ch == "'" and prev in QUOTE_STARTERS:
+                in_sq = True
+                buf.append(ch)
+            elif ch in ("[", "{"):
+                depth += 1
+                buf.append(ch)
+            elif ch in ("]", "}"):
+                depth -= 1
+                if depth < 0:
+                    raise ValueError("unbalanced closing bracket")
+                buf.append(ch)
+            elif ch == "," and depth == 0:
+                items.append("".join(buf).strip())
+                buf = []
+            else:
+                buf.append(ch)
+        if in_sq or in_dq or depth != 0:
+            raise ValueError(f"unbalanced flow collection: {inner!r}")
+        tail = "".join(buf).strip()
+        if tail:
+            items.append(tail)
+        return items
+
+    def split_key_val(s):
+        in_sq = False
+        in_dq = False
+        esc = False
+        for idx, ch in enumerate(s):
+            if esc:
+                esc = False
+                continue
+            if in_dq:
+                if ch == "\\":
+                    esc = True
+                elif ch == '"':
+                    in_dq = False
+            elif in_sq:
+                if ch == "'":
+                    in_sq = False
+            else:
+                prev = s[idx - 1] if idx > 0 else " "
+                if ch == '"' and prev in QUOTE_STARTERS:
+                    in_dq = True
+                elif ch == "'" and prev in QUOTE_STARTERS:
+                    in_sq = True
+                elif ch == ":" and (idx + 1 == len(s) or s[idx + 1].isspace()):
+                    key = s[:idx].strip()
+                    if not key:
+                        raise ValueError(f"empty mapping key in {s!r}")
+                    return key, s[idx + 1:].strip()
+        raise ValueError(f"expected mapping key:value in {s!r}")
+
+    def parse_flow_or_scalar(val):
+        val = val.strip()
+        if val.startswith("["):
+            if not val.endswith("]"):
+                raise ValueError(f"unclosed flow sequence: {val!r}")
+            inner = val[1:-1].strip()
+            if not inner:
+                return []
+            return [parse_flow_or_scalar(x) for x in split_flow_items(inner)]
+        if val.startswith("{"):
+            if not val.endswith("}"):
+                raise ValueError(f"unclosed flow mapping: {val!r}")
+            inner = val[1:-1].strip()
+            if not inner:
+                return {}
+            out = {}
+            for part in split_flow_items(inner):
+                k, v = split_key_val(part)
+                if v == "":
+                    raise ValueError(f"missing value in flow mapping: {part!r}")
+                out[parse_scalar(k)] = parse_flow_or_scalar(v)
+            return out
+        return parse_scalar(val)
+
+    tokens = []
+    i = 0
+    n = len(raw_lines)
+    while i < n:
+        raw = raw_lines[i]
+        lead = raw[:len(raw) - len(raw.lstrip())]
+        if "\t" in lead:
+            raise ValueError("tab indentation is invalid in YAML")
+        cleaned = strip_comment(raw)
+        if not cleaned.strip():
+            i += 1
+            continue
+        if cleaned.strip() in ("---", "..."):
+            i += 1
+            continue
+        indent = len(cleaned) - len(cleaned.lstrip(" "))
+        content = cleaned.strip()
+        tokens.append((indent, content, i + 1))
+
+        val_candidate = ""
+        has_scalar_val = False
+        if content.startswith("- "):
+            sub = content[2:].strip()
+            if sub and sub[0] in ("|", ">") and all(c in "+-0123456789" for c in sub[1:]):
+                val_candidate = sub
+            else:
+                try:
+                    _, vc = split_key_val(sub)
+                    val_candidate = vc
+                    has_scalar_val = bool(vc) and not vc.startswith("[") and not vc.startswith("{")
+                except ValueError:
+                    has_scalar_val = True
+        else:
+            try:
+                _, vc = split_key_val(content)
+                val_candidate = vc
+                has_scalar_val = bool(vc) and not vc.startswith("[") and not vc.startswith("{")
+            except ValueError:
+                pass
+
+        if val_candidate and val_candidate[0] in ("|", ">") and all(c in "+-0123456789" for c in val_candidate[1:]):
+            i += 1
+            while i < n:
+                braw = raw_lines[i]
+                if not braw.strip():
+                    i += 1
+                    continue
+                bind = len(braw) - len(braw.lstrip(" "))
+                if bind <= indent:
+                    break
+                i += 1
+            continue
+        if has_scalar_val and not (val_candidate in (":",) or val_candidate.startswith(": ")):
+            j = i + 1
+            while j < n:
+                nraw = raw_lines[j]
+                if "\t" in nraw[:len(nraw) - len(nraw.lstrip())]:
+                    raise ValueError("tab indentation is invalid in YAML")
+                nclean = strip_comment(nraw)
+                if not nclean.strip():
+                    j += 1
+                    continue
+                nind = len(nclean) - len(nclean.lstrip(" "))
+                if nind <= indent:
+                    break
+                j += 1
+            i = j
+            continue
+        i += 1
+
+    if not tokens:
+        return None
+
+    pos = 0
+    total = len(tokens)
+
+    def parse_block(expected_indent):
+        nonlocal pos
+        if pos >= total:
+            return None
+        ind, content, _ = tokens[pos]
+        if ind < expected_indent:
+            return None
+        if content == "-" or content.startswith("- "):
+            return parse_seq(ind)
+        return parse_map(ind)
+
+    def parse_seq(seq_indent):
+        nonlocal pos
+        arr = []
+        while pos < total:
+            ind, content, lno = tokens[pos]
+            if ind < seq_indent:
+                break
+            if ind > seq_indent:
+                raise ValueError(f"unexpected indentation at line {lno}")
+            if not (content == "-" or content.startswith("- ")):
+                break
+            rest = content[1:].strip()
+            pos += 1
+            if not rest:
+                if pos < total and tokens[pos][0] > seq_indent:
+                    arr.append(parse_block(tokens[pos][0]))
+                else:
+                    arr.append(None)
+            elif rest[0] in ("|", ">") and all(c in "+-0123456789" for c in rest[1:]):
+                arr.append("<block>")
+            else:
+                is_kv = False
+                if not (rest.startswith('"') or rest.startswith("'") or rest.startswith("[") or rest.startswith("{")):
+                    try:
+                        k, v = split_key_val(rest)
+                        is_kv = True
+                    except ValueError:
+                        is_kv = False
+                if is_kv:
+                    item_map = {}
+                    k_parsed = parse_scalar(k)
+                    if v == "":
+                        if pos < total and tokens[pos][0] > seq_indent:
+                            item_map[k_parsed] = parse_block(tokens[pos][0])
+                        else:
+                            item_map[k_parsed] = None
+                    elif v[0] in ("|", ">") and all(c in "+-0123456789" for c in v[1:]):
+                        item_map[k_parsed] = "<block>"
+                    else:
+                        if v == ":" or v.startswith(": "):
+                            raise ValueError(f"invalid mapping value {v!r} at line {lno}")
+                        item_map[k_parsed] = parse_flow_or_scalar(v)
+                    if pos < total and tokens[pos][0] > seq_indent:
+                        sub_indent = tokens[pos][0]
+                        while pos < total and tokens[pos][0] == sub_indent and not (tokens[pos][1] == "-" or tokens[pos][1].startswith("- ")):
+                            _, sc, slno = tokens[pos]
+                            sk, sv = split_key_val(sc)
+                            sk_p = parse_scalar(sk)
+                            pos += 1
+                            if sv == "":
+                                if pos < total and tokens[pos][0] > sub_indent:
+                                    item_map[sk_p] = parse_block(tokens[pos][0])
+                                elif pos < total and tokens[pos][0] == sub_indent and (tokens[pos][1] == "-" or tokens[pos][1].startswith("- ")):
+                                    item_map[sk_p] = parse_seq(sub_indent)
+                                else:
+                                    item_map[sk_p] = None
+                            elif sv[0] in ("|", ">") and all(c in "+-0123456789" for c in sv[1:]):
+                                item_map[sk_p] = "<block>"
+                            else:
+                                if sv == ":" or sv.startswith(": "):
+                                    raise ValueError(f"invalid mapping value {sv!r} at line {slno}")
+                                item_map[sk_p] = parse_flow_or_scalar(sv)
+                    arr.append(item_map)
+                else:
+                    arr.append(parse_flow_or_scalar(rest))
+        return arr
+
+    def parse_map(map_indent):
+        nonlocal pos
+        mapping = {}
+        while pos < total:
+            ind, content, lno = tokens[pos]
+            if ind < map_indent:
+                break
+            if ind > map_indent:
+                raise ValueError(f"unexpected indentation at line {lno}: {content!r}")
+            if content == "-" or content.startswith("- "):
+                break
+            k, v = split_key_val(content)
+            k_parsed = parse_scalar(k)
+            pos += 1
+            if v == "":
+                if pos < total and tokens[pos][0] > map_indent:
+                    mapping[k_parsed] = parse_block(tokens[pos][0])
+                elif pos < total and tokens[pos][0] == map_indent and (tokens[pos][1] == "-" or tokens[pos][1].startswith("- ")):
+                    mapping[k_parsed] = parse_seq(map_indent)
+                else:
+                    mapping[k_parsed] = None
+            elif v[0] in ("|", ">") and all(c in "+-0123456789" for c in v[1:]):
+                mapping[k_parsed] = "<block>"
+            else:
+                if v == ":" or v.startswith(": "):
+                    raise ValueError(f"invalid mapping value {v!r} at line {lno}")
+                mapping[k_parsed] = parse_flow_or_scalar(v)
+        return mapping
+
+    res = parse_block(tokens[0][0])
+    if pos != total:
+        raise ValueError(f"unconsumed YAML content at line {tokens[pos][2]}")
+    return res
+
+def load_yaml_strict(raw_text):
+    if _pyyaml is not None:
+        return _pyyaml.safe_load(raw_text)
+    return parse_yaml_stdlib(raw_text)
 
 ALLOWED_PR_FILTER_KEYS = {"branches", "branches-ignore", "paths", "paths-ignore", "types"}
 DEFAULT_PR_TYPES = {"opened", "synchronize", "reopened"}
@@ -283,7 +638,7 @@ for entry in entries:
     except Exception as exc:
         fail(f"cannot read workflow {full}: {exc}")
     try:
-        doc = yaml.safe_load(raw_text)
+        doc = load_yaml_strict(raw_text)
     except Exception as exc:
         fail(f"invalid YAML in workflow {full}: {exc}")
     if not isinstance(doc, dict):

@@ -284,6 +284,9 @@ test('(4) workflow discovery fails closed on broken/unreadable files and evaluat
   assert.equal(realDisc.status, 0, realDisc.stderr);
   const parsedReal = JSON.parse(realDisc.stdout.trim());
   assert.deepEqual(parsedReal.workflows, EXPECTED_WORKFLOW_JOBS);
+  const stdlibReal = runDiscovery({ GATE_FORCE_STDLIB_YAML: '1' });
+  assert.equal(stdlibReal.status, 0, stdlibReal.stderr);
+  assert.deepEqual(JSON.parse(stdlibReal.stdout.trim()), parsedReal);
   assert.deepEqual(parsedReal.allowed_skip_workflow_jobs, []);
   assert.deepEqual(parsedReal.allowed_skip_external_checks, [{ app: 'coderabbitai', name: 'CodeRabbit' }]);
 
@@ -343,6 +346,8 @@ test('(4) workflow discovery fails closed on broken/unreadable files and evaluat
     fs.writeFileSync(path.join(wfDir, 'malformed.yml'), 'on: [pull_request\njobs: :\n');
     const badYamlRes = runDiscovery({ GATE_WF_DIR: wfDir, GATE_CHANGED_FILES_FILE: changedMatch });
     assert.notEqual(badYamlRes.status, 0, 'Malformed YAML workflow must fail closed');
+    const badYamlStdlib = runDiscovery({ GATE_WF_DIR: wfDir, GATE_CHANGED_FILES_FILE: changedMatch, GATE_FORCE_STDLIB_YAML: '1' });
+    assert.notEqual(badYamlStdlib.status, 0, 'Malformed YAML workflow must fail closed without PyYAML');
     fs.unlinkSync(path.join(wfDir, 'malformed.yml'));
 
     // Undecodable / unreadable workflow -> MUST fail closed (non-zero exit)
