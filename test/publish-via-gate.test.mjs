@@ -279,7 +279,7 @@ test('(3) head-SHA continuity and pre-merge PR state decisions execute actual Ba
       const pullFile = path.join(tmpDir, 'pull.json');
       if (pullObj === undefined) {
         fs.rmSync(pullFile, { force: true });
-      }} else if (pullObj === null) {
+      } else if (pullObj === null) {
         fs.writeFileSync(pullFile, '{malformed-json');
       } else {
         fs.writeFileSync(pullFile, JSON.stringify(pullObj));
