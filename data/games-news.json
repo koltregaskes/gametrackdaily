@@ -1,11 +1,164 @@
 {
-  "generated": "2026-12-24T12:00:00.000Z",
+  "generated": "2026-12-25T12:00:00.000Z",
   "feeds": [
     {
       "id": "gaming",
       "title": "Gaming News",
-      "generatedAt": "2026-12-24T12:00:00.000Z",
+      "generatedAt": "2026-12-25T12:00:00.000Z",
       "items": [
+        {
+          "title": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/",
+          "summary": "For the second year running, Razer's bagged the best gaming laptop crown.",
+          "publishedAt": "2026-12-25T12:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The first RPS Christmas Cracker 2026",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-first-rps-christmas-cracker-2026",
+          "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
+          "publishedAt": "2026-12-25T10:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Our Favorite Games Of 2026 (That Didn&#8217;t Make The Top 10)",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/our-favorite-games-of-2026-that-didnt-make-the-top-10/",
+          "summary": "Whether it's because not enough people played them, contentious designs that worked for some but not others, or because the competition was too damn good, not all of our favorite games made the made for our top 10 games of 2026 list.&nbsp; But that doesn't mean these games are unworthy of a spotlight, so below we've rounded up picks for more of our favorites. These are, individually, our favorite games of 2026 that didn't make the top 10, without any need to win over the wider group--which means you might find a game you really connect with here, too.&nbsp; Reanimal Available on PC, PS5, Xbox ",
+          "publishedAt": "2026-12-25T09:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
+          "summary": "What could possibly go wrong?",
+          "publishedAt": "2026-12-24T22:17:16.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
+          "summary": "That sounds like a challenge.",
+          "publishedAt": "2026-12-24T22:02:10.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
+          "summary": "The ambitious remake of the classic RPG might now actually come out within our lifetimes.",
+          "publishedAt": "2026-12-24T21:55:31.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Best Pets And Animal Companions In Video Games: 2026 Edition",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/best-video-game-pets-animals-2026-edition/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Pets. Everyone loves them, and video games give us plenty of opportunities to meet some unforgettable animal companions. This year's releases feature everything from furry felines and cool canines, to rambunctious rodents and even a few boss-like behemoths. Here’s our list of the best video game pets and animal companions in 2026. Grand Theft Auto 6 - Dolores In Grand Theft Auto 6 , the state of Leonida--a fictionalized version of Florida--has a vibrant ecosys",
+          "publishedAt": "2026-12-24T21:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Fortnite players get another $48 million in refunds from the US government",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
+          "summary": "The payout is the latest round of refunds to emerge from Epic's settlement with the FTC over COPPA violations and \"dark patterns.\"",
+          "publishedAt": "2026-12-24T19:33:04.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
+          "summary": "A staggering achievement in the loot-driven genre that feels years ahead of its contemporaries.",
+          "publishedAt": "2026-12-24T18:03:33.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb/",
+          "summary": "Scrib that one doon.",
+          "publishedAt": "2026-12-24T18:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/",
+          "summary": "The ruling also forbids Meta from using recordings of citizens in the country to train AI.",
+          "publishedAt": "2026-12-24T17:36:37.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Mixtape Is A Reminder That You Never Really Stop Growing Up",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/mixtape-is-a-reminder-that-you-never-really-stop-growing-up/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Growing up in a small town in the middle of nowhere comes with a special kind of grief. You want so desperately to graduate high school, move out, and become your own person in the real world, but that also means leaving behind everything that once shaped you. It’s a bitter experience that many young people go through, and as a society we often discount the grief associated with our upbringing becoming a distant memory while pursuing a nebulous future. There i",
+          "publishedAt": "2026-12-24T17:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "2026 was the year I got into MOBAs, but only one managed to stick",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick/",
+          "summary": "Deadlock is overcomplicated and confusing. It's also the only MOBA I've ever enjoyed.",
+          "publishedAt": "2026-12-24T17:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Best 2026 Games No One Is Talking About",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/videos/the-best-2026-games-no-one-is-talking-about/",
+          "summary": "The GameSpot staff shares some of their favorite games that not enough people are talking about in 2026 including Tomadachi Life: Living the Dream, Queen's Domain and more!",
+          "publishedAt": "2026-12-24T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games/",
+          "summary": "Consider this our apology for 2025.",
+          "publishedAt": "2026-12-24T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Marathon Drops To Its Lowest Price Just Weeks After Its Major PvE Update",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/marathon-drops-to-its-lowest-price-just-weeks-after-its-major-pve-update/",
+          "summary": "Marathon was easily one of my favorite games earlier this year, until suddenly, it wasn’t. While extraction shooter rival Arc Raiders felt like a PvE survival game with PvP potential, its focus on the former made dropping into matches feel less terrifying and made me more likely to bring in stronger gear. Marathon is much more competitive, and the result is that, after some time, you may not want to risk your hard-earned loot. However, with the new PvE-focused Expeditions mode out now, it’s better than ever, and you can grab it at its lowest price yet to celebrate. I have a fair amount of play",
+          "publishedAt": "2026-12-24T15:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year/",
+          "summary": "With the software and hardware sewn up it looked like a done deal, but the only pieces of Valve tech you can buy today are the ones you really shouldn't.",
+          "publishedAt": "2026-12-24T14:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "Mortal Shell 2 is a crushing action-RPG triumph, and our favourite game of 2026",
           "source": "Rock Paper Shotgun",
@@ -122,166 +275,13 @@
           "publishedAt": "2026-12-23T16:58:10.000Z",
           "tag": "News",
           "_example": false
-        },
-        {
-          "title": "14 Features GTA 6 Needs In 2027",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/videos/14-features-gta-6-needs-in-2027/",
-          "summary": "Grand Theft Auto 6 already has an incomprehensible amount of content, from its sprawling recreation of Florida to the countless activities, mysteries, secrets, and vehicles you can discover. While Rockstar Games has put an extraordinary amount of work into making Leonida feel like a living, breathing world, the developer has also said that GTA 6 could easily get much bigger, so what might future updates or expansions look like? Whether it’s expanding the ways we can interact with the world, giving us more reasons to get distracted from the main story, or bringing features from past entries tha",
-          "publishedAt": "2026-12-23T16:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "AI is to videogames what Ozempic is to Hollywood celebs, says Cliff Bleszinski: 'Everyone's doing it, no one is admitting it'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/ai-is-to-videogames-what-ozempic-is-to-hollywood-celebs-says-cliff-bleszinski-everyones-doing-it-no-one-is-admitting-it/",
-          "summary": "\"It's here, it's happening. There's gonna be a ton of sh*t.\"",
-          "publishedAt": "2026-12-23T15:57:53.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Steam is a strip mall now",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/platforms/steam-is-a-strip-mall-now/",
-          "summary": "It's bad out there.",
-          "publishedAt": "2026-12-23T15:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The Blood of Dawnwalker's volatile, intricate vampire realm helped make it one of 2026's most malleable RPGs",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-blood-of-dawnwalkers-volatile-intricate-vampire-realm-helped-make-it-one-of-2026s-most-malleable-rpgs",
-          "summary": "Egads. More vampires ? And this time you're feeling the thirst yourself: a craving for hot, sweet vein juice, with a strength matched only by your desire to go pick up mum and dad from their unplanned dungeon holiday. Best be quick about it, though. You've only got 30 days. It's The Blood of Dawnwalker ! Read more",
-          "publishedAt": "2026-12-23T12:00:30.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Best cheap PC controller deals",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/controllers/best-cheap-pc-controller-deals/",
-          "summary": "Kick back and ditch the mouse and keyboard with these gamepad deals.",
-          "publishedAt": "2026-12-23T11:23:38.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Gaming keyboard deals",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/gaming-keyboards/best-gaming-keyboard-deals-your-choice-of-thocky-chocky-or-clicky/",
-          "summary": "We test a lot of gaming keyboards, so let's find you a good deal on one.",
-          "publishedAt": "2026-12-23T11:22:47.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Hollow Knight: Silksong's next expansion Steelslayer sees Hornet hunted by mysterious assassins",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins",
-          "summary": "Hollow Knight: Silksong is still damp from its recent, rather enjoyable paddle in the Sea of Sorrow expansion , but devs Team Cherry have just revealed the next one: Steelslayer . Promising \"lethal boss fights, new tools to expand your arsenal, awesome new music from Chris [Larkin],\" and more besides, it's releasing next year and will - like Sea of Sorrow - cost nada. Read more",
-          "publishedAt": "2026-12-23T11:17:20.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The best gaming headset deals today - the biggest discounts at Amazon, Newegg, Best Buy and beyond",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/gaming-headsets/the-best-gaming-headset-deals-today-the-biggest-discounts-at-amazon-newegg-best-buy-and-beyond/",
-          "summary": "Don't underestimate how much more immersive a good headset can make your games.",
-          "publishedAt": "2026-12-23T11:00:59.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "After Ace Combat 8, all I want is more time in the cockpit",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/after-ace-combat-8-all-i-want-is-more-time-in-the-cockpit/",
-          "summary": "It's better up there.",
-          "publishedAt": "2026-12-23T11:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Gaming mouse deals 2026",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/gaming-mice/gaming-mouse-deals-the-biggest-discounts-on-logitech-razer-and-corsair-gaming-mice/",
-          "summary": "A new squeaker makes a big difference to your gaming setup.",
-          "publishedAt": "2026-12-23T10:56:07.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The Best Games You Missed In 2026",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/the-best-games-you-missed-in-2026/",
-          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. The way in which we all discover games continues to evolve, particularly in an era where Steam and other storefronts are bursting at the seams with new releases each and every day. While we hope you can discover something new you love in our top 10 and personal favorites lists, we would be remiss to not call attention to many of the other, lesser-known games you might never have heard of. With that in mind, we set out to compile a list of what we deem to be hi",
-          "publishedAt": "2026-12-23T09:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "My favorite game this year is a timely reminder about the importance of human connection",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/",
-          "summary": "Art is an attempt to connect, and I'm thankful I answered Schrödinger's Call.",
-          "publishedAt": "2026-12-23T03:49:40.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
-          "summary": "The sort of casual FPS that's become far too rare.",
-          "publishedAt": "2026-12-23T00:27:32.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The 6 things we want most from GTA 6 Online",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
-          "summary": "Like proximity chat, proper criminal networks, and absolutely zero flying motorcycles.",
-          "publishedAt": "2026-12-23T00:18:56.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Forbidden Solitaire Is A Retro-Tinged Clean-&#8216;Em-Up Masquerading As Horror",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/forbidden-solitaire-is-a-retro-tinged-clean-em-up-masquerading-as-horror/",
-          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Crafted in the vein of ‘90s-era analog horror, the garishly purple, gratuitous B-movie gore of Forbidden Solitaire, alongside its menacing synths, are delightfully nostalgic. Even though it barely resembles games like Phantasmagoria and The 11th Hour mechanically, Forbidden Solitaire bears the campy horror graphics of these games, which are wonderfully exacerbated by the era’s technical limitations. Think low-res maggots crawling out of decaying bodies, gems t",
-          "publishedAt": "2026-12-22T23:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Ryn: And the Thread of Life is a metroidvania wearing the skin of a PS2 platformer, and once some loose ends are tied up, it might be a good combo of the two",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/ryn-and-the-thread-of-life-is-a-metroidvania-wearing-the-skin-of-a-ps2-platformer-and-once-some-loose-ends-are-tied-up-it-might-be-a-good-combo-of-the-two",
-          "summary": "There are few things I'm a mark for, but one of them is most definitely when a game reminds of my childhood PS2 games of yore that's Chappie style. Today's edition of that belongs to Ryn: And the Thread of Life, which on its surface looks like a blend between the likes of Kingdom Hearts , Jak and Daxter and Sly Cooper, but underneath is actually a metroidvania . Read more",
-          "publishedAt": "2026-12-22T22:51:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Schnudergoof is a beautifully incomprehensible collage of Y2K notebook drawings and the early internet viewed through the lens of a phone with demonic secrets",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets",
-          "summary": "There's a particular flavour of the internet that some of the oldheads reading this might be familiar with, but one that will be utterly mysterious to younger readers. It was that 2000s era of the internet, where it was becoming a lot more ubiquitous in the home, and teenagers would be warned by their parents not to talk to strangers and login to their favourite Sonic the Hedgehog forum and do it anyway. That's sort of what Schnudergoof is about, if it were also about finding a phone full of demonic secrets and being tasked with eating god. Read more",
-          "publishedAt": "2026-12-22T21:29:00.000Z",
-          "tag": "News",
-          "_example": false
         }
       ]
     },
     {
       "id": "review",
       "title": "Reviews",
-      "generatedAt": "2026-12-24T12:00:00.000Z",
+      "generatedAt": "2026-12-25T12:00:00.000Z",
       "items": [
         {
           "title": "Tanuki: Pon’s Summer review – an adorable raccoon mends the world, one parcel at a time",
@@ -351,14 +351,23 @@
     {
       "id": "preview",
       "title": "Previews",
-      "generatedAt": "2026-12-24T12:00:00.000Z",
+      "generatedAt": "2026-12-25T12:00:00.000Z",
       "items": []
     },
     {
       "id": "dev",
       "title": "Game Dev",
-      "generatedAt": "2026-12-24T12:00:00.000Z",
+      "generatedAt": "2026-12-25T12:00:00.000Z",
       "items": [
+        {
+          "title": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
+          "summary": "From Wordle to Connections to Crossplay, the New York Times has made brain games a part of their media business.",
+          "publishedAt": "2026-12-24T15:34:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "Steam tightens rules around third-party events, eliminates Next Fest replacements",
           "source": "Game Developer",
@@ -410,42 +419,6 @@
           "url": "https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report",
           "summary": "GDC's new report shares insights from studios and publishers on the front lines of combatting hackers and cheaters.",
           "publishedAt": "2026-12-18T16:03:06.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Head of Halo Studios Pierre Hintze is departing the company",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/console/report-head-of-halo-studios-pierre-hintze-is-departing-the-company",
-          "summary": "Update: Hintze is being replaced by Halo Studios executive producer Damon Conn and director of operations Angela Hession.",
-          "publishedAt": "2026-12-17T19:45:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Myst creator Rand Miller retires, Cyan Worlds taps new CEO",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo",
-          "summary": "Rand co-founded the company in 1987 and has been its CEO ever since.",
-          "publishedAt": "2026-12-17T19:01:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "GameMaker restructures, lays off undisclosed number of staff",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/gamemaker-restructures-lays-off-undisclosed-number-of-staff",
-          "summary": "The company behind the long-running engine is laying off workers as a &quot;necessary step&quot; in changing its business model.",
-          "publishedAt": "2026-12-17T17:31:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Blackbird Interactive unionizes with CWA Canada",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada",
-          "summary": "The studio behind Hardspace: Shipbreaker and Minecraft Legends unionizes with over 90 percent of the vote in some provinces.",
-          "publishedAt": "2026-12-17T16:08:39.000Z",
           "tag": "News",
           "_example": false
         }
