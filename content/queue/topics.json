@@ -1,0 +1,44 @@
+[
+  {
+    "day": 1,
+    "slug": "how-to-compare-a-patch-note-with-a-player-s-actual-experience",
+    "title": "How to compare a patch note with a player's actual experience",
+    "source_to_consult": "data/games-news.json"
+  },
+  {
+    "day": 2,
+    "slug": "what-makes-a-demo-useful-before-a-game-s-launch",
+    "title": "What makes a demo useful before a game's launch",
+    "source_to_consult": "data/games-news.json"
+  },
+  {
+    "day": 3,
+    "slug": "how-a-release-calendar-handles-delays-and-early-access",
+    "title": "How a release calendar handles delays and early access",
+    "source_to_consult": "data/games-news.json"
+  },
+  {
+    "day": 4,
+    "slug": "a-practical-reading-guide-for-performance-patch-notes",
+    "title": "A practical reading guide for performance patch notes",
+    "source_to_consult": "data/games-news.json"
+  },
+  {
+    "day": 5,
+    "slug": "what-a-controller-update-means-for-accessibility",
+    "title": "What a controller update means for accessibility",
+    "source_to_consult": "data/games-news.json"
+  },
+  {
+    "day": 6,
+    "slug": "how-studios-document-a-save-file-migration",
+    "title": "How studios document a save-file migration",
+    "source_to_consult": "data/games-news.json"
+  },
+  {
+    "day": 7,
+    "slug": "how-to-evaluate-changes-to-matchmaking-from-public-evidence",
+    "title": "How to evaluate changes to matchmaking from public evidence",
+    "source_to_consult": "data/games-news.json"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "site": "gametrackdaily",
+  "name": "GameTrackDaily",
+  "url": "https://koltregaskes.github.io/gametrackdaily/",
+  "queue": "content/queue",
+  "format": "static",
+  "landing": "news.html",
+  "topic_source": "data/games-news.json",
+  "cadence": "daily",
+  "auto_publish": false,
+  "pangram_max_ai_probability": null
+}
