@@ -1,11 +1,137 @@
 {
-  "generated": "2026-12-25T12:00:00.000Z",
+  "generated": "2026-12-26T10:00:00.000Z",
   "feeds": [
     {
       "id": "gaming",
       "title": "Gaming News",
-      "generatedAt": "2026-12-25T12:00:00.000Z",
+      "generatedAt": "2026-12-26T10:00:00.000Z",
       "items": [
+        {
+          "title": "The second RPS Christmas Cracker 2026",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-second-rps-christmas-cracker-2026",
+          "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
+          "publishedAt": "2026-12-26T10:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Love Eternal Has One Of The Best (And Weirdest) Genre Mash Ups Of 2026",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/love-eternal-has-one-of-the-best-and-weirdest-genre-mash-ups-of-2026/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Of all the memorable and moving games this year, whether indie or AAA, nothing stood out to me quite like Love Eternal. Developed by Ysbird Games and brlka, it's an unassuming (yet extremely challenging) puzzle platformer on the surface. But as I laboriously made my way through its roughly four-hour run time, it became apparent that Love Eternal offers a significantly deeper and much more odd experience than I could have ever been prepared for. Spoilers ahead ",
+          "publishedAt": "2026-12-26T09:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "What are we all playing this weekend?",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/what-are-we-all-playing-this-weekend-414",
+          "summary": "Will the weather hold as a cold crisp day suitable for a long woodland walk followed by cups of tea and lashings of leftovers or will it be a downpour that forces a day of indoor activities, such as puzzles and lashings of leftovers? It is the eternal Boxing Day question. While either outcome is excellent, this year I am leaning towards the former. There have been many deskbound days in recent months and I want to get out among some trees. Better still if it's in the window where it's okay to nod a hello to a stranger and wish them a merry Christmas. Read more",
+          "publishedAt": "2026-12-26T08:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Boxing Day PC gaming deals 2026",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
+          "summary": "The Boxing Day sales are the next event on the merry-go-round of endless capitalism.",
+          "publishedAt": "2026-12-25T20:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Genuine question: does anyone really care about DLSS 5 now?",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
+          "summary": "From an AI pariah to a graphics feature most will never think about again.",
+          "publishedAt": "2026-12-25T18:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
+          "summary": "I was totally captivated by this game's warmth and charm this year.",
+          "publishedAt": "2026-12-25T18:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "A WoW: Forever Snowstorm Reminded Me What Makes Blizzard&#8217;s MMO Special",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/a-wow-forever-snowstorm-reminded-me-what-makes-blizzards-mmo-special/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. I've adventured through the dwarven lands of Dun Morogh in World of Warcraft dozens of times in the last 20 years. I know its hills, caves, and people like the back of my hand. I know where every quest item can be found and what enemies to fight on my journey through the dwarf and gnome starting zone. Until just a few months ago, I didn't think there would ever be anything new there to see. But I was wrong. Developer Blizzard still had more to show me with the",
+          "publishedAt": "2026-12-25T17:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "James' most anticipated PC games for 2027",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/james-most-anticipated-pc-games-for-2027",
+          "summary": "Merry Christmas, happy holidays, and a big ol' RPS welcome back to our annual Most Anticipated series, where we discuss the PC games we're looking forward to next year (while silently hoping that technological rampancy and ecological devastation don't burn out the planet before we can download them on Steam). Last year , fearful of unforeseen delays, I only picked games with relatively solid-seeming 2026 release dates. It's not a treehouse-wide rule but this time I'm inclined to revert to a more inclusive approach . TBCs, TBDs, get in here. We're going anticipating . Read more",
+          "publishedAt": "2026-12-25T17:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
+          "summary": "Big Walk would not have hit the same if it went all-in on replay value.",
+          "publishedAt": "2026-12-25T17:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The RPS Selection Box: Julian's bonus games of the year 2026",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-julians-bonus-games-of-the-year-2026",
+          "summary": "I don't want to say a bad word about the RPS team, but they're really forcing my hand. After all, what am I supposed to do? The bastards chose barely any of the same Advent Calendar picks as me, leaving my excellent taste languishing in the cupboards while they served up words on Mortal Shell 2 , The Blood of Dawnwalker , and Resident Evil: Requiem . A pox on their picks, it's time to recognise the real gems of 2026. Read more",
+          "publishedAt": "2026-12-25T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
+          "summary": "Trying to avoid it has become almost impossible, but I ain't giving up.",
+          "publishedAt": "2026-12-25T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
+          "summary": "My favorite hardware this year would have to be the Ugreen NASync DXP4800 Pro.",
+          "publishedAt": "2026-12-25T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The creators of Doom, Duke Nukem, Esoteric Ebb and more share their fondest PC gaming Christmas memories: 'I think that's when I realized games could be more than just games'",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/gaming-industry/the-creators-of-doom-duke-nukem-esoteric-ebb-and-more-share-their-fondest-pc-gaming-christmas-memories-i-think-thats-when-i-realized-games-could-be-more-than-just-games/",
+          "summary": "Disk Cleanup is getting festive.",
+          "publishedAt": "2026-12-25T15:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "PC Gamer Hardware Awards: The best PC controller of 2026 is... the GameSir Nova Lite 2",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/hardware/controllers/pc-gamer-hardware-awards-the-best-pc-controller-of-2026-is-the-gamesir-nova-lite-2/",
+          "summary": "A win for budget gear.",
+          "publishedAt": "2026-12-25T14:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16",
           "source": "PC Gamer",
@@ -149,139 +275,13 @@
           "publishedAt": "2026-12-24T15:00:00.000Z",
           "tag": "News",
           "_example": false
-        },
-        {
-          "title": "I foolishly thought Valve's full ecosystem might just complete PC gaming this year",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/i-foolishly-thought-valves-full-ecosystem-might-just-complete-pc-gaming-this-year/",
-          "summary": "With the software and hardware sewn up it looked like a done deal, but the only pieces of Valve tech you can buy today are the ones you really shouldn't.",
-          "publishedAt": "2026-12-24T14:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Mortal Shell 2 is a crushing action-RPG triumph, and our favourite game of 2026",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/mortal-shell-2-is-a-crushing-action-rpg-triumph-and-our-favourite-game-of-2026",
-          "summary": "It all comes down to this. Picking our top PC game of the year has taken 70 votes, dozens of contenders, and about two months of treehouse arguments, but the time has come to see what emerges from the blinding white light of this final Advent Calendar door. Join us, then, as we rest a crown of flowers upon the magnificent head of... Mortal Shell 2 ! Read more",
-          "publishedAt": "2026-12-24T12:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Fire Emblem: Fortune&#8217;s Weave Changed How I Think About My Army",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/fire-emblem-fortunes-weave-changed-how-i-think-about-my-army/",
-          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. I usually reset Fire Emblem battles the moment a character falls. I've spent too much time getting to know my soldiers and building relationships between them to let a careless mistake take someone away. But when Guzran died in Fortune's Weave, I let him stay dead. He was a mercenary who had joined my army to fight for his keep, and I hadn't spent much time getting to know him. When he fell in battle, it felt like a fitting end for someone who had made a livin",
-          "publishedAt": "2026-12-24T11:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Valve is terrorising its own MOBA with game-breaking items",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/moba/valve-is-terrorising-its-own-moba-with-game-breaking-items/",
-          "summary": "The naughty elves have run amok in Deadlock.",
-          "publishedAt": "2026-12-24T10:39:11.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/",
-          "summary": "This is my boomstick. No, trust me.",
-          "publishedAt": "2026-12-24T01:58:48.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "2026 Was A Golden Year For Warhammer 40K Games",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/2026-was-a-golden-year-for-warhammer-40k-games/",
-          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. 2026 had no shortage of great games, with industry heavyweights like The Legend of Zelda: Ocarina of Time remake and Grand Theft Auto 6 making for a standout year. But it was also a banner year for one franchise in particular: Warhammer 40,000. Warhammer 40K video game adaptations have been a staple of the industry for decades. Games from the early '90s like Space Crusade and Space Hulk adapted the tabletop wargames of Games Workshop's gothic space opera into ",
-          "publishedAt": "2026-12-24T00:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
-          "summary": "It had 87% positive user reviews, so it was probably one of the good ones.",
-          "publishedAt": "2026-12-23T23:59:30.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Brotato suspends Steam Workshop support because of malicious mods being made with AI: 'We feared for the safety of Brotato modded players'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/ai/brotato-suspends-steam-workshop-support-because-of-malicious-mods-being-made-with-ai-we-feared-for-the-safety-of-brotato-modded-players/",
-          "summary": "The suspension is temporary, but going forward Brotato mods will have to be approved by the game's developers before they're made available to the public.",
-          "publishedAt": "2026-12-23T19:48:39.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Team Cherry delivers for the holidays: A new Silksong expansion is coming next year",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/team-cherry-delivers-for-the-holidays-a-new-silksong-expansion-is-coming-next-year/",
-          "summary": "Steelslayer, like Sea of Sorrow before it, will be free for all players.",
-          "publishedAt": "2026-12-23T18:29:09.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Elon Musk said he'd produce a 'great AI-generated game' by the end of this year. Where's it at?",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/software/ai/elon-musk-said-hed-produce-a-great-ai-generated-game-by-the-end-of-this-year-wheres-it-at/",
-          "summary": "There's been a lot of talk about the potential of AI this year, but talk is cheap.",
-          "publishedAt": "2026-12-23T17:42:30.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "PlatinumGames finally gives an official update on Hideki Kamiya's Project GG, and it's not good",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/action/platinumgames-finally-gives-an-official-update-on-hideki-kamiyas-project-gg-and-its-not-good/",
-          "summary": "The first update since Project GG was announced nearly seven years ago may also be its last.",
-          "publishedAt": "2026-12-23T17:23:59.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Now-deleted monster that became an accidental Final Fantasy 14 hero memorialized with new merch",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/final-fantasy/now-deleted-monster-that-became-an-accidental-final-fantasy-14-hero-memorialized-with-new-merch/",
-          "summary": "The creature known as \".\" now has an official T-shirt.",
-          "publishedAt": "2026-12-23T17:14:57.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Horsey Game Is The Most Human Game Of 2026",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/horsey-game-is-the-most-human-game-of-2026/",
-          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. I’m sick of reading about AI, and I’m sick of writing about AI, but there is no way to talk about 2026 in gaming without mentioning it. From hastily generated clones of indie hits flooding online stores to AAA studios getting caught cutting corners with sloppy generative AI, games both big and little could not escape the pull of AI. Many browser games that popped up this year, like Krillion, have some telltale signs of “vibe coding” in both gameplay and UI. Fu",
-          "publishedAt": "2026-12-23T17:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Nvidia's political melodrama makes more sense when you look at how it's sold graphics cards for the past 20 years",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/nvidias-political-melodrama-makes-more-sense-when-you-look-at-how-its-sold-graphics-cards-for-the-past-20-years",
-          "summary": "Way back around 2010, I was at a roundtable discussion with another six or seven lowly tech hacks and a certain Jensen Huang. Location? A glassy conference centre meeting room in San Francisco. Other details? Pretty hazy, I shall not claim otherwise. Was Huang clad in his now signature leathers? I don't think so. What did he say? I roughly recall the vibe, but certainly not the specifics. I'm not even absolutely sure it was 2010. It may have been a year or three earlier. Frankly, other tech leaders I met around the same time, for instance Intel's now ex-CEO Pat Gelsinger, made more of an impac",
-          "publishedAt": "2026-12-23T16:58:10.000Z",
-          "tag": "News",
-          "_example": false
         }
       ]
     },
     {
       "id": "review",
       "title": "Reviews",
-      "generatedAt": "2026-12-25T12:00:00.000Z",
+      "generatedAt": "2026-12-26T10:00:00.000Z",
       "items": [
         {
           "title": "Tanuki: Pon’s Summer review – an adorable raccoon mends the world, one parcel at a time",
@@ -351,13 +351,13 @@
     {
       "id": "preview",
       "title": "Previews",
-      "generatedAt": "2026-12-25T12:00:00.000Z",
+      "generatedAt": "2026-12-26T10:00:00.000Z",
       "items": []
     },
     {
       "id": "dev",
       "title": "Game Dev",
-      "generatedAt": "2026-12-25T12:00:00.000Z",
+      "generatedAt": "2026-12-26T10:00:00.000Z",
       "items": [
         {
           "title": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
@@ -383,42 +383,6 @@
           "url": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
           "summary": "A lawsuit that sought to force Sony to refund customers who paid tariff prices for PlayStation 5 consoles has been dismissed by a US judge.",
           "publishedAt": "2026-12-22T17:35:50.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "007 First Light sequel announced in conjunction with Amazon MGM",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/007-first-light-sequel-announced-in-conjunction-with-amazon-mgm",
-          "summary": "A sequel to the 2026 title has already been announced, developed by IO Interactive in cooperation with Amazon MGM.",
-          "publishedAt": "2026-12-18T19:30:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Sony CEO says the company is not rushing its next-generation consoles",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/sony-ceo-says-the-company-is-not-rushing-to-next-generation",
-          "summary": "Despite all indications that a PlayStation 6 is in the works, Sony's CEO is making statements that the company is choosing to take a generational transition more slowly.",
-          "publishedAt": "2026-12-18T18:42:07.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "'It's fine if they all leave:' RGG studio head dismisses growing female fanbase in livestream appearance",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance",
-          "summary": "Masayoshi Yokoyama says he doesn’t want to pander to any gender, but for some reason singled out women in doing so.",
-          "publishedAt": "2026-12-18T16:45:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Give yourself a game security primer with GDC's anti-cheat report",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/programming/give-yourself-a-game-security-primer-with-gdc-s-anti-cheat-report",
-          "summary": "GDC's new report shares insights from studios and publishers on the front lines of combatting hackers and cheaters.",
-          "publishedAt": "2026-12-18T16:03:06.000Z",
           "tag": "News",
           "_example": false
         }
