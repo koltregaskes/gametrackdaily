@@ -1,11 +1,83 @@
 {
-  "generated": "2026-12-26T10:00:00.000Z",
+  "generated": "2026-12-27T10:00:00.000Z",
   "feeds": [
     {
       "id": "gaming",
       "title": "Gaming News",
-      "generatedAt": "2026-12-26T10:00:00.000Z",
+      "generatedAt": "2026-12-27T10:00:00.000Z",
       "items": [
+        {
+          "title": "The third RPS Christmas Cracker 2026",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-third-rps-christmas-cracker-2026",
+          "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
+          "publishedAt": "2026-12-27T10:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "007 First Light Reaffirms IO Interactive Is The Best In The Business At One Very Particular Thing",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/007-first-light-reaffirms-io-interactive-is-the-best-in-the-business-at-one-very-particular-thing/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Over the last 60 years, James Bond on-screen has been known for martinis (shaken, not stirred), the Walther PPK, and pithy one-liners after punching out yet another disposable goon. But he's also inseparable from his fashion, outfitted in the finest designer suits and immaculately tailored tuxedos. IO Interactive is a studio with plenty of experience with men's fashion. They spent the last 26 years outfitting the Hitman series’ ever-stylish Agent 47 in various",
+          "publishedAt": "2026-12-27T09:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "My Favorite Gaming Adventure Of The Year Is One You&#8217;ll Never Experience",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/my-favorite-gaming-adventure-of-the-year-is-one-youll-never-experience/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Everyone will have a different experience with Big Walk. Despite being set on identical islands with identical puzzles, every group that steps out into the Australia-inspired wilderness will leave with wholly unique stories and experiences formed along the way. What makes Big Walk stand out is just how much of it is designed with this concept in mind. It's a cooperative puzzle adventure, but that's secondary to its purpose as a shared second space for you and ",
+          "publishedAt": "2026-12-26T23:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Jason Goes On A Shopping (Robbing) Spree in GTA 6 &#8211; Leonida Man: Episode 4",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/videos/jason-goes-on-a-shopping-robbing-spree-in-gta-6-leonida-man-episode-4/",
+          "summary": "The Leonida Man is back, and it’s finally time to lock in his fit. Join Jake, Rob, and Jason as they rob the hardworking citizens of Vice City while hunting for the perfect wardrobe.",
+          "publishedAt": "2026-12-26T19:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Best Thing About GTA 6 Is That It Sounds Like Home",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/the-best-thing-about-gta-6-is-that-it-sounds-like-home/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. \"We got El Alfa in GTA 6 ,\" I texted my older brother. \"Oh my god and Elvis Crespo.\" These names might mean nothing to most people, but they mean the world to me and people like me. And I cannot tell you how shocking and deeply moving it's been to see (or rather, hear) both these artists and their work outside of the relatively small bubble of my own culture. In what is perhaps the warmest feeling a game has given me all year, listening to the Latin radio stat",
+          "publishedAt": "2026-12-26T19:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The RPS Selection Box: Callum's bonus games of the year 2026",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-callum-bonus-games-of-the-year-2026",
+          "summary": "And so we reach the end of another year. I must say, it's not been my best in terms of gaming efficiency. I played all sorts for guides, and found myself finishing very little of what I'd pick up. Largely because I forgot I was playing them in the first place the moment the scent of the next shiny new game wafted in my direction. At the same time, I sank hundreds of hours into games I never figured I'd love so much. I'm looking at you, Mewgenics . And don't think you're off the hook, Satisfactory , which everyone should feel very lucky didn't come out this year. You were spared from a truly le",
+          "publishedAt": "2026-12-26T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Titanfall 2&#8217;s VR Mod Is The Best VR Game I&#8217;ve Ever Played",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/titanfall-2s-vr-mod-is-the-best-vr-game-ive-ever-played/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. I am laying on the floor of my best friend's living room, feeling every second of my 35 years. I have just spent the last two hours piloting a Titan. I have thrown up from motion sickness, but thankfully, only once. My neck hurts, my arms are sore, and as I stare up at the ceiling fan, dizzy, I am questioning the life choices that got me here.&nbsp; But I'm certainly not regretting them. I've just spent the last few hours deeply immersed in Titanfall 2 VR : a ",
+          "publishedAt": "2026-12-26T15:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The RPS 100: Reader Edition (2026) - your favourite games of all time",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-rps-100-reader-edition-2025-your-favourite-games-of-all-time-1",
+          "summary": "Welcome to the fourth RPS 100: Reader Edition. Coming hot on the tails of our staff rundown of the best PC games of all time , this is your opportunity to tell us what we got wrong, what we missed out, and why Troubleshooter: Abandoned Children should actually be #1. The list below is your list, voted for by your fellow readers. Read more",
+          "publishedAt": "2026-12-26T12:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "The second RPS Christmas Cracker 2026",
           "source": "Rock Paper Shotgun",
@@ -34,33 +106,6 @@
           "_example": false
         },
         {
-          "title": "Boxing Day PC gaming deals 2026",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
-          "summary": "The Boxing Day sales are the next event on the merry-go-round of endless capitalism.",
-          "publishedAt": "2026-12-25T20:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Genuine question: does anyone really care about DLSS 5 now?",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
-          "summary": "From an AI pariah to a graphics feature most will never think about again.",
-          "publishedAt": "2026-12-25T18:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Paralives is the first life sim I've loved in a long time, and feels like a spark of hope for the genre",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/life-sim/paralives-is-the-first-life-sim-ive-loved-in-a-long-time-and-feels-like-a-spark-of-hope-for-the-genre/",
-          "summary": "I was totally captivated by this game's warmth and charm this year.",
-          "publishedAt": "2026-12-25T18:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
           "title": "A WoW: Forever Snowstorm Reminded Me What Makes Blizzard&#8217;s MMO Special",
           "source": "GameSpot",
           "url": "https://www.gamespot.com/articles/a-wow-forever-snowstorm-reminded-me-what-makes-blizzards-mmo-special/",
@@ -79,65 +124,11 @@
           "_example": false
         },
         {
-          "title": "My favourite co-op game of the year lacks replayability, but that's exactly why I love it so much",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/puzzle/my-favourite-co-op-game-of-the-year-lacks-replayability-but-thats-exactly-why-i-love-it-so-much/",
-          "summary": "Big Walk would not have hit the same if it went all-in on replay value.",
-          "publishedAt": "2026-12-25T17:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
           "title": "The RPS Selection Box: Julian's bonus games of the year 2026",
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/the-rps-selection-box-julians-bonus-games-of-the-year-2026",
           "summary": "I don't want to say a bad word about the RPS team, but they're really forcing my hand. After all, what am I supposed to do? The bastards chose barely any of the same Advent Calendar picks as me, leaving my excellent taste languishing in the cupboards while they served up words on Mortal Shell 2 , The Blood of Dawnwalker , and Resident Evil: Requiem . A pox on their picks, it's time to recognise the real gems of 2026. Read more",
           "publishedAt": "2026-12-25T16:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "In 2026 AI reached its no ethical consumption under capitalism moment",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/in-2026-ai-reached-its-no-ethical-consumption-under-capitalism-moment/",
-          "summary": "Trying to avoid it has become almost impossible, but I ain't giving up.",
-          "publishedAt": "2026-12-25T16:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "I've learned it's never too late to get weirdly into a NAS and spend your evenings and weekends installing Docker containers",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/storage/ive-learned-its-never-too-late-to-get-weirdly-into-a-nas-and-spend-your-evenings-and-weekends-installing-docker-containers/",
-          "summary": "My favorite hardware this year would have to be the Ugreen NASync DXP4800 Pro.",
-          "publishedAt": "2026-12-25T16:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The creators of Doom, Duke Nukem, Esoteric Ebb and more share their fondest PC gaming Christmas memories: 'I think that's when I realized games could be more than just games'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/gaming-industry/the-creators-of-doom-duke-nukem-esoteric-ebb-and-more-share-their-fondest-pc-gaming-christmas-memories-i-think-thats-when-i-realized-games-could-be-more-than-just-games/",
-          "summary": "Disk Cleanup is getting festive.",
-          "publishedAt": "2026-12-25T15:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "PC Gamer Hardware Awards: The best PC controller of 2026 is... the GameSir Nova Lite 2",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/controllers/pc-gamer-hardware-awards-the-best-pc-controller-of-2026-is-the-gamesir-nova-lite-2/",
-          "summary": "A win for budget gear.",
-          "publishedAt": "2026-12-25T14:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "PC Gamer Hardware Awards: The best gaming laptop of 2026 is… the Razer Blade 16",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/gaming-laptops/pc-gamer-hardware-awards-the-best-gaming-laptop-of-2026-is-the-razer-blade-16/",
-          "summary": "For the second year running, Razer's bagged the best gaming laptop crown.",
-          "publishedAt": "2026-12-25T12:00:00.000Z",
           "tag": "News",
           "_example": false
         },
@@ -160,33 +151,6 @@
           "_example": false
         },
         {
-          "title": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
-          "summary": "What could possibly go wrong?",
-          "publishedAt": "2026-12-24T22:17:16.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
-          "summary": "That sounds like a challenge.",
-          "publishedAt": "2026-12-24T22:02:10.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/",
-          "summary": "The ambitious remake of the classic RPG might now actually come out within our lifetimes.",
-          "publishedAt": "2026-12-24T21:55:31.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
           "title": "The Best Pets And Animal Companions In Video Games: 2026 Edition",
           "source": "GameSpot",
           "url": "https://www.gamespot.com/articles/best-video-game-pets-animals-2026-edition/",
@@ -196,55 +160,10 @@
           "_example": false
         },
         {
-          "title": "Fortnite players get another $48 million in refunds from the US government",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/battle-royale/fortnite-players-get-another-usd48-million-in-refunds-from-the-us-government/",
-          "summary": "The payout is the latest round of refunds to emerge from Epic's settlement with the FTC over COPPA violations and \"dark patterns.\"",
-          "publishedAt": "2026-12-24T19:33:04.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Path of Exile 2 review: The pinnacle of modern action RPGs has arrived",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/path-of-exile-2-review/",
-          "summary": "A staggering achievement in the loot-driven genre that feels years ahead of its contemporaries.",
-          "publishedAt": "2026-12-24T18:03:33.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Star Wars: Galactic Racer was such a good time it gave me a blister on my thumb",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/racing/star-wars-galactic-racer-was-such-a-good-time-it-gave-me-a-blister-on-my-thumb/",
-          "summary": "Scrib that one doon.",
-          "publishedAt": "2026-12-24T18:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Court bans sale of Meta smart glasses in the Netherlands over 'large-scale and structural' privacy concerns",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/court-bans-sale-of-meta-smart-glasses-in-the-netherlands-over-large-scale-and-structural-privacy-concerns/",
-          "summary": "The ruling also forbids Meta from using recordings of citizens in the country to train AI.",
-          "publishedAt": "2026-12-24T17:36:37.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
           "title": "Mixtape Is A Reminder That You Never Really Stop Growing Up",
           "source": "GameSpot",
           "url": "https://www.gamespot.com/articles/mixtape-is-a-reminder-that-you-never-really-stop-growing-up/",
           "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Growing up in a small town in the middle of nowhere comes with a special kind of grief. You want so desperately to graduate high school, move out, and become your own person in the real world, but that also means leaving behind everything that once shaped you. It’s a bitter experience that many young people go through, and as a society we often discount the grief associated with our upbringing becoming a distant memory while pursuing a nebulous future. There i",
-          "publishedAt": "2026-12-24T17:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "2026 was the year I got into MOBAs, but only one managed to stick",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/moba/2026-was-the-year-i-got-into-mobas-but-only-one-managed-to-stick/",
-          "summary": "Deadlock is overcomplicated and confusing. It's also the only MOBA I've ever enjoyed.",
           "publishedAt": "2026-12-24T17:00:00.000Z",
           "tag": "News",
           "_example": false
@@ -259,20 +178,101 @@
           "_example": false
         },
         {
-          "title": "Our GOTY 2026 list is the best one because we included 3 whole strategy games",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/strategy/our-goty-2026-list-is-the-best-one-because-we-included-3-whole-strategy-games/",
-          "summary": "Consider this our apology for 2025.",
-          "publishedAt": "2026-12-24T16:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
           "title": "Marathon Drops To Its Lowest Price Just Weeks After Its Major PvE Update",
           "source": "GameSpot",
           "url": "https://www.gamespot.com/articles/marathon-drops-to-its-lowest-price-just-weeks-after-its-major-pve-update/",
           "summary": "Marathon was easily one of my favorite games earlier this year, until suddenly, it wasn’t. While extraction shooter rival Arc Raiders felt like a PvE survival game with PvP potential, its focus on the former made dropping into matches feel less terrifying and made me more likely to bring in stronger gear. Marathon is much more competitive, and the result is that, after some time, you may not want to risk your hard-earned loot. However, with the new PvE-focused Expeditions mode out now, it’s better than ever, and you can grab it at its lowest price yet to celebrate. I have a fair amount of play",
           "publishedAt": "2026-12-24T15:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Mortal Shell 2 is a crushing action-RPG triumph, and our favourite game of 2026",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/mortal-shell-2-is-a-crushing-action-rpg-triumph-and-our-favourite-game-of-2026",
+          "summary": "It all comes down to this. Picking our top PC game of the year has taken 70 votes, dozens of contenders, and about two months of treehouse arguments, but the time has come to see what emerges from the blinding white light of this final Advent Calendar door. Join us, then, as we rest a crown of flowers upon the magnificent head of... Mortal Shell 2 ! Read more",
+          "publishedAt": "2026-12-24T12:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Fire Emblem: Fortune&#8217;s Weave Changed How I Think About My Army",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/fire-emblem-fortunes-weave-changed-how-i-think-about-my-army/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. I usually reset Fire Emblem battles the moment a character falls. I've spent too much time getting to know my soldiers and building relationships between them to let a careless mistake take someone away. But when Guzran died in Fortune's Weave, I let him stay dead. He was a mercenary who had joined my army to fight for his keep, and I hadn't spent much time getting to know him. When he fell in battle, it felt like a fitting end for someone who had made a livin",
+          "publishedAt": "2026-12-24T11:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Nvidia's political melodrama makes more sense when you look at how it's sold graphics cards for the past 20 years",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/nvidias-political-melodrama-makes-more-sense-when-you-look-at-how-its-sold-graphics-cards-for-the-past-20-years",
+          "summary": "Way back around 2010, I was at a roundtable discussion with another six or seven lowly tech hacks and a certain Jensen Huang. Location? A glassy conference centre meeting room in San Francisco. Other details? Pretty hazy, I shall not claim otherwise. Was Huang clad in his now signature leathers? I don't think so. What did he say? I roughly recall the vibe, but certainly not the specifics. I'm not even absolutely sure it was 2010. It may have been a year or three earlier. Frankly, other tech leaders I met around the same time, for instance Intel's now ex-CEO Pat Gelsinger, made more of an impac",
+          "publishedAt": "2026-12-23T16:58:10.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Blood of Dawnwalker's volatile, intricate vampire realm helped make it one of 2026's most malleable RPGs",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-blood-of-dawnwalkers-volatile-intricate-vampire-realm-helped-make-it-one-of-2026s-most-malleable-rpgs",
+          "summary": "Egads. More vampires ? And this time you're feeling the thirst yourself: a craving for hot, sweet vein juice, with a strength matched only by your desire to go pick up mum and dad from their unplanned dungeon holiday. Best be quick about it, though. You've only got 30 days. It's The Blood of Dawnwalker ! Read more",
+          "publishedAt": "2026-12-23T12:00:30.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Hollow Knight: Silksong's next expansion Steelslayer sees Hornet hunted by mysterious assassins",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/hollow-knight-silksongs-next-expansion-steelslayer-sees-hornet-hunted-by-mysterious-assassins",
+          "summary": "Hollow Knight: Silksong is still damp from its recent, rather enjoyable paddle in the Sea of Sorrow expansion , but devs Team Cherry have just revealed the next one: Steelslayer . Promising \"lethal boss fights, new tools to expand your arsenal, awesome new music from Chris [Larkin],\" and more besides, it's releasing next year and will - like Sea of Sorrow - cost nada. Read more",
+          "publishedAt": "2026-12-23T11:17:20.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Ryn: And the Thread of Life is a metroidvania wearing the skin of a PS2 platformer, and once some loose ends are tied up, it might be a good combo of the two",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/ryn-and-the-thread-of-life-is-a-metroidvania-wearing-the-skin-of-a-ps2-platformer-and-once-some-loose-ends-are-tied-up-it-might-be-a-good-combo-of-the-two",
+          "summary": "There are few things I'm a mark for, but one of them is most definitely when a game reminds of my childhood PS2 games of yore that's Chappie style. Today's edition of that belongs to Ryn: And the Thread of Life, which on its surface looks like a blend between the likes of Kingdom Hearts , Jak and Daxter and Sly Cooper, but underneath is actually a metroidvania . Read more",
+          "publishedAt": "2026-12-22T22:51:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Schnudergoof is a beautifully incomprehensible collage of Y2K notebook drawings and the early internet viewed through the lens of a phone with demonic secrets",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/schnudergoof-is-a-beautifully-incomprehensible-collage-of-y2k-notebook-drawings-and-the-early-internet-viewed-through-the-lens-of-a-phone-with-demonic-secrets",
+          "summary": "There's a particular flavour of the internet that some of the oldheads reading this might be familiar with, but one that will be utterly mysterious to younger readers. It was that 2000s era of the internet, where it was becoming a lot more ubiquitous in the home, and teenagers would be warned by their parents not to talk to strangers and login to their favourite Sonic the Hedgehog forum and do it anyway. That's sort of what Schnudergoof is about, if it were also about finding a phone full of demonic secrets and being tasked with eating god. Read more",
+          "publishedAt": "2026-12-22T21:29:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Star Citizen's Alpha 5.0 update is here just in time to suck up time you could be spending with friends and family over the holiday season",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season",
+          "summary": "Seems like December is a busy one for Cloud Imperium Games! Or at least for their trailer editors. Last week, they revealed that Star Citizen spinoff Squadron 42 actually has a release date . Shock horror! And now this week, and today specifically, they have released Star Citizen Alpha 5.0, just in time to help obsessives come up with a new reason to ignore their family over the holiday season for a game that happily charges you &pound;46,000 just for a few ships . Read more",
+          "publishedAt": "2026-12-22T18:39:50.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "After a mission gone wrong, you must escape from an increasingly burning woods in the magical, crunchy roguelike Dez Mil (10,000)",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/after-a-mission-gone-wrong-you-must-escape-from-an-increasingly-burning-woods-in-the-magical-crunchy-roguelike-dez-mil-10000",
+          "summary": "There is a fear I have that the way I occasionally frame certain games comes across as derogatory because I liken them to something perhaps widely considered ugly or gauche or some other pejorative. The thing is, I am incapable of such a thing. Instead, I am just an annoying contrarian who genuinely believes in the power of aesthetic funkiness being something worth revering. So allow me to show you Dez Mil (10,000), a roguelike that looks like a tiny, crunchy screenshot from a '90s magazine of a game that got cancelled and that's the only surviving image of it about failing a mission in enemy ",
+          "publishedAt": "2026-12-22T17:14:20.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Modders making Crusader Kings 3's The Elder Scrolls total conversion mod announce split from series in protest of Paradox's gen AI use",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use",
+          "summary": "Following Paradox's admission to using generative AI tools across their games' development, the team behind Crusader Kings 3 's Elder Scrolls total conversion mod, Elder Kings 2, have announced they will no longer be making compatibility patches. These updates were released following each new expansion for the medieval grand strategy game to make sure the mod worked with all the newly updated gubbins. Development of the mod will continue, but it will now fork down its own path and no longer account for what's included in new DLC and updates from Paradox. Read more",
+          "publishedAt": "2026-12-22T15:43:30.000Z",
           "tag": "News",
           "_example": false
         }
@@ -281,7 +281,7 @@
     {
       "id": "review",
       "title": "Reviews",
-      "generatedAt": "2026-12-26T10:00:00.000Z",
+      "generatedAt": "2026-12-27T10:00:00.000Z",
       "items": [
         {
           "title": "Tanuki: Pon’s Summer review – an adorable raccoon mends the world, one parcel at a time",
@@ -351,13 +351,13 @@
     {
       "id": "preview",
       "title": "Previews",
-      "generatedAt": "2026-12-26T10:00:00.000Z",
+      "generatedAt": "2026-12-27T10:00:00.000Z",
       "items": []
     },
     {
       "id": "dev",
       "title": "Game Dev",
-      "generatedAt": "2026-12-26T10:00:00.000Z",
+      "generatedAt": "2026-12-27T10:00:00.000Z",
       "items": [
         {
           "title": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
@@ -389,5 +389,10 @@
       ]
     }
   ],
-  "failedSources": []
+  "failedSources": [
+    {
+      "id": "pcgamer",
+      "error": "Unsafe or oversized XML"
+    }
+  ]
 }
