@@ -1,11 +1,65 @@
 {
-  "generated": "2026-12-27T10:00:00.000Z",
+  "generated": "2026-12-28T10:00:00.000Z",
   "feeds": [
     {
       "id": "gaming",
       "title": "Gaming News",
-      "generatedAt": "2026-12-27T10:00:00.000Z",
+      "generatedAt": "2026-12-28T10:00:00.000Z",
       "items": [
+        {
+          "title": "The fourth RPS Christmas Cracker 2026",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-fourth-rps-christmas-cracker-2026",
+          "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
+          "publishedAt": "2026-12-28T10:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "2026’s Best Games Showed AI For The Villain It Truly Is",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/2026s-best-games-showed-ai-for-the-villain-it-truly-is/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Spoilers for 007 First Light, Pragmata, Denshattack, Virtue and a Sledgehammer, Metal Gear Solid: Peace Walker, and Metal Gear Solid 4: Guns of the Patriots ahead. Disgraced former 00 agent Rhys Beckett thought a ship graveyard buried deep within West Africa would be a safe haven. He could blend in with the off-the-grid, black-market debauchery that defines that rusted-over pirate kingdom and potentially be safe from MI6’s prying eyes after his falling-out wit",
+          "publishedAt": "2026-12-28T09:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Scariest Part Of Control Resonant Is A Man",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/the-scariest-part-of-control-resonant-is-a-man/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Remedy Entertainment have been making horror games, and things adjacent to horror, for some time now, and as such, have become connoisseurs in all things creepy and threatening. Whether it's in the Twin Peaks-inspired town of Bright Falls in the Alan Wake games or the haunting Oldest House of the Control series, the studio's shown that it is well-versed in how to terrify its players.&nbsp; But in its latest outing, this year's wonderfully weird Control Resonan",
+          "publishedAt": "2026-12-27T23:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Julian's most anticipated PC games for 2027",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/julians-most-anticipated-pc-games-for-2027",
+          "summary": "Looking through last year's list of my most anticipated games, I'm beginning to wonder if my spotlight has a cursed withering effect. Of my mainline picks, only Ace Combat 8 was actually released. My secondary inclusions &ndash; Iron Nest and Wandeburg &ndash; did see the light of day, but I'm still waiting for Total War: Warhammer 40,000, Castle Come, Garbage County, and PVKK: Planetenverteidigungskanonenkommandant . While they all still have a place in my heart and I could just roll them over into this year's picks, I'm throwing them all out in favour of a new crop. (Incidentally, Crop very ",
+          "publishedAt": "2026-12-27T17:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "2026 Was The Year Of The Montage",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/2026-was-the-year-of-the-montage/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. From the early days of 3D gaming and the dawn of the CD-ROM, there have been developers aspiring to make games that feel cinematic. It's a term that can mean all kinds of things. For some, it's about games having the high fidelity to look as realistic or high-quality as watching a film, or simply elevating the narrative with strong writing and performances. It can also be like that time in the early '00s when everyone thought The Matrix's bullet time was the h",
+          "publishedAt": "2026-12-27T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The RPS Selection Box: Mark's bonus games of the year 2026",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-marks-bonus-games-of-the-year-2026",
+          "summary": "Being RPS' resident Boring Boris, a lot of my picks made it into this year&rsquo;s Advent Calendar . What can I say, I&rsquo;ve just got impeccable taste and the ability to pick out bangers from a mile away. Or, I just pick really obvious stuff that clearly has a strong chance of being good-to-great. That said, there were still a few games which I enjoyed within the past year which didn&rsquo;t make the cut. In fitting with my established blokey tastes, two of them are about riding around in or on a thing, while the third&rsquo;s an Assassin&rsquo;s Creed remake. So, this article&rsquo;s not t",
+          "publishedAt": "2026-12-27T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "The third RPS Christmas Cracker 2026",
           "source": "Rock Paper Shotgun",
@@ -169,38 +223,11 @@
           "_example": false
         },
         {
-          "title": "The Best 2026 Games No One Is Talking About",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/videos/the-best-2026-games-no-one-is-talking-about/",
-          "summary": "The GameSpot staff shares some of their favorite games that not enough people are talking about in 2026 including Tomadachi Life: Living the Dream, Queen's Domain and more!",
-          "publishedAt": "2026-12-24T16:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Marathon Drops To Its Lowest Price Just Weeks After Its Major PvE Update",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/marathon-drops-to-its-lowest-price-just-weeks-after-its-major-pve-update/",
-          "summary": "Marathon was easily one of my favorite games earlier this year, until suddenly, it wasn’t. While extraction shooter rival Arc Raiders felt like a PvE survival game with PvP potential, its focus on the former made dropping into matches feel less terrifying and made me more likely to bring in stronger gear. Marathon is much more competitive, and the result is that, after some time, you may not want to risk your hard-earned loot. However, with the new PvE-focused Expeditions mode out now, it’s better than ever, and you can grab it at its lowest price yet to celebrate. I have a fair amount of play",
-          "publishedAt": "2026-12-24T15:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
           "title": "Mortal Shell 2 is a crushing action-RPG triumph, and our favourite game of 2026",
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/mortal-shell-2-is-a-crushing-action-rpg-triumph-and-our-favourite-game-of-2026",
           "summary": "It all comes down to this. Picking our top PC game of the year has taken 70 votes, dozens of contenders, and about two months of treehouse arguments, but the time has come to see what emerges from the blinding white light of this final Advent Calendar door. Join us, then, as we rest a crown of flowers upon the magnificent head of... Mortal Shell 2 ! Read more",
           "publishedAt": "2026-12-24T12:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Fire Emblem: Fortune&#8217;s Weave Changed How I Think About My Army",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/fire-emblem-fortunes-weave-changed-how-i-think-about-my-army/",
-          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. I usually reset Fire Emblem battles the moment a character falls. I've spent too much time getting to know my soldiers and building relationships between them to let a careless mistake take someone away. But when Guzran died in Fortune's Weave, I let him stay dead. He was a mercenary who had joined my army to fight for his keep, and I hadn't spent much time getting to know him. When he fell in battle, it felt like a fitting end for someone who had made a livin",
-          "publishedAt": "2026-12-24T11:00:00.000Z",
           "tag": "News",
           "_example": false
         },
@@ -248,40 +275,13 @@
           "publishedAt": "2026-12-22T21:29:00.000Z",
           "tag": "News",
           "_example": false
-        },
-        {
-          "title": "Star Citizen's Alpha 5.0 update is here just in time to suck up time you could be spending with friends and family over the holiday season",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/star-citizens-alpha-50-update-is-here-just-in-time-to-suck-up-time-you-could-be-spending-with-friends-and-family-over-the-holiday-season",
-          "summary": "Seems like December is a busy one for Cloud Imperium Games! Or at least for their trailer editors. Last week, they revealed that Star Citizen spinoff Squadron 42 actually has a release date . Shock horror! And now this week, and today specifically, they have released Star Citizen Alpha 5.0, just in time to help obsessives come up with a new reason to ignore their family over the holiday season for a game that happily charges you &pound;46,000 just for a few ships . Read more",
-          "publishedAt": "2026-12-22T18:39:50.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "After a mission gone wrong, you must escape from an increasingly burning woods in the magical, crunchy roguelike Dez Mil (10,000)",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/after-a-mission-gone-wrong-you-must-escape-from-an-increasingly-burning-woods-in-the-magical-crunchy-roguelike-dez-mil-10000",
-          "summary": "There is a fear I have that the way I occasionally frame certain games comes across as derogatory because I liken them to something perhaps widely considered ugly or gauche or some other pejorative. The thing is, I am incapable of such a thing. Instead, I am just an annoying contrarian who genuinely believes in the power of aesthetic funkiness being something worth revering. So allow me to show you Dez Mil (10,000), a roguelike that looks like a tiny, crunchy screenshot from a '90s magazine of a game that got cancelled and that's the only surviving image of it about failing a mission in enemy ",
-          "publishedAt": "2026-12-22T17:14:20.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Modders making Crusader Kings 3's The Elder Scrolls total conversion mod announce split from series in protest of Paradox's gen AI use",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/modders-making-crusader-kings-3s-the-elder-scrolls-total-conversion-mod-announce-split-from-series-in-protest-of-paradoxs-gen-ai-use",
-          "summary": "Following Paradox's admission to using generative AI tools across their games' development, the team behind Crusader Kings 3 's Elder Scrolls total conversion mod, Elder Kings 2, have announced they will no longer be making compatibility patches. These updates were released following each new expansion for the medieval grand strategy game to make sure the mod worked with all the newly updated gubbins. Development of the mod will continue, but it will now fork down its own path and no longer account for what's included in new DLC and updates from Paradox. Read more",
-          "publishedAt": "2026-12-22T15:43:30.000Z",
-          "tag": "News",
-          "_example": false
         }
       ]
     },
     {
       "id": "review",
       "title": "Reviews",
-      "generatedAt": "2026-12-27T10:00:00.000Z",
+      "generatedAt": "2026-12-28T10:00:00.000Z",
       "items": [
         {
           "title": "Tanuki: Pon’s Summer review – an adorable raccoon mends the world, one parcel at a time",
@@ -351,13 +351,13 @@
     {
       "id": "preview",
       "title": "Previews",
-      "generatedAt": "2026-12-27T10:00:00.000Z",
+      "generatedAt": "2026-12-28T10:00:00.000Z",
       "items": []
     },
     {
       "id": "dev",
       "title": "Game Dev",
-      "generatedAt": "2026-12-27T10:00:00.000Z",
+      "generatedAt": "2026-12-28T10:00:00.000Z",
       "items": [
         {
           "title": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
