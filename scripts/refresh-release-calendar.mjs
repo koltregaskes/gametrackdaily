@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import { setTimeout as wait } from 'node:timers/promises';
 import { pathToFileURL } from 'node:url';
 import { validateCalendarData } from './public-data-contract.mjs';
 
@@ -11,6 +12,7 @@ const PLATFORM_NAMES = new Map([
   [169, 'Xbox Series X/S'],
 ]);
 const PAGE_SIZE = 500;
+const PAGE_INTERVAL_MS = 260;
 const DAY_SECONDS = 86400;
 const DAY_FORMATS = new Set(['YYYYMMDD', 'YYYYMMMMDD', 'YYYY-MM-DD']);
 const londonDate = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London',
@@ -33,18 +35,23 @@ export async function refreshCalendar(previous, { now = new Date(), request = fe
   const token = secret ? (await postJson('https://id.twitch.tv/oauth2/token', {
     body: new URLSearchParams({ client_id: clientId, client_secret: secret, grant_type: 'client_credentials' }),
   }, 'Twitch token endpoint', request)).access_token : env.IGDB_ACCESS_TOKEN;
-  if (!token) throw new Error('Twitch returned no access token');
+  if (typeof token !== 'string' || !token.trim()) throw new Error('Twitch returned no access token');
 
   const today = londonDate.format(now);
   const from = Date.parse(`${today}T00:00:00Z`) / 1000;
   const until = from + 91 * DAY_SECONDS;
   const releases = new Map();
+  let nextRequest = 0;
   for (let offset = 0; offset < 5000; offset += PAGE_SIZE) {
     const query = `fields date,category,date_format.format,platform,game.id,game.name,game.slug;
       where (date_format.format = (${[...DAY_FORMATS].map(format => JSON.stringify(format)).join(',')}) | category = 0)
       & date >= ${from} & date < ${until} & platform = (${[...PLATFORM_NAMES.keys()].join(',')})
       & (game.hypes > 0 | game.follows >= 2 | game.total_rating_count >= 2);
       sort id asc; limit ${PAGE_SIZE}; offset ${offset};`;
+    // Start no more than four IGDB requests per second, even under fast pagination.
+    const delay = nextRequest - performance.now();
+    if (delay > 0) await wait(Math.ceil(delay));
+    nextRequest = performance.now() + PAGE_INTERVAL_MS;
     const rows = await postJson('https://api.igdb.com/v4/release_dates', {
       headers: { 'Client-ID': clientId, Authorization: `Bearer ${token}`, 'Content-Type': 'text/plain' },
       body: query,
