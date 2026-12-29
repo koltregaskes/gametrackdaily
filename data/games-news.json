@@ -1,11 +1,29 @@
 {
-  "generated": "2026-12-29T00:00:00.000Z",
+  "generated": "2026-12-29T10:00:00.000Z",
   "feeds": [
     {
       "id": "gaming",
       "title": "Gaming News",
-      "generatedAt": "2026-12-29T00:00:00.000Z",
+      "generatedAt": "2026-12-29T10:00:00.000Z",
       "items": [
+        {
+          "title": "The fifth RPS Christmas Cracker 2026",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-fifth-rps-christmas-cracker-2026",
+          "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
+          "publishedAt": "2026-12-29T10:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Here Are The Games We&#8217;re Looking Forward To In 2027",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/most-anticipated-games-2027/",
+          "summary": "2026's release calendar was dominated by one huge name, but despite Grand Theft Auto 6 feeling like it would overshadow many other releases, especially in the later months of the calendar, there were still some outstanding titles that we got our hands on throughout the year. From exhilarating racing games like Forza Horizon 6 and Star Wars: Galactic Racer to immersive RPGs like The Blood of Dawnwalker and impressive indie titles like The Incident at Galley House, there's been no shortage of really high-quality titles to get lost in.&nbsp; Looking ahead to 2027, there are some obvious heavy hit",
+          "publishedAt": "2026-12-29T09:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "One Of The Year&#8217;s Best Scares Comes From A Game You Would Never Expect",
           "source": "GameSpot",
@@ -257,31 +275,13 @@
           "publishedAt": "2026-12-26T10:39:41.000Z",
           "tag": "News",
           "_example": false
-        },
-        {
-          "title": "There is only one 4K gaming monitor deal under $200 I'd recommend for Boxing Day",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/gaming-monitors/there-is-only-one-4k-gaming-monitor-deal-under-usd200-id-recommend-right-now/",
-          "summary": "And it meets the cutoff by a single cent.",
-          "publishedAt": "2026-12-26T10:37:04.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The second RPS Christmas Cracker 2026",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-second-rps-christmas-cracker-2026",
-          "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
-          "publishedAt": "2026-12-26T10:00:00.000Z",
-          "tag": "News",
-          "_example": false
         }
       ]
     },
     {
       "id": "review",
       "title": "Reviews",
-      "generatedAt": "2026-12-29T00:00:00.000Z",
+      "generatedAt": "2026-12-29T10:00:00.000Z",
       "items": [
         {
           "title": "Tanuki: Pon’s Summer review – an adorable raccoon mends the world, one parcel at a time",
@@ -351,13 +351,13 @@
     {
       "id": "preview",
       "title": "Previews",
-      "generatedAt": "2026-12-29T00:00:00.000Z",
+      "generatedAt": "2026-12-29T10:00:00.000Z",
       "items": []
     },
     {
       "id": "dev",
       "title": "Game Dev",
-      "generatedAt": "2026-12-29T00:00:00.000Z",
+      "generatedAt": "2026-12-29T10:00:00.000Z",
       "items": [
         {
           "title": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
