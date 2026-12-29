@@ -475,7 +475,7 @@ def fail(msg):
     sys.exit(1)
 
 def glob_to_regex(pattern):
-    for unsupported in ("[", "]", "{", "}"):
+    for unsupported in ("[", "]", "{", "}", "?", "+"):
         if unsupported in pattern:
             fail(f"unsupported glob metacharacter {unsupported!r} in pattern {pattern!r}")
     i = 0
@@ -499,9 +499,6 @@ def glob_to_regex(pattern):
                 i += 2
                 continue
             out.append("[^/]*")
-            i += 1
-        elif ch == "?":
-            out.append("[^/]")
             i += 1
         elif ch == "/" and pattern[i:i + 4] == "/**/":
             out.append("/(?:.+/)?")

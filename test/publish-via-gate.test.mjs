@@ -932,3 +932,54 @@ test('(10) P2: workflow discovery fails closed on pull_request_target, empty cha
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }
 });
+
+test('discovery refuses unsupported quantifiers and preserves ordered and recursive path filters', t => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'gtd-filter-'));
+  t.after(() => fs.rmSync(dir, { recursive: true, force: true }));
+  const wfDir = path.join(dir, 'workflows');
+  fs.mkdirSync(wfDir);
+  fs.copyFileSync(path.join(root, '.github/workflows/release-gate.yml'), path.join(wfDir, 'release-gate.yml'));
+  const changed = path.join(dir, 'changed.txt');
+  const workflow = path.join(wfDir, 'data-contract.yml');
+  const writeFilter = (key, patterns) => fs.writeFileSync(workflow, [
+    'on:',
+    '  pull_request:',
+    `    ${key}:`,
+    ...patterns.map(pattern => `      - ${JSON.stringify(pattern)}`),
+    'jobs:',
+    '  check-data:',
+    '    runs-on: ubuntu-latest',
+    '    steps:',
+    '      - run: echo ok'
+  ].join('\n'));
+  for (const mode of ['0', '1']) {
+    const discover = files => {
+      fs.writeFileSync(changed, files.join('\n') + '\n');
+      return runDiscovery({ GATE_WF_DIR: wfDir, GATE_CHANGED_FILES_FILE: changed, GATE_FORCE_STDLIB_YAML: mode });
+    };
+    const included = files => {
+      const result = discover(files);
+      assert.equal(result.status, 0, result.stderr);
+      return JSON.parse(result.stdout).workflows.some(w => w.path.endsWith('/data-contract.yml'));
+    };
+    for (const [pattern, operator, files] of [
+      ['*.jsx?', '?', ['file.js', 'file.jsx', 'file.jsxx']],
+      ['file+.js', '+', ['file.js', 'filee.js', 'file+.js']]
+    ]) {
+      writeFilter('paths', [pattern]);
+      for (const file of files) {
+        const result = discover([file]);
+        assert.notEqual(result.status, 0, `mode ${mode}: do not silently interpret ${pattern}`);
+        assert.ok(result.stderr.includes(`unsupported glob metacharacter '${operator}'`));
+      }
+    }
+    writeFilter('paths', ['docs/**/*.md', '!docs/private/**', 'docs/private/README.md']);
+    for (const file of ['docs/README.md', 'docs/a/README.md', 'docs/a/b/README.md', 'docs/private/README.md']) {
+      assert.equal(included([file]), true, file);
+    }
+    assert.equal(included(['docs/private/a.md']), false);
+    writeFilter('paths-ignore', ['docs/**/*.md']);
+    assert.equal(included(['docs/a/b/README.md']), false);
+    assert.equal(included(['docs/a/README.md', 'data/releases.json']), true);
+  }
+});
