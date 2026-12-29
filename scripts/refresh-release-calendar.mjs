@@ -15,6 +15,8 @@ const PAGE_SIZE = 500;
 const PAGE_INTERVAL_MS = 260;
 const DAY_SECONDS = 86400;
 const DAY_FORMATS = new Set(['YYYYMMDD', 'YYYYMMMMDD', 'YYYY-MM-DD']);
+const MIN_COMPARABLE_RELEASES = 20;
+const MIN_RELEASE_RETENTION = 0.5;
 const londonDate = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London',
   year: 'numeric', month: '2-digit', day: '2-digit' });
 
@@ -80,6 +82,15 @@ export async function refreshCalendar(previous, { now = new Date(), request = fe
     if (offset + PAGE_SIZE === 5000) throw new Error('IGDB pagination limit reached before collecting all releases');
   }
 
+  if (!releases.size) throw new Error('IGDB returned no publishable releases; kept the previous calendar');
+  const windowEnd = new Date(until * 1000).toISOString().slice(0, 10);
+  const priorCount = previous.releases.filter(({ours, source, date}) =>
+    !ours && source === 'IGDB' && date >= today && date < windowEnd
+  ).length;
+  if (priorCount >= MIN_COMPARABLE_RELEASES && releases.size < priorCount * MIN_RELEASE_RETENTION) {
+    throw new Error(`IGDB release count fell to ${releases.size} from ${priorCount} in the same date window. Kept the previous calendar.`);
+  }
+
   const calendar = {
     ...previous,
     updatedAt: now.toISOString(),
@@ -89,7 +100,6 @@ export async function refreshCalendar(previous, { now = new Date(), request = fe
     releases: [...releases.values(), ...previous.releases.filter(release => release.ours)]
       .sort((a, b) => a.date.localeCompare(b.date) || a.title.localeCompare(b.title)),
   };
-  if (!releases.size) throw new Error('IGDB returned no publishable releases; kept the previous calendar');
   validateCalendarData(calendar, { now, maxSourceAgeHours: 1 });
   return calendar;
 }

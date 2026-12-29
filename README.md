@@ -140,6 +140,8 @@ Provision the repository Actions secrets `TWITCH_CLIENT_ID` and `TWITCH_CLIENT_S
 
 Keep the visible IGDB credit. Commercial use, including a site that intends to earn money, requires [IGDB's free commercial partnership](https://www.igdb.com/partners) and its usage addendum.
 
+When the last good calendar contains at least 20 IGDB releases in the requested date window, a reply with fewer than half that count fails before writing. Check the reported counts and the source before treating a much smaller batch as a current calendar.
+
 Review the studio listings against the public game repositories and demos before updating `data/games-manifest.json` and its date. Run `node scripts/render-home.mjs` after editing the manifest or home markup. The checked-in HTML includes the first card and its priority preload for the branch-source deployment. After 30 days the home page links to the last published lineup, which remains available on Games with its date. Reviews and previews are shown on the home and news pages only when there is coverage from the past 14 days.
 
 ## Optional analytics
