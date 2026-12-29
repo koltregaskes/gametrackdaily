@@ -12,6 +12,7 @@ const PLATFORM_NAMES = new Map([
 ]);
 const PAGE_SIZE = 500;
 const DAY_SECONDS = 86400;
+const DAY_FORMATS = new Set(['YYYYMMDD', 'YYYYMMMMDD', 'YYYY-MM-DD']);
 const londonDate = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London',
   year: 'numeric', month: '2-digit', day: '2-digit' });
 
@@ -39,7 +40,8 @@ export async function refreshCalendar(previous, { now = new Date(), request = fe
   const until = from + 91 * DAY_SECONDS;
   const releases = new Map();
   for (let offset = 0; offset < 5000; offset += PAGE_SIZE) {
-    const query = `fields date,platform,game.id,game.name,game.slug; where date_format.format = "YYYYMMDD"
+    const query = `fields date,category,date_format.format,platform,game.id,game.name,game.slug;
+      where (date_format.format = (${[...DAY_FORMATS].map(format => JSON.stringify(format)).join(',')}) | category = 0)
       & date >= ${from} & date < ${until} & platform = (${[...PLATFORM_NAMES.keys()].join(',')})
       & (game.hypes > 0 | game.follows >= 2 | game.total_rating_count >= 2);
       sort id asc; limit ${PAGE_SIZE}; offset ${offset};`;
@@ -51,6 +53,11 @@ export async function refreshCalendar(previous, { now = new Date(), request = fe
     for (const row of rows) {
       const game = row.game;
       const platform = PLATFORM_NAMES.get(row.platform);
+      const format = row.date_format?.format;
+      // The legacy day enum is documented as 0. An explicit newer format takes precedence.
+      if (!(format == null ? row.category === 0 : DAY_FORMATS.has(format))) {
+        throw new Error('IGDB returned a release without exact day precision; kept the previous calendar');
+      }
       if (!platform || !Number.isInteger(game?.id) || !game?.name || !Number.isInteger(row.date)
           || row.date < from || row.date >= until) {
         throw new Error('IGDB returned an invalid dated release');
@@ -80,11 +87,16 @@ export async function refreshCalendar(previous, { now = new Date(), request = fe
   return calendar;
 }
 
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const previous = JSON.parse(fs.readFileSync(CALENDAR, 'utf8'));
-  const calendar = await refreshCalendar(previous);
-  const pending = `${CALENDAR}.tmp`;
+export async function refreshCalendarFile(path, options) {
+  const previous = JSON.parse(fs.readFileSync(path, 'utf8'));
+  const calendar = await refreshCalendar(previous, options);
+  const pending = `${path}.tmp`;
   fs.writeFileSync(pending, JSON.stringify(calendar, null, 2) + '\n');
-  fs.renameSync(pending, CALENDAR);
+  fs.renameSync(pending, path);
+  return calendar;
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const calendar = await refreshCalendarFile(CALENDAR);
   console.log(`Validated ${calendar.releases.length} releases and retained ${calendar.events.length} curated events.`);
 }
