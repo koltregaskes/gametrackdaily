@@ -1,11 +1,92 @@
 {
-  "generated": "2026-12-29T10:00:00.000Z",
+  "generated": "2026-12-30T10:00:00.000Z",
   "feeds": [
     {
       "id": "gaming",
       "title": "Gaming News",
-      "generatedAt": "2026-12-29T10:00:00.000Z",
+      "generatedAt": "2026-12-30T10:00:00.000Z",
       "items": [
+        {
+          "title": "The sixth RPS Christmas Cracker 2026",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-sixth-rps-christmas-cracker-2026",
+          "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
+          "publishedAt": "2026-12-30T10:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Onimusha: Way Of The Sword Perfectly Captured What I Love About Fencing",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/onimusha-way-of-the-sword-perfectly-captured-what-i-love-about-fencing/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Video games don't often get swords right. As a lover of both, I'm not upset about it. Whether it's the idea that a longsword is a heavy, slow \"strength\" weapon or the belief that a dodge-roll or jump attack would somehow help you, games rarely demonstrate anything about how a swordfight actually works. That's perfectly okay. Swords are means to an end--a way to make players feel powerful through combat--and most video games are not trying to be swordfighting s",
+          "publishedAt": "2026-12-30T09:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Fields Of Mistria Bravely Asks &#8220;What If Everyone In Town Were Hot?&#8221;",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/fields-of-mistria-bravely-asks-what-if-everyone-in-town-were-hot/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. There are countless things to love about Fields of Mistria, the indie fantasy life simulation sensation that currently sits firmly in the overly-positive category on Steam . There’s its incredible story, its expansive crafting catalogue, the ability to put silly little hats on your farm animals--the list of what this game does well goes on and on. But perhaps its most important feature is that every single adult in town is a bonafide hottie accompanied by some",
+          "publishedAt": "2026-12-29T21:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Sony updates PlayStation privacy policy allowing it to 'develop and train AI' on users' data with no way to opt out",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/software/ai/sony-updates-playstation-privacy-policy-allowing-it-to-develop-and-train-ai-on-users-data-with-no-way-to-opt-out/",
+          "summary": "I am altering the deal, pray I don't alter it any further.",
+          "publishedAt": "2026-12-29T18:56:30.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Nothing In 2026 Compared To Getting Lost In Control Resonant&#8217;s Sinkhole",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/nothing-in-2026-compared-to-getting-lost-in-control-resonants-sinkhole/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. The television is somewhere ahead of me. I can hear it, and I can see the glow of its screen around the corner. But every time I reach it, I hear another one calling to me from somewhere farther away. I'm running through a series of identical rooms. The furniture, hallways, doors, and televisions repeat with unsettling precision. I've been here before, or at least somewhere that looks exactly like here. I keep moving, following the sound, hoping the next room ",
+          "publishedAt": "2026-12-29T17:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Edwin's most anticipated PC games for 2027",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/edwins-most-anticipated-pc-games-for-2027",
+          "summary": "Ugh, this nonsense again? I thought we'd established last year that anticipating things is bad for you. It only results in disappointment, wrinkles and gastric trouble. Still, seeing as I'm the only doofus around these parts wizened enough to grasp this truth, I will indulge you with a short list of the games I'm, shall we say, not not looking forward to in 2027. Be warned that they are all quite melancholy. I had it in mind to add a Merry Game to the list, but there is no longer the time. Still, all of these games contain the possibility of merriment. Tidying away books can be uplifting, if y",
+          "publishedAt": "2026-12-29T17:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Catchiest Gaming Songs Of 2026",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/videos/the-catchiest-gaming-songs-of-2026/",
+          "summary": "The GameSpot crew weighs in on their favorite gaming songs from 2026. From Ocarina of Time, to Grand Theft Auto VI, and more. Comment below on what video game songs you had on repeat this year.",
+          "publishedAt": "2026-12-29T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The RPS Selection Box: James' bonus games of the year 2026",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-james-bonus-games-of-the-year-2026",
+          "summary": "In a naked attempt by my colleagues to stop me contsantly bringing up Denshattack &ndash; hah, you've already failed - they've asked me to join in on sharing which of my Advent Calendar -voted games came up short. The also-rans, the close misses, the Nearly Nigels. That'd be a good name for a trophy we could give them, come to think of it. Much more regal than 'Selection Box.' And the first Nigel goes to... Read more",
+          "publishedAt": "2026-12-29T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Ghost Of Tsushima Is So Good I Got A Tattoo Of It, And Now It’s Cheaper Than Ever",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/ghost-of-tsushima-is-so-good-i-got-a-tattoo-of-it-and-now-its-cheaper-than-ever/",
+          "summary": "In 2020, PlayStation finally released an exclusive I had been waiting for. Over half a decade of waiting since Sucker Punch’s last game, alongside years of trailers, had led to this exact moment. You might think I’m talking about The Last of Us Part 2 (unless you read the headline, you little spoilsport), but in fact, I’m talking about Ghost of Tsushima . To this day, it remains one of my favorite PlayStation exclusives ever made, and now that it’s on PC, you can’t skip it while it’s cheaper than ever. Or you’ll find yourself breaking the samurai code. All jokes aside, I love this game. I even",
+          "publishedAt": "2026-12-29T14:32:08.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "The fifth RPS Christmas Cracker 2026",
           "source": "Rock Paper Shotgun",
@@ -169,47 +250,11 @@
           "_example": false
         },
         {
-          "title": "007 First Light Reaffirms IO Interactive Is The Best In The Business At One Very Particular Thing",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/007-first-light-reaffirms-io-interactive-is-the-best-in-the-business-at-one-very-particular-thing/",
-          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Over the last 60 years, James Bond on-screen has been known for martinis (shaken, not stirred), the Walther PPK, and pithy one-liners after punching out yet another disposable goon. But he's also inseparable from his fashion, outfitted in the finest designer suits and immaculately tailored tuxedos. IO Interactive is a studio with plenty of experience with men's fashion. They spent the last 26 years outfitting the Hitman series’ ever-stylish Agent 47 in various",
-          "publishedAt": "2026-12-27T09:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "My Favorite Gaming Adventure Of The Year Is One You&#8217;ll Never Experience",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/my-favorite-gaming-adventure-of-the-year-is-one-youll-never-experience/",
-          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Everyone will have a different experience with Big Walk. Despite being set on identical islands with identical puzzles, every group that steps out into the Australia-inspired wilderness will leave with wholly unique stories and experiences formed along the way. What makes Big Walk stand out is just how much of it is designed with this concept in mind. It's a cooperative puzzle adventure, but that's secondary to its purpose as a shared second space for you and ",
-          "publishedAt": "2026-12-26T23:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
           "title": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
           "source": "PC Gamer",
           "url": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
           "summary": "Be still, my speeding kart: Jak X: Combat Racing is free from its console prison.",
           "publishedAt": "2026-12-26T19:44:26.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Jason Goes On A Shopping (Robbing) Spree in GTA 6 &#8211; Leonida Man: Episode 4",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/videos/jason-goes-on-a-shopping-robbing-spree-in-gta-6-leonida-man-episode-4/",
-          "summary": "The Leonida Man is back, and it’s finally time to lock in his fit. Join Jake, Rob, and Jason as they rob the hardworking citizens of Vice City while hunting for the perfect wardrobe.",
-          "publishedAt": "2026-12-26T19:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The Best Thing About GTA 6 Is That It Sounds Like Home",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/the-best-thing-about-gta-6-is-that-it-sounds-like-home/",
-          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. \"We got El Alfa in GTA 6 ,\" I texted my older brother. \"Oh my god and Elvis Crespo.\" These names might mean nothing to most people, but they mean the world to me and people like me. And I cannot tell you how shocking and deeply moving it's been to see (or rather, hear) both these artists and their work outside of the relatively small bubble of my own culture. In what is perhaps the warmest feeling a game has given me all year, listening to the Latin radio stat",
-          "publishedAt": "2026-12-26T19:00:00.000Z",
           "tag": "News",
           "_example": false
         },
@@ -230,58 +275,13 @@
           "publishedAt": "2026-12-26T16:00:00.000Z",
           "tag": "News",
           "_example": false
-        },
-        {
-          "title": "Titanfall 2&#8217;s VR Mod Is The Best VR Game I&#8217;ve Ever Played",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/titanfall-2s-vr-mod-is-the-best-vr-game-ive-ever-played/",
-          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. I am laying on the floor of my best friend's living room, feeling every second of my 35 years. I have just spent the last two hours piloting a Titan. I have thrown up from motion sickness, but thankfully, only once. My neck hurts, my arms are sore, and as I stare up at the ceiling fan, dizzy, I am questioning the life choices that got me here.&nbsp; But I'm certainly not regretting them. I've just spent the last few hours deeply immersed in Titanfall 2 VR : a ",
-          "publishedAt": "2026-12-26T15:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The RPS 100: Reader Edition (2026) - your favourite games of all time",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-rps-100-reader-edition-2025-your-favourite-games-of-all-time-1",
-          "summary": "Welcome to the fourth RPS 100: Reader Edition. Coming hot on the tails of our staff rundown of the best PC games of all time , this is your opportunity to tell us what we got wrong, what we missed out, and why Troubleshooter: Abandoned Children should actually be #1. The list below is your list, voted for by your fellow readers. Read more",
-          "publishedAt": "2026-12-26T12:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "As the time of Chrimbo limbo arrives, I've found six gaming keyboard deals to make your winter break a tippy tappy delight",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/gaming-keyboards/as-the-time-of-hibernation-approaches-ive-found-six-gaming-keyboard-deals-to-make-your-winter-break-a-tippy-tappy-delight/",
-          "summary": "Just don't spill the hot cocoa over them.",
-          "publishedAt": "2026-12-26T11:35:17.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The Logitech G Pro X2 Superstrike gets cut to a new low price – even cheaper for Boxing Day than Black Friday for speedy analog clicks",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/gaming-mice/the-logitech-g-pro-x2-superstrike-gets-cut-to-a-new-low-price-even-cheaper-than-over-black-friday-for-speedy-analog-clicks/",
-          "summary": "$50 off for the first iteration of Logitech's haptic-inductive mouse.",
-          "publishedAt": "2026-12-26T10:42:28.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The GameSir G7 Pro's 8K upgrade is as cheap as the normal model in the Boxing Day sales. The best controller under $100 right now",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/hardware/controllers/the-gamesir-g7-pros-8k-upgrade-is-as-cheap-as-the-normal-model-in-the-pre-christmas-sales-the-best-controller-under-usd100-right-now/",
-          "summary": "This is the exact model I use almost every day.",
-          "publishedAt": "2026-12-26T10:39:41.000Z",
-          "tag": "News",
-          "_example": false
         }
       ]
     },
     {
       "id": "review",
       "title": "Reviews",
-      "generatedAt": "2026-12-29T10:00:00.000Z",
+      "generatedAt": "2026-12-30T10:00:00.000Z",
       "items": [
         {
           "title": "Tanuki: Pon’s Summer review – an adorable raccoon mends the world, one parcel at a time",
@@ -351,38 +351,38 @@
     {
       "id": "preview",
       "title": "Previews",
-      "generatedAt": "2026-12-29T10:00:00.000Z",
+      "generatedAt": "2026-12-30T10:00:00.000Z",
       "items": []
     },
     {
       "id": "dev",
       "title": "Game Dev",
-      "generatedAt": "2026-12-29T10:00:00.000Z",
+      "generatedAt": "2026-12-30T10:00:00.000Z",
       "items": [
+        {
+          "title": "The five major events that shaped the game industry in 2026",
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/the-five-major-events-that-shaped-the-game-industry-this-year-2026-wrap-up",
+          "summary": "2026 is at a close and will be remembered as a complicated year for the game industry, shaped by the prevalence of AI, an ongoing surge of layoffs, and a stellar season for video game releases.",
+          "publishedAt": "2026-12-29T20:51:23.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Paradox Interactive reportedly mandates generative AI usage in game development",
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
+          "summary": "Paradox Interactive, the developer behind games like Crusader Kings, reportedly told staff that they have to use AI in development or face consequences for refusing.",
+          "publishedAt": "2026-12-29T16:17:28.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
           "source": "Game Developer",
           "url": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
           "summary": "From Wordle to Connections to Crossplay, the New York Times has made brain games a part of their media business.",
           "publishedAt": "2026-12-24T15:34:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Steam tightens rules around third-party events, eliminates Next Fest replacements",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/steam-tightens-rules-around-third-party-events-and-eliminates-next-fest-replacements",
-          "summary": "Valve's cancellation of the next Steam Next Fest does not mean they are opening the door for third-parties to simply run their own, the store owner says.",
-          "publishedAt": "2026-12-22T23:45:57.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Judge rules Sony has no obligation to pay tariff refunds back to customers",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/business/a-judge-rules-sony-has-no-obligation-to-pay-tariff-refunds-back-to-customers",
-          "summary": "A lawsuit that sought to force Sony to refund customers who paid tariff prices for PlayStation 5 consoles has been dismissed by a US judge.",
-          "publishedAt": "2026-12-22T17:35:50.000Z",
           "tag": "News",
           "_example": false
         }
