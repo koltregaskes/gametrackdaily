@@ -1,6 +1,6 @@
 {
   "title": "GameTrackDaily // Release Calendar",
-  "updatedAt": "2026-12-06T00:23:02.870Z",
+  "updatedAt": "2026-12-31T15:21:33.588Z",
   "status": "published",
   "summary": "Live Windows PC, Xbox, and PlayStation release data from IGDB plus curated official game-industry events.",
   "notice": "Release dates come from IGDB and may change. Event dates and times come from the organisers.",
@@ -678,1088 +678,36 @@
   ],
   "releases": [
     {
-      "id": "igdb-game-275562-2026-12-06",
-      "title": "Fur Squadron Phoenix",
-      "date": "2026-12-06",
-      "platforms": [
-        "Xbox Series X/S"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/fur-squadron-phoenix"
-    },
-    {
-      "id": "igdb-game-404715-2026-12-07",
-      "title": "Attack on Titan 3",
-      "date": "2026-12-07",
+      "id": "igdb-game-368311-2026-12-31",
+      "title": "Arkheron",
+      "date": "2026-12-31",
       "platforms": [
         "Windows PC",
         "PlayStation 5",
         "Xbox Series X/S"
       ],
       "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/attack-on-titan-3"
+      "igdbUrl": "https://www.igdb.com/games/arkheron"
     },
     {
-      "id": "igdb-game-429328-2026-12-07",
-      "title": "Attack on Titan 3: Digital Deluxe Edition",
-      "date": "2026-12-07",
+      "id": "igdb-game-436507-2026-12-31",
+      "title": "Touhou Niku Danmaku",
+      "date": "2026-12-31",
       "platforms": [
-        "Windows PC",
-        "PlayStation 5",
-        "Xbox Series X/S"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/attack-on-titan-3-digital-deluxe-edition"
-    },
-    {
-      "id": "igdb-game-423082-2026-12-07",
-      "title": "Cozy Island Cleaner",
-      "date": "2026-12-07",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/cozy-island-cleaner"
-    },
-    {
-      "id": "igdb-game-416622-2026-12-07",
-      "title": "Dadi Kingdom",
-      "date": "2026-12-07",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/dadi-kingdom"
-    },
-    {
-      "id": "igdb-game-431767-2026-12-07",
-      "title": "Don't Splat!",
-      "date": "2026-12-07",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/dont-splat"
-    },
-    {
-      "id": "igdb-game-262928-2026-12-07",
-      "title": "Mik",
-      "date": "2026-12-07",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/mik"
-    },
-    {
-      "id": "igdb-game-324950-2026-12-07",
-      "title": "Muri: Wildwoods",
-      "date": "2026-12-07",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/muri-wildwoods"
-    },
-    {
-      "id": "igdb-game-386292-2026-12-07",
-      "title": "Sushi on Wheels",
-      "date": "2026-12-07",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/sushi-on-wheels"
-    },
-    {
-      "id": "igdb-game-397078-2026-12-07",
-      "title": "The Comyths",
-      "date": "2026-12-07",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/the-comyths"
-    },
-    {
-      "id": "igdb-game-428999-2026-12-07",
-      "title": "Tidy Up the Christmas Shop",
-      "date": "2026-12-07",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/tidy-up-the-christmas-shop"
-    },
-    {
-      "id": "igdb-game-429630-2026-12-07",
-      "title": "Tome of Ruin: The Word Dungeon",
-      "date": "2026-12-07",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/tome-of-ruin-the-word-dungeon"
-    },
-    {
-      "id": "igdb-game-423849-2026-12-07",
-      "title": "Trollheim: Gnomes",
-      "date": "2026-12-07",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/trollheim-gnomes"
-    },
-    {
-      "id": "igdb-game-420600-2026-12-07",
-      "title": "Unharvest",
-      "date": "2026-12-07",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/unharvest"
-    },
-    {
-      "id": "igdb-game-10032-2026-12-08",
-      "title": "Ancestors: The Humankind Odyssey",
-      "date": "2026-12-08",
-      "platforms": [
-        "PlayStation 5",
-        "Xbox Series X/S"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/ancestors-the-humankind-odyssey"
-    },
-    {
-      "id": "igdb-game-422638-2026-12-08",
-      "title": "Barnburners",
-      "date": "2026-12-08",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/barnburners"
-    },
-    {
-      "id": "igdb-game-330638-2026-12-08",
-      "title": "Cast n Chill",
-      "date": "2026-12-08",
-      "platforms": [
-        "Xbox Series X/S"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/cast-n-chill"
-    },
-    {
-      "id": "igdb-game-421268-2026-12-08",
-      "title": "Diorama Tactics",
-      "date": "2026-12-08",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/diorama-tactics"
-    },
-    {
-      "id": "igdb-game-289433-2026-12-08",
-      "title": "Don't Fret",
-      "date": "2026-12-08",
-      "platforms": [
-        "Windows PC",
-        "PlayStation 5",
-        "Xbox Series X/S"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/dont-fret"
-    },
-    {
-      "id": "igdb-game-399414-2026-12-08",
-      "title": "Drunken Goddess Reflux",
-      "date": "2026-12-08",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/drunken-goddess-reflux"
-    },
-    {
-      "id": "igdb-game-235937-2026-12-08",
-      "title": "Edenfall: Legacy of the First Wardens",
-      "date": "2026-12-08",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/edenfall-legacy-of-the-first-wardens"
-    },
-    {
-      "id": "igdb-game-408607-2026-12-08",
-      "title": "Guns of Eschaton",
-      "date": "2026-12-08",
-      "platforms": [
-        "Windows PC",
-        "PlayStation 5",
-        "Xbox Series X/S"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/guns-of-eschaton"
-    },
-    {
-      "id": "igdb-game-425551-2026-12-08",
-      "title": "King Dies Rich",
-      "date": "2026-12-08",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/king-dies-rich"
-    },
-    {
-      "id": "igdb-game-414991-2026-12-08",
-      "title": "Little Bettas",
-      "date": "2026-12-08",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/little-bettas"
-    },
-    {
-      "id": "igdb-game-310840-2026-12-08",
-      "title": "Never Be Alone",
-      "date": "2026-12-08",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/never-be-alone"
-    },
-    {
-      "id": "igdb-game-130287-2026-12-08",
-      "title": "Raider Kid and the Ruby Chest",
-      "date": "2026-12-08",
-      "platforms": [
-        "Xbox Series X/S",
-        "PlayStation 4",
-        "PlayStation 5"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/raider-kid-and-the-ruby-chest"
-    },
-    {
-      "id": "igdb-game-420797-2026-12-08",
-      "title": "Teardown: Rally",
-      "date": "2026-12-08",
-      "platforms": [
-        "Windows PC",
-        "PlayStation 5",
-        "Xbox Series X/S"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/teardown-rally"
-    },
-    {
-      "id": "igdb-game-344878-2026-12-08",
-      "title": "The Glued",
-      "date": "2026-12-08",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/the-glued"
-    },
-    {
-      "id": "igdb-game-431584-2026-12-08",
-      "title": "Thomas & Friends: Wonders of Sodor - Henry Add-On",
-      "date": "2026-12-08",
-      "platforms": [
-        "Windows PC",
-        "PlayStation 4",
-        "PlayStation 5",
-        "Xbox One",
-        "Xbox Series X/S"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/thomas-and-friends-wonders-of-sodor-henry-add-on"
-    },
-    {
-      "id": "igdb-game-398088-2026-12-09",
-      "title": "Deeper Still",
-      "date": "2026-12-09",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/deeper-still"
-    },
-    {
-      "id": "igdb-game-404111-2026-12-09",
-      "title": "HavenCraft",
-      "date": "2026-12-09",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/havencraft--1"
-    },
-    {
-      "id": "igdb-game-379855-2026-12-09",
-      "title": "Merry Crisis",
-      "date": "2026-12-09",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/merry-crisis"
-    },
-    {
-      "id": "igdb-game-351496-2026-12-09",
-      "title": "OneMore",
-      "date": "2026-12-09",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/onemore"
-    },
-    {
-      "id": "igdb-game-251927-2026-12-09",
-      "title": "Parcel Simulator",
-      "date": "2026-12-09",
-      "platforms": [
-        "Xbox Series X/S",
-        "PlayStation 5"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/parcel-simulator"
-    },
-    {
-      "id": "igdb-game-421566-2026-12-09",
-      "title": "Perfectly Folded",
-      "date": "2026-12-09",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/perfectly-folded"
-    },
-    {
-      "id": "igdb-game-427698-2026-12-09",
-      "title": "ScreenBreak",
-      "date": "2026-12-09",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/screenbreak"
-    },
-    {
-      "id": "igdb-game-399969-2026-12-09",
-      "title": "Theatre of War: Rearmed",
-      "date": "2026-12-09",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/theatre-of-war-rearmed"
-    },
-    {
-      "id": "igdb-game-421831-2026-12-09",
-      "title": "Tiny RTS",
-      "date": "2026-12-09",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/tiny-rts"
-    },
-    {
-      "id": "igdb-game-402599-2026-12-09",
-      "title": "Winter Whiskers",
-      "date": "2026-12-09",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/winter-whiskers"
-    },
-    {
-      "id": "igdb-game-258962-2026-12-09",
-      "title": "Wish Upon a Llama",
-      "date": "2026-12-09",
-      "platforms": [
-        "Windows PC",
-        "Xbox One",
-        "Xbox Series X/S",
-        "PlayStation 5",
-        "PlayStation 4"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/wish-upon-a-llama"
-    },
-    {
-      "id": "igdb-game-413109-2026-12-10",
-      "title": "10 Million Pixels",
-      "date": "2026-12-10",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/10-million-pixels"
-    },
-    {
-      "id": "igdb-game-272220-2026-12-10",
-      "title": "4:AM",
-      "date": "2026-12-10",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/4-am"
-    },
-    {
-      "id": "igdb-game-411093-2026-12-10",
-      "title": "Abyssal Lapidary",
-      "date": "2026-12-10",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/abyssal-lapidary"
-    },
-    {
-      "id": "igdb-game-297765-2026-12-10",
-      "title": "Airsoft Online",
-      "date": "2026-12-10",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/airsoft-online"
-    },
-    {
-      "id": "igdb-game-312331-2026-12-10",
-      "title": "Angelian Trigger",
-      "date": "2026-12-10",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/angelian-trigger"
-    },
-    {
-      "id": "igdb-game-280931-2026-12-10",
-      "title": "Arctic Eggs",
-      "date": "2026-12-10",
-      "platforms": [
-        "PlayStation 5"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/arctic-eggs"
-    },
-    {
-      "id": "igdb-game-404715-2026-12-10",
-      "title": "Attack on Titan 3",
-      "date": "2026-12-10",
-      "platforms": [
-        "Windows PC",
-        "PlayStation 5",
-        "Xbox Series X/S"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/attack-on-titan-3"
-    },
-    {
-      "id": "igdb-game-429328-2026-12-10",
-      "title": "Attack on Titan 3: Digital Deluxe Edition",
-      "date": "2026-12-10",
-      "platforms": [
-        "Windows PC",
-        "PlayStation 5",
-        "Xbox Series X/S"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/attack-on-titan-3-digital-deluxe-edition"
-    },
-    {
-      "id": "igdb-game-330066-2026-12-10",
-      "title": "Cat Me If You Can",
-      "date": "2026-12-10",
-      "platforms": [
-        "Xbox Series X/S"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/cat-me-if-you-can"
-    },
-    {
-      "id": "igdb-game-371080-2026-12-10",
-      "title": "Citystate Metropolis",
-      "date": "2026-12-10",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/citystate-metropolis"
-    },
-    {
-      "id": "igdb-game-317112-2026-12-10",
-      "title": "Dragon's Brew",
-      "date": "2026-12-10",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/dragons-brew"
-    },
-    {
-      "id": "igdb-game-411682-2026-12-10",
-      "title": "Hoop Dynasty: Rise of a Legend",
-      "date": "2026-12-10",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/hoop-dynasty-rise-of-a-legend"
-    },
-    {
-      "id": "igdb-game-142661-2026-12-10",
-      "title": "Mad Games Tycoon 2",
-      "date": "2026-12-10",
-      "platforms": [
-        "Xbox One",
-        "Xbox Series X/S"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/mad-games-tycoon-2"
-    },
-    {
-      "id": "igdb-game-414245-2026-12-10",
-      "title": "Ninja Baseball League-Man: Bases Loaded",
-      "date": "2026-12-10",
-      "platforms": [
-        "Windows PC",
-        "PlayStation 5",
-        "Xbox Series X/S"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/ninja-baseball-league-man-bases-loaded"
-    },
-    {
-      "id": "igdb-game-347919-2026-12-10",
-      "title": "Outcity",
-      "date": "2026-12-10",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/outcity"
-    },
-    {
-      "id": "igdb-game-104569-2026-12-10",
-      "title": "Plane Mechanic Simulator",
-      "date": "2026-12-10",
-      "platforms": [
-        "Xbox Series X/S"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/plane-mechanic-simulator"
-    },
-    {
-      "id": "igdb-game-236665-2026-12-10",
-      "title": "Professor Layton and the New World of Steam",
-      "date": "2026-12-10",
-      "platforms": [
-        "Windows PC",
-        "PlayStation 5"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/professor-layton-and-the-new-world-of-steam"
-    },
-    {
-      "id": "igdb-game-425762-2026-12-10",
-      "title": "Ruff Day",
-      "date": "2026-12-10",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/ruff-day"
-    },
-    {
-      "id": "igdb-game-328373-2026-12-10",
-      "title": "Schedule I",
-      "date": "2026-12-10",
-      "platforms": [
-        "Xbox Series X/S"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/schedule-i"
-    },
-    {
-      "id": "igdb-game-393269-2026-12-10",
-      "title": "Stage Tour",
-      "date": "2026-12-10",
-      "platforms": [
-        "Windows PC",
-        "PlayStation 5",
-        "Xbox Series X/S"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/stage-tour"
-    },
-    {
-      "id": "igdb-game-428346-2026-12-10",
-      "title": "That Damn Grass",
-      "date": "2026-12-10",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/that-damn-grass"
-    },
-    {
-      "id": "igdb-game-410820-2026-12-10",
-      "title": "Tinker Islands",
-      "date": "2026-12-10",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/tinker-islands"
-    },
-    {
-      "id": "igdb-game-380871-2026-12-10",
-      "title": "Torii: Beyond the Gates",
-      "date": "2026-12-10",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/torii-beyond-the-gates"
-    },
-    {
-      "id": "igdb-game-376925-2026-12-11",
-      "title": "1985",
-      "date": "2026-12-11",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/1985"
-    },
-    {
-      "id": "igdb-game-279460-2026-12-11",
-      "title": "Beyond the Curtains",
-      "date": "2026-12-11",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/beyond-the-curtains"
-    },
-    {
-      "id": "igdb-game-381684-2026-12-11",
-      "title": "Hollow Knight: Silksong - Sea of Sorrow",
-      "date": "2026-12-11",
-      "platforms": [
-        "Windows PC",
-        "PlayStation 4",
-        "PlayStation 5",
-        "Xbox One",
-        "Xbox Series X/S"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/hollow-knight-silksong-sea-of-sorrow"
-    },
-    {
-      "id": "igdb-game-127152-2026-12-11",
-      "title": "I Am Jesus Christ",
-      "date": "2026-12-11",
-      "platforms": [
-        "Xbox Series X/S",
-        "PlayStation 5"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/i-am-jesus-christ"
-    },
-    {
-      "id": "igdb-game-306174-2026-12-11",
-      "title": "Mourning Tide",
-      "date": "2026-12-11",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/mourning-tide"
-    },
-    {
-      "id": "igdb-game-273818-2026-12-11",
-      "title": "OctaRace",
-      "date": "2026-12-11",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/octarace"
-    },
-    {
-      "id": "igdb-game-125642-2026-12-11",
-      "title": "Path of Exile 2",
-      "date": "2026-12-11",
-      "platforms": [
-        "Windows PC",
-        "PlayStation 5",
-        "Xbox Series X/S"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/path-of-exile-2"
-    },
-    {
-      "id": "igdb-game-411997-2026-12-11",
-      "title": "Wand & Order: Tidy Up the Magic Shop!",
-      "date": "2026-12-11",
-      "platforms": [
-        "Xbox One",
-        "Xbox Series X/S"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/wand-and-order-tidy-up-the-magic-shop"
-    },
-    {
-      "id": "igdb-game-200611-2026-12-14",
-      "title": "Dome Keeper",
-      "date": "2026-12-14",
-      "platforms": [
-        "PlayStation 5"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/dome-keeper"
-    },
-    {
-      "id": "igdb-game-417258-2026-12-14",
-      "title": "FFFF: Fatal Five Finger Fillet",
-      "date": "2026-12-14",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/ffff-fatal-five-finger-fillet"
-    },
-    {
-      "id": "igdb-game-276290-2026-12-14",
-      "title": "Kugle",
-      "date": "2026-12-14",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/kugle"
-    },
-    {
-      "id": "igdb-game-343335-2026-12-14",
-      "title": "Silver Palace",
-      "date": "2026-12-14",
-      "platforms": [
-        "Windows PC",
-        "PlayStation 5"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/silver-palace"
-    },
-    {
-      "id": "igdb-game-412248-2026-12-14",
-      "title": "Snap & Print",
-      "date": "2026-12-14",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/snap-and-print"
-    },
-    {
-      "id": "igdb-game-386172-2026-12-14",
-      "title": "Stardust: Wish of Witch",
-      "date": "2026-12-14",
-      "platforms": [
-        "PlayStation 5"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/stardust-wish-of-witch"
-    },
-    {
-      "id": "igdb-game-419311-2026-12-15",
-      "title": "Defilade",
-      "date": "2026-12-15",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/defilade"
-    },
-    {
-      "id": "igdb-game-392046-2026-12-15",
-      "title": "Grand Theft Auto: Vice City Stories 20th Anniversary Edition",
-      "date": "2026-12-15",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/grand-theft-auto-vice-city-stories-20th-anniversary-edition"
-    },
-    {
-      "id": "igdb-game-403340-2026-12-15",
-      "title": "My Type of Goblin: A Climbing ASDFenture",
-      "date": "2026-12-15",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/my-type-of-goblin-a-climbing-asdfenture"
-    },
-    {
-      "id": "igdb-game-327451-2026-12-15",
-      "title": "Net Raiders",
-      "date": "2026-12-15",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/net-raiders"
-    },
-    {
-      "id": "igdb-game-22338-2026-12-15",
-      "title": "Pizza vs. Skeletons",
-      "date": "2026-12-15",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/pizza-vs-skeletons"
-    },
-    {
-      "id": "igdb-game-387321-2026-12-15",
-      "title": "Project Atlas",
-      "date": "2026-12-15",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/project-atlas--4"
-    },
-    {
-      "id": "igdb-game-399476-2026-12-15",
-      "title": "Sandcastle",
-      "date": "2026-12-15",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/sandcastle--1"
-    },
-    {
-      "id": "igdb-game-414849-2026-12-15",
-      "title": "Sanitarium Enhanced",
-      "date": "2026-12-15",
-      "platforms": [
-        "Windows PC",
-        "PlayStation 4",
-        "PlayStation 5",
-        "Xbox Series X/S"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/sanitarium-enhanced"
-    },
-    {
-      "id": "igdb-game-423076-2026-12-15",
-      "title": "Sunny Orchard",
-      "date": "2026-12-15",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/sunny-orchard"
-    },
-    {
-      "id": "igdb-game-416647-2026-12-16",
-      "title": "Did You See That?",
-      "date": "2026-12-16",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/did-you-see-that"
-    },
-    {
-      "id": "igdb-game-309309-2026-12-16",
-      "title": "Fakutori",
-      "date": "2026-12-16",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/fakutori"
-    },
-    {
-      "id": "igdb-game-383456-2026-12-16",
-      "title": "Hunter From Hell",
-      "date": "2026-12-16",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/hunter-from-hell--1"
-    },
-    {
-      "id": "igdb-game-347841-2026-12-16",
-      "title": "There Are No Ghosts at the Grand",
-      "date": "2026-12-16",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/there-are-no-ghosts-at-the-grand"
-    },
-    {
-      "id": "igdb-game-283926-2026-12-17",
-      "title": "Animal Shelter 2",
-      "date": "2026-12-17",
-      "platforms": [
-        "Xbox Series X/S"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/animal-shelter-2"
-    },
-    {
-      "id": "igdb-game-403093-2026-12-17",
-      "title": "Archivist: Tidy Up & Sort",
-      "date": "2026-12-17",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/archivist-tidy-up-and-sort"
-    },
-    {
-      "id": "igdb-game-395886-2026-12-17",
-      "title": "Chew Your Food",
-      "date": "2026-12-17",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/chew-your-food"
-    },
-    {
-      "id": "igdb-game-429193-2026-12-17",
-      "title": "Dull Ache",
-      "date": "2026-12-17",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/dull-ache--1"
-    },
-    {
-      "id": "igdb-game-311834-2026-12-17",
-      "title": "Meat Engine",
-      "date": "2026-12-17",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/meat-engine"
-    },
-    {
-      "id": "igdb-game-406932-2026-12-17",
-      "title": "School Owner Simulator",
-      "date": "2026-12-17",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/school-owner-simulator"
-    },
-    {
-      "id": "igdb-game-424286-2026-12-18",
-      "title": "Bloom & Dine",
-      "date": "2026-12-18",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/bloom-and-dine"
-    },
-    {
-      "id": "igdb-game-419281-2026-12-19",
-      "title": "Scratch It! Lucky Cards",
-      "date": "2026-12-19",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/scratch-it-lucky-cards"
-    },
-    {
-      "id": "igdb-game-416287-2026-12-21",
-      "title": "Rainbow Tower Defense",
-      "date": "2026-12-21",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/rainbow-tower-defense"
-    },
-    {
-      "id": "igdb-game-369085-2026-12-21",
-      "title": "The Dowsing",
-      "date": "2026-12-21",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/the-dowsing"
-    },
-    {
-      "id": "igdb-game-353382-2026-12-22",
-      "title": "Farm of the Unseen",
-      "date": "2026-12-22",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/farm-of-the-unseen"
-    },
-    {
-      "id": "igdb-game-401139-2026-12-25",
-      "title": "Null",
-      "date": "2026-12-25",
-      "platforms": [
-        "Windows PC"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/null--3"
-    },
-    {
-      "id": "igdb-game-343434-2026-12-30",
-      "title": "DineInn",
-      "date": "2026-12-30",
-      "platforms": [
         "Windows PC"
       ],
       "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/dineinn"
+      "igdbUrl": "https://www.igdb.com/games/touhou-niku-danmaku"
     },
     {
-      "id": "igdb-game-430628-2026-12-30",
-      "title": "The Sons of Bostan",
-      "date": "2026-12-30",
+      "id": "igdb-game-438280-2027-01-01",
+      "title": "City Shop Master",
+      "date": "2027-01-01",
       "platforms": [
         "Windows PC"
       ],
       "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/the-sons-of-bostan"
+      "igdbUrl": "https://www.igdb.com/games/city-shop-master"
     },
     {
       "id": "igdb-game-400252-2027-01-01",
@@ -1772,14 +720,34 @@
       "igdbUrl": "https://www.igdb.com/games/last-floor-paradox"
     },
     {
-      "id": "igdb-game-427254-2027-01-01",
-      "title": "VR Sandbox",
-      "date": "2027-01-01",
+      "id": "igdb-game-430492-2027-01-02",
+      "title": "Cavaleiros Celestiais",
+      "date": "2027-01-02",
       "platforms": [
         "Windows PC"
       ],
       "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/vr-sandbox"
+      "igdbUrl": "https://www.igdb.com/games/cavaleiros-celestiais"
+    },
+    {
+      "id": "igdb-game-406829-2027-01-05",
+      "title": "Fairy Springs",
+      "date": "2027-01-05",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/fairy-springs"
+    },
+    {
+      "id": "igdb-game-417258-2027-01-05",
+      "title": "FFFF: Fatal Five Finger Fillet",
+      "date": "2027-01-05",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/ffff-fatal-five-finger-fillet"
     },
     {
       "id": "igdb-game-268969-2027-01-05",
@@ -1792,6 +760,16 @@
       "igdbUrl": "https://www.igdb.com/games/online-obsession"
     },
     {
+      "id": "igdb-game-258580-2027-01-05",
+      "title": "Waking Tides",
+      "date": "2027-01-05",
+      "platforms": [
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/waking-tides"
+    },
+    {
       "id": "igdb-game-316445-2027-01-06",
       "title": "A Developer Nightmare",
       "date": "2027-01-06",
@@ -1800,6 +778,16 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/a-developer-nightmare"
+    },
+    {
+      "id": "igdb-game-438508-2027-01-06",
+      "title": "Metropolia",
+      "date": "2027-01-06",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/metropolia"
     },
     {
       "id": "igdb-game-378225-2027-01-07",
@@ -1818,7 +806,6 @@
       "title": "BrokenLore: Ascend",
       "date": "2027-01-07",
       "platforms": [
-        "Windows PC",
         "PlayStation 5",
         "Xbox Series X/S"
       ],
@@ -1836,6 +823,17 @@
       "igdbUrl": "https://www.igdb.com/games/emberville"
     },
     {
+      "id": "igdb-game-248238-2027-01-07",
+      "title": "Everholm",
+      "date": "2027-01-07",
+      "platforms": [
+        "PlayStation 5",
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/everholm"
+    },
+    {
       "id": "igdb-game-362762-2027-01-07",
       "title": "Frontline Logistics: Isarian Warfare",
       "date": "2027-01-07",
@@ -1844,6 +842,16 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/frontline-logistics-isarian-warfare"
+    },
+    {
+      "id": "igdb-game-400393-2027-01-07",
+      "title": "The Kingsward",
+      "date": "2027-01-07",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/the-kingsward"
     },
     {
       "id": "igdb-game-432834-2027-01-07",
@@ -1866,6 +874,16 @@
       "igdbUrl": "https://www.igdb.com/games/ember-and-blade"
     },
     {
+      "id": "igdb-game-139325-2027-01-08",
+      "title": "Idlescape",
+      "date": "2027-01-08",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/idlescape"
+    },
+    {
       "id": "igdb-game-393583-2027-01-08",
       "title": "Midgardr",
       "date": "2027-01-08",
@@ -1886,6 +904,36 @@
       "igdbUrl": "https://www.igdb.com/games/zaos"
     },
     {
+      "id": "igdb-game-436368-2027-01-09",
+      "title": "Happy Dumplings",
+      "date": "2027-01-09",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/happy-dumplings"
+    },
+    {
+      "id": "igdb-game-406889-2027-01-11",
+      "title": "Craft & Deliver",
+      "date": "2027-01-11",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/craft-and-deliver"
+    },
+    {
+      "id": "igdb-game-402715-2027-01-11",
+      "title": "Fossilfuel 3",
+      "date": "2027-01-11",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/fossilfuel-3"
+    },
+    {
       "id": "igdb-game-394698-2027-01-12",
       "title": "Blighten",
       "date": "2027-01-12",
@@ -1894,6 +942,16 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/blighten"
+    },
+    {
+      "id": "igdb-game-431073-2027-01-12",
+      "title": "Dungelo",
+      "date": "2027-01-12",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/dungelo"
     },
     {
       "id": "igdb-game-405152-2027-01-12",
@@ -1917,6 +975,16 @@
       "igdbUrl": "https://www.igdb.com/games/paper-shredder"
     },
     {
+      "id": "igdb-game-381966-2027-01-12",
+      "title": "Steel Bounty",
+      "date": "2027-01-12",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/steel-bounty"
+    },
+    {
       "id": "igdb-game-338318-2027-01-12",
       "title": "Terror Type: A.L.C.H.E.M.Y.",
       "date": "2027-01-12",
@@ -1927,6 +995,16 @@
       "igdbUrl": "https://www.igdb.com/games/terror-type-alchemy"
     },
     {
+      "id": "igdb-game-438172-2027-01-12",
+      "title": "The Vile Dungeon of Cairnmoor",
+      "date": "2027-01-12",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/the-vile-dungeon-of-cairnmoor"
+    },
+    {
       "id": "igdb-game-307220-2027-01-12",
       "title": "To Kill a God",
       "date": "2027-01-12",
@@ -1935,6 +1013,40 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/to-kill-a-god"
+    },
+    {
+      "id": "igdb-game-292994-2027-01-13",
+      "title": "Goeland: Seagull Adventure",
+      "date": "2027-01-13",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/goeland-seagull-adventure"
+    },
+    {
+      "id": "igdb-game-429635-2027-01-13",
+      "title": "Lucky Luke: The Lonesome Cowboy Collection",
+      "date": "2027-01-13",
+      "platforms": [
+        "Windows PC",
+        "PlayStation 4",
+        "PlayStation 5",
+        "Xbox One",
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/lucky-luke-the-lonesome-cowboy-collection"
+    },
+    {
+      "id": "igdb-game-216937-2027-01-13",
+      "title": "Pseudo-Psy Play",
+      "date": "2027-01-13",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/pseudo-psy-play"
     },
     {
       "id": "igdb-game-301031-2027-01-14",
@@ -1949,6 +1061,16 @@
       "igdbUrl": "https://www.igdb.com/games/13z-the-zodiac-trials"
     },
     {
+      "id": "igdb-game-377235-2027-01-14",
+      "title": "BrokenLore: Ascend",
+      "date": "2027-01-14",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/brokenlore-ascend"
+    },
+    {
       "id": "igdb-game-366895-2027-01-14",
       "title": "Danganronpa 2x2",
       "date": "2027-01-14",
@@ -1961,6 +1083,16 @@
       "igdbUrl": "https://www.igdb.com/games/danganronpa-2x2"
     },
     {
+      "id": "igdb-game-225604-2027-01-14",
+      "title": "Endacopia",
+      "date": "2027-01-14",
+      "platforms": [
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/endacopia"
+    },
+    {
       "id": "igdb-game-366367-2027-01-14",
       "title": "Flask",
       "date": "2027-01-14",
@@ -1969,6 +1101,26 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/flask"
+    },
+    {
+      "id": "igdb-game-413472-2027-01-14",
+      "title": "Half Grip",
+      "date": "2027-01-14",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/half-grip"
+    },
+    {
+      "id": "igdb-game-368377-2027-01-14",
+      "title": "Monster Lab Simulator",
+      "date": "2027-01-14",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/monster-lab-simulator"
     },
     {
       "id": "igdb-game-324225-2027-01-14",
@@ -1992,6 +1144,28 @@
       "igdbUrl": "https://www.igdb.com/games/remnants-of-rlyeh"
     },
     {
+      "id": "igdb-game-438471-2027-01-14",
+      "title": "Stormbloom",
+      "date": "2027-01-14",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/stormbloom"
+    },
+    {
+      "id": "igdb-game-422546-2027-01-14",
+      "title": "Sturmjäger",
+      "date": "2027-01-14",
+      "platforms": [
+        "PlayStation 5",
+        "Xbox Series X/S",
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/sturmjager"
+    },
+    {
       "id": "igdb-game-414224-2027-01-14",
       "title": "Terranigma",
       "date": "2027-01-14",
@@ -2005,6 +1179,16 @@
       "igdbUrl": "https://www.igdb.com/games/terranigma--1"
     },
     {
+      "id": "igdb-game-312678-2027-01-15",
+      "title": "Akaneiro ni Somaru Saka",
+      "date": "2027-01-15",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/akaneiro-ni-somaru-saka"
+    },
+    {
       "id": "igdb-game-262712-2027-01-15",
       "title": "Ananta",
       "date": "2027-01-15",
@@ -2016,6 +1200,36 @@
       "igdbUrl": "https://www.igdb.com/games/ananta"
     },
     {
+      "id": "igdb-game-351155-2027-01-15",
+      "title": "Hellmart",
+      "date": "2027-01-15",
+      "platforms": [
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/hellmart"
+    },
+    {
+      "id": "igdb-game-405554-2027-01-15",
+      "title": "Hellsino",
+      "date": "2027-01-15",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/hellsino"
+    },
+    {
+      "id": "igdb-game-414632-2027-01-15",
+      "title": "Medium Rare",
+      "date": "2027-01-15",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/medium-rare--2"
+    },
+    {
       "id": "igdb-game-399951-2027-01-15",
       "title": "Required Synergy Workshop: Deja Damnation",
       "date": "2027-01-15",
@@ -2024,6 +1238,26 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/required-synergy-workshop-deja-damnation"
+    },
+    {
+      "id": "igdb-game-425762-2027-01-15",
+      "title": "Ruff Day",
+      "date": "2027-01-15",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/ruff-day"
+    },
+    {
+      "id": "igdb-game-436723-2027-01-15",
+      "title": "Smash Slime",
+      "date": "2027-01-15",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/smash-slime"
     },
     {
       "id": "igdb-game-325599-2027-01-15",
@@ -2049,11 +1283,53 @@
       "igdbUrl": "https://www.igdb.com/games/tankrat"
     },
     {
+      "id": "igdb-game-424709-2027-01-18",
+      "title": "Address The Mess",
+      "date": "2027-01-18",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/address-the-mess"
+    },
+    {
+      "id": "igdb-game-244893-2027-01-18",
+      "title": "Arisen Force: Vonimir",
+      "date": "2027-01-18",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/arisen-force-vonimir"
+    },
+    {
+      "id": "igdb-game-405107-2027-01-18",
+      "title": "Clowntown",
+      "date": "2027-01-18",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/clowntown"
+    },
+    {
+      "id": "igdb-game-259216-2027-01-18",
+      "title": "Cook, Serve, Delicious: Remustard!",
+      "date": "2027-01-18",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/cook-serve-delicious-remustard"
+    },
+    {
       "id": "igdb-game-400795-2027-01-18",
       "title": "Curse of the Crimson Stag",
       "date": "2027-01-18",
       "platforms": [
-        "Xbox Series X/S"
+        "Xbox Series X/S",
+        "Windows PC",
+        "PlayStation 5"
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/curse-of-the-crimson-stag"
@@ -2079,6 +1355,26 @@
       "igdbUrl": "https://www.igdb.com/games/dungeons-of-dreadrock-2-the-dead-kings-secret"
     },
     {
+      "id": "igdb-game-361817-2027-01-18",
+      "title": "Grindworm",
+      "date": "2027-01-18",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/grindworm"
+    },
+    {
+      "id": "igdb-game-409814-2027-01-18",
+      "title": "Idle Tides",
+      "date": "2027-01-18",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/idle-tides"
+    },
+    {
       "id": "igdb-game-418751-2027-01-18",
       "title": "Ironwake",
       "date": "2027-01-18",
@@ -2099,6 +1395,56 @@
       "igdbUrl": "https://www.igdb.com/games/mr-toilet"
     },
     {
+      "id": "igdb-game-388917-2027-01-18",
+      "title": "Toymaker: Threads of Joy",
+      "date": "2027-01-18",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/toymaker-threads-of-joy"
+    },
+    {
+      "id": "igdb-game-348741-2027-01-18",
+      "title": "Warag",
+      "date": "2027-01-18",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/warag"
+    },
+    {
+      "id": "igdb-game-398522-2027-01-19",
+      "title": "Construction Simulator: Evolution",
+      "date": "2027-01-19",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/construction-simulator-evolution"
+    },
+    {
+      "id": "igdb-game-347185-2027-01-19",
+      "title": "Deep Pixel Melancholy",
+      "date": "2027-01-19",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/deep-pixel-melancholy"
+    },
+    {
+      "id": "igdb-game-151031-2027-01-19",
+      "title": "Hostile Mars",
+      "date": "2027-01-19",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/hostile-mars"
+    },
+    {
       "id": "igdb-game-285950-2027-01-19",
       "title": "isekizima: Ruins and Tails Journey",
       "date": "2027-01-19",
@@ -2107,6 +1453,27 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/isekizima-ruins-and-tails-journey"
+    },
+    {
+      "id": "igdb-game-434974-2027-01-19",
+      "title": "Natural Causes",
+      "date": "2027-01-19",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/natural-causes"
+    },
+    {
+      "id": "igdb-game-204438-2027-01-19",
+      "title": "Nitro Kid",
+      "date": "2027-01-19",
+      "platforms": [
+        "Xbox Series X/S",
+        "PlayStation 5"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/nitro-kid"
     },
     {
       "id": "igdb-game-307263-2027-01-19",
@@ -2139,6 +1506,16 @@
       "igdbUrl": "https://www.igdb.com/games/teach-my-little-sister-how-to-drive"
     },
     {
+      "id": "igdb-game-365094-2027-01-19",
+      "title": "Tiny Shop",
+      "date": "2027-01-19",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/tiny-shop--1"
+    },
+    {
       "id": "igdb-game-261146-2027-01-19",
       "title": "Titan Quest II",
       "date": "2027-01-19",
@@ -2151,6 +1528,26 @@
       "igdbUrl": "https://www.igdb.com/games/titan-quest-ii"
     },
     {
+      "id": "igdb-game-361819-2027-01-19",
+      "title": "Victory Banner",
+      "date": "2027-01-19",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/victory-banner"
+    },
+    {
+      "id": "igdb-game-292419-2027-01-20",
+      "title": "Cat Secretary",
+      "date": "2027-01-20",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/cat-secretary"
+    },
+    {
       "id": "igdb-game-408988-2027-01-20",
       "title": "Cats in the Shell",
       "date": "2027-01-20",
@@ -2159,6 +1556,96 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/cats-in-the-shell"
+    },
+    {
+      "id": "igdb-game-395886-2027-01-20",
+      "title": "Chew Your Food",
+      "date": "2027-01-20",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/chew-your-food"
+    },
+    {
+      "id": "igdb-game-428965-2027-01-20",
+      "title": "Drain It All",
+      "date": "2027-01-20",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/drain-it-all"
+    },
+    {
+      "id": "igdb-game-177862-2027-01-20",
+      "title": "Enter the Chronosphere",
+      "date": "2027-01-20",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/enter-the-chronosphere"
+    },
+    {
+      "id": "igdb-game-417698-2027-01-20",
+      "title": "Family Time",
+      "date": "2027-01-20",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/family-time"
+    },
+    {
+      "id": "igdb-game-362893-2027-01-20",
+      "title": "Find My Frogs: Branches",
+      "date": "2027-01-20",
+      "platforms": [
+        "Xbox One"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/find-my-frogs-branches"
+    },
+    {
+      "id": "igdb-game-431850-2027-01-20",
+      "title": "Guild Wars: Afterlife",
+      "date": "2027-01-20",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/guild-wars-afterlife"
+    },
+    {
+      "id": "igdb-game-386505-2027-01-20",
+      "title": "Hero's Adventure: Another Tale",
+      "date": "2027-01-20",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/heros-adventure-another-tale"
+    },
+    {
+      "id": "igdb-game-271020-2027-01-20",
+      "title": "Hexrite",
+      "date": "2027-01-20",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/hexrite"
+    },
+    {
+      "id": "igdb-game-399373-2027-01-20",
+      "title": "Iron Inc.",
+      "date": "2027-01-20",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/iron-inc"
     },
     {
       "id": "igdb-game-247780-2027-01-20",
@@ -2171,6 +1658,16 @@
       "igdbUrl": "https://www.igdb.com/games/portabellows"
     },
     {
+      "id": "igdb-game-382399-2027-01-20",
+      "title": "Rogue's Odyssey",
+      "date": "2027-01-20",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/rogues-odyssey--1"
+    },
+    {
       "id": "igdb-game-322766-2027-01-20",
       "title": "Rottenroots",
       "date": "2027-01-20",
@@ -2179,6 +1676,27 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/rottenroots"
+    },
+    {
+      "id": "igdb-game-258672-2027-01-20",
+      "title": "Sealed Gate",
+      "date": "2027-01-20",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/sealed-gate"
+    },
+    {
+      "id": "igdb-game-159299-2027-01-20",
+      "title": "Storyteller",
+      "date": "2027-01-20",
+      "platforms": [
+        "PlayStation 5",
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/storyteller--1"
     },
     {
       "id": "igdb-game-279615-2027-01-20",
@@ -2190,6 +1708,16 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/usual-june"
+    },
+    {
+      "id": "igdb-game-389278-2027-01-20",
+      "title": "Void Diver: Escape From the Abyss",
+      "date": "2027-01-20",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/void-diver-escape-from-the-abyss"
     },
     {
       "id": "igdb-game-344505-2027-01-20",
@@ -2230,10 +1758,21 @@
       "title": "Calx",
       "date": "2027-01-21",
       "platforms": [
-        "Windows PC"
+        "Windows PC",
+        "Xbox Series X/S"
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/calx"
+    },
+    {
+      "id": "igdb-game-402877-2027-01-21",
+      "title": "Cozy Campfire Club",
+      "date": "2027-01-21",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/cozy-campfire-club"
     },
     {
       "id": "igdb-game-304743-2027-01-21",
@@ -2244,6 +1783,16 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/demon-tides"
+    },
+    {
+      "id": "igdb-game-430138-2027-01-21",
+      "title": "Drawing Impostor",
+      "date": "2027-01-21",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/drawing-impostor"
     },
     {
       "id": "igdb-game-415176-2027-01-21",
@@ -2276,6 +1825,18 @@
       "igdbUrl": "https://www.igdb.com/games/forza-horizon-6-premium-edition"
     },
     {
+      "id": "igdb-game-422303-2027-01-21",
+      "title": "Forza Horizon 6: Racers Paradise",
+      "date": "2027-01-21",
+      "platforms": [
+        "Windows PC",
+        "PlayStation 5",
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/forza-horizon-6-racers-paradise"
+    },
+    {
       "id": "igdb-game-339609-2027-01-21",
       "title": "Frostrail",
       "date": "2027-01-21",
@@ -2296,6 +1857,66 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/hark-the-ghoul"
+    },
+    {
+      "id": "igdb-game-349279-2027-01-21",
+      "title": "Harventure",
+      "date": "2027-01-21",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/harventure"
+    },
+    {
+      "id": "igdb-game-319345-2027-01-21",
+      "title": "Hawthorn",
+      "date": "2027-01-21",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/hawthorn"
+    },
+    {
+      "id": "igdb-game-388355-2027-01-21",
+      "title": "Hellcard II",
+      "date": "2027-01-21",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/hellcard-ii"
+    },
+    {
+      "id": "igdb-game-403833-2027-01-21",
+      "title": "Into The Haunted Land",
+      "date": "2027-01-21",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/into-the-haunted-land"
+    },
+    {
+      "id": "igdb-game-415182-2027-01-21",
+      "title": "Matelotes",
+      "date": "2027-01-21",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/matelotes"
+    },
+    {
+      "id": "igdb-game-327451-2027-01-21",
+      "title": "Net Raiders",
+      "date": "2027-01-21",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/net-raiders"
     },
     {
       "id": "igdb-game-417744-2027-01-21",
@@ -2320,6 +1941,26 @@
       "igdbUrl": "https://www.igdb.com/games/panzer-dragoon-zwei-remake"
     },
     {
+      "id": "igdb-game-423739-2027-01-21",
+      "title": "Partial",
+      "date": "2027-01-21",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/partial"
+    },
+    {
+      "id": "igdb-game-414953-2027-01-21",
+      "title": "RollerCoaster Tycoon Wonderworks",
+      "date": "2027-01-21",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/rollercoaster-tycoon-wonderworks"
+    },
+    {
       "id": "igdb-game-388342-2027-01-21",
       "title": "Shadowstone",
       "date": "2027-01-21",
@@ -2330,6 +1971,50 @@
       "igdbUrl": "https://www.igdb.com/games/shadowstone"
     },
     {
+      "id": "igdb-game-311932-2027-01-21",
+      "title": "Solateria",
+      "date": "2027-01-21",
+      "platforms": [
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/solateria"
+    },
+    {
+      "id": "igdb-game-415792-2027-01-21",
+      "title": "Soulstonia",
+      "date": "2027-01-21",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/soulstonia"
+    },
+    {
+      "id": "igdb-game-358807-2027-01-21",
+      "title": "Starfinder: Afterlight",
+      "date": "2027-01-21",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/starfinder-afterlight"
+    },
+    {
+      "id": "igdb-game-366585-2027-01-21",
+      "title": "Talaka",
+      "date": "2027-01-21",
+      "platforms": [
+        "Xbox One",
+        "Xbox Series X/S",
+        "Windows PC",
+        "PlayStation 4",
+        "PlayStation 5"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/talaka"
+    },
+    {
       "id": "igdb-game-375250-2027-01-21",
       "title": "UvsU: You vs. You",
       "date": "2027-01-21",
@@ -2338,6 +2023,49 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/uvsu-you-vs-you"
+    },
+    {
+      "id": "igdb-game-287707-2027-01-21",
+      "title": "Whirlight: No Time To Trip",
+      "date": "2027-01-21",
+      "platforms": [
+        "PlayStation 4",
+        "PlayStation 5",
+        "Xbox One",
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/whirlight-no-time-to-trip"
+    },
+    {
+      "id": "igdb-game-262766-2027-01-22",
+      "title": "Janet DeMornay is a Slumlord (and a witch)",
+      "date": "2027-01-22",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/janet-demornay-is-a-slumlord-and-a-witch"
+    },
+    {
+      "id": "igdb-game-338685-2027-01-22",
+      "title": "Lenin Street Geek Shop",
+      "date": "2027-01-22",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/lenin-street-geek-shop"
+    },
+    {
+      "id": "igdb-game-330073-2027-01-22",
+      "title": "Pico Drift",
+      "date": "2027-01-22",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/pico-drift"
     },
     {
       "id": "igdb-game-201715-2027-01-22",
@@ -2360,6 +2088,26 @@
       "igdbUrl": "https://www.igdb.com/games/undermire"
     },
     {
+      "id": "igdb-game-419281-2027-01-23",
+      "title": "Scratch It! Lucky Cards",
+      "date": "2027-01-23",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/scratch-it-lucky-cards"
+    },
+    {
+      "id": "igdb-game-191817-2027-01-25",
+      "title": "Ardenfall",
+      "date": "2027-01-25",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/ardenfall"
+    },
+    {
       "id": "igdb-game-308593-2027-01-25",
       "title": "Art Shop Simulator",
       "date": "2027-01-25",
@@ -2368,6 +2116,56 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/art-shop-simulator"
+    },
+    {
+      "id": "igdb-game-359047-2027-01-25",
+      "title": "Game Store Chronicle",
+      "date": "2027-01-25",
+      "platforms": [
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/game-store-chronicle"
+    },
+    {
+      "id": "igdb-game-324568-2027-01-25",
+      "title": "Nighthold",
+      "date": "2027-01-25",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/nighthold"
+    },
+    {
+      "id": "igdb-game-396123-2027-01-25",
+      "title": "Oh Apollo!",
+      "date": "2027-01-25",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/oh-apollo"
+    },
+    {
+      "id": "igdb-game-268251-2027-01-25",
+      "title": "Rogue Mech",
+      "date": "2027-01-25",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/rogue-mech"
+    },
+    {
+      "id": "igdb-game-334133-2027-01-26",
+      "title": "Bless You Again",
+      "date": "2027-01-26",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/bless-you-again"
     },
     {
       "id": "igdb-game-283903-2027-01-26",
@@ -2411,6 +2209,26 @@
       "igdbUrl": "https://www.igdb.com/games/forza-horizon-6-deluxe-edition"
     },
     {
+      "id": "igdb-game-380943-2027-01-26",
+      "title": "Gate Guard Simulator",
+      "date": "2027-01-26",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/gate-guard-simulator"
+    },
+    {
+      "id": "igdb-game-391773-2027-01-26",
+      "title": "Primal Survival",
+      "date": "2027-01-26",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/primal-survival"
+    },
+    {
       "id": "igdb-game-324572-2027-01-26",
       "title": "Sol Mates",
       "date": "2027-01-26",
@@ -2419,6 +2237,29 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/sol-mates"
+    },
+    {
+      "id": "igdb-game-404720-2027-01-26",
+      "title": "Street Fighter 6: Year 4 - Tifa",
+      "date": "2027-01-26",
+      "platforms": [
+        "Windows PC",
+        "PlayStation 4",
+        "PlayStation 5",
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/street-fighter-6-year-4-tifa"
+    },
+    {
+      "id": "igdb-game-352471-2027-01-26",
+      "title": "Teamcrafter",
+      "date": "2027-01-26",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/teamcrafter"
     },
     {
       "id": "igdb-game-345793-2027-01-26",
@@ -2443,6 +2284,26 @@
       "igdbUrl": "https://www.igdb.com/games/voivod-the-nuclear-warrior"
     },
     {
+      "id": "igdb-game-351786-2027-01-27",
+      "title": "Die Deep",
+      "date": "2027-01-27",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/die-deep"
+    },
+    {
+      "id": "igdb-game-349371-2027-01-27",
+      "title": "Dungeons & Desserts",
+      "date": "2027-01-27",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/dungeons-and-desserts--1"
+    },
+    {
       "id": "igdb-game-400545-2027-01-27",
       "title": "Fallgrade",
       "date": "2027-01-27",
@@ -2451,6 +2312,16 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/fallgrade"
+    },
+    {
+      "id": "igdb-game-265621-2027-01-27",
+      "title": "Hollow Home",
+      "date": "2027-01-27",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/hollow-home"
     },
     {
       "id": "igdb-game-269682-2027-01-27",
@@ -2464,6 +2335,27 @@
       "igdbUrl": "https://www.igdb.com/games/prison-of-husks"
     },
     {
+      "id": "igdb-game-333047-2027-01-27",
+      "title": "RockBeasts",
+      "date": "2027-01-27",
+      "platforms": [
+        "Windows PC",
+        "PlayStation 5"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/rockbeasts"
+    },
+    {
+      "id": "igdb-game-303123-2027-01-28",
+      "title": "Agama Versus Bugs",
+      "date": "2027-01-28",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/agama-versus-bugs"
+    },
+    {
       "id": "igdb-game-346684-2027-01-28",
       "title": "Cleaner Company",
       "date": "2027-01-28",
@@ -2475,13 +2367,25 @@
     },
     {
       "id": "igdb-game-404091-2027-01-28",
-      "title": "Come To My Party!",
+      "title": "Come to My Party!",
       "date": "2027-01-28",
       "platforms": [
         "Windows PC"
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/come-to-my-party"
+    },
+    {
+      "id": "igdb-game-414459-2027-01-28",
+      "title": "Ever After Again: A Stories Adventure",
+      "date": "2027-01-28",
+      "platforms": [
+        "Windows PC",
+        "PlayStation 5",
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/ever-after-again-a-stories-adventure"
     },
     {
       "id": "igdb-game-142911-2027-01-28",
@@ -2504,6 +2408,16 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/heroes-frontiers"
+    },
+    {
+      "id": "igdb-game-433021-2027-01-28",
+      "title": "How 2D Girl Ends Up in Siberia",
+      "date": "2027-01-28",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/how-2d-girl-ends-up-in-siberia"
     },
     {
       "id": "igdb-game-249854-2027-01-28",
@@ -2540,6 +2454,16 @@
       "igdbUrl": "https://www.igdb.com/games/nioh-3"
     },
     {
+      "id": "igdb-game-411805-2027-01-28",
+      "title": "Oar'some Adventures",
+      "date": "2027-01-28",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/oarsome-adventures"
+    },
+    {
       "id": "igdb-game-430140-2027-01-28",
       "title": "Overcharge",
       "date": "2027-01-28",
@@ -2548,6 +2472,36 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/overcharge"
+    },
+    {
+      "id": "igdb-game-250972-2027-01-28",
+      "title": "Spaceman Memories",
+      "date": "2027-01-28",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/spaceman-memories"
+    },
+    {
+      "id": "igdb-game-266021-2027-01-28",
+      "title": "Swordeye",
+      "date": "2027-01-28",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/swordeye"
+    },
+    {
+      "id": "igdb-game-394675-2027-01-28",
+      "title": "The 9th Dragon",
+      "date": "2027-01-28",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/the-9th-dragon"
     },
     {
       "id": "igdb-game-362040-2027-01-28",
@@ -2570,18 +2524,6 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/until-dawn-2"
-    },
-    {
-      "id": "igdb-game-344655-2027-01-28",
-      "title": "Warhammer 40,000: Dark Heresy",
-      "date": "2027-01-28",
-      "platforms": [
-        "Windows PC",
-        "PlayStation 5",
-        "Xbox Series X/S"
-      ],
-      "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/warhammer-40000-dark-heresy"
     },
     {
       "id": "igdb-game-67195-2027-01-28",
@@ -2607,6 +2549,46 @@
       "igdbUrl": "https://www.igdb.com/games/estella"
     },
     {
+      "id": "igdb-game-375218-2027-01-29",
+      "title": "Five More Minutes",
+      "date": "2027-01-29",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/five-more-minutes"
+    },
+    {
+      "id": "igdb-game-143361-2027-01-29",
+      "title": "Heart of Muriet",
+      "date": "2027-01-29",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/heart-of-muriet"
+    },
+    {
+      "id": "igdb-game-388921-2027-01-29",
+      "title": "Remote Control",
+      "date": "2027-01-29",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/remote-control--1"
+    },
+    {
+      "id": "igdb-game-351254-2027-01-29",
+      "title": "Shardbreakers",
+      "date": "2027-01-29",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/shardbreakers"
+    },
+    {
       "id": "igdb-game-353295-2027-01-29",
       "title": "Stabjack",
       "date": "2027-01-29",
@@ -2615,6 +2597,26 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/stabjack"
+    },
+    {
+      "id": "igdb-game-429985-2027-01-29",
+      "title": "Wretched Tales: Cinderella",
+      "date": "2027-01-29",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/wretched-tales-cinderella"
+    },
+    {
+      "id": "igdb-game-412247-2027-01-30",
+      "title": "Sunset Artisan Chocolate",
+      "date": "2027-01-30",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/sunset-artisan-chocolate"
     },
     {
       "id": "igdb-game-386440-2027-02-01",
@@ -2642,6 +2644,16 @@
       "igdbUrl": "https://www.igdb.com/games/elta-defy-all-gods"
     },
     {
+      "id": "igdb-game-415905-2027-02-02",
+      "title": "Fleshgrinder",
+      "date": "2027-02-02",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/fleshgrinder"
+    },
+    {
       "id": "igdb-game-346715-2027-02-02",
       "title": "Game Quest: The Backlog Battler",
       "date": "2027-02-02",
@@ -2650,6 +2662,16 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/game-quest-the-backlog-battler"
+    },
+    {
+      "id": "igdb-game-277294-2027-02-02",
+      "title": "Northanda Chronicles",
+      "date": "2027-02-02",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/northanda-chronicles--1"
     },
     {
       "id": "igdb-game-423526-2027-02-03",
@@ -2670,6 +2692,18 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/flock-off"
+    },
+    {
+      "id": "igdb-game-436189-2027-02-04",
+      "title": "Curse Warrior: Echoes in Abyss",
+      "date": "2027-02-04",
+      "platforms": [
+        "Windows PC",
+        "PlayStation 4",
+        "PlayStation 5"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/curse-warrior-echoes-in-abyss"
     },
     {
       "id": "igdb-game-361830-2027-02-04",
@@ -2694,6 +2728,16 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/little-sheep-valley"
+    },
+    {
+      "id": "igdb-game-269320-2027-02-04",
+      "title": "Lost Isle",
+      "date": "2027-02-04",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/lost-isle"
     },
     {
       "id": "igdb-game-398225-2027-02-04",
@@ -2743,6 +2787,38 @@
       "igdbUrl": "https://www.igdb.com/games/romancing-saga-3-destinies-united"
     },
     {
+      "id": "igdb-game-265499-2027-02-04",
+      "title": "The Signal: Stranded on Sirenis",
+      "date": "2027-02-04",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/the-signal-stranded-on-sirenis"
+    },
+    {
+      "id": "igdb-game-152446-2027-02-04",
+      "title": "They Are Here: Alien Abduction Horror",
+      "date": "2027-02-04",
+      "platforms": [
+        "Windows PC",
+        "PlayStation 5",
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/they-are-here-alien-abduction-horror"
+    },
+    {
+      "id": "igdb-game-397402-2027-02-05",
+      "title": "Last Pirates: Die Together",
+      "date": "2027-02-05",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/last-pirates-die-together--1"
+    },
+    {
       "id": "igdb-game-322461-2027-02-05",
       "title": "Sagas of Lumin",
       "date": "2027-02-05",
@@ -2761,6 +2837,16 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/the-magical-girl-childhood-friend-lives-next-door-after-story"
+    },
+    {
+      "id": "igdb-game-392682-2027-02-08",
+      "title": "Grass",
+      "date": "2027-02-08",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/grass"
     },
     {
       "id": "igdb-game-291446-2027-02-08",
@@ -2793,6 +2879,28 @@
       "igdbUrl": "https://www.igdb.com/games/encryptid"
     },
     {
+      "id": "igdb-game-411819-2027-02-09",
+      "title": "Rideshare \"Stimulator\"",
+      "date": "2027-02-09",
+      "platforms": [
+        "Windows PC",
+        "PlayStation 5",
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/rideshare-stimulator"
+    },
+    {
+      "id": "igdb-game-377662-2027-02-09",
+      "title": "Rizz Dungeon: Skeleton Key to My Heart",
+      "date": "2027-02-09",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/rizz-dungeon-skeleton-key-to-my-heart"
+    },
+    {
       "id": "igdb-game-405146-2027-02-09",
       "title": "Wardens of Avalon",
       "date": "2027-02-09",
@@ -2815,6 +2923,39 @@
       "igdbUrl": "https://www.igdb.com/games/mouse-pi-for-hire-the-invincible-trio"
     },
     {
+      "id": "igdb-game-405123-2027-02-11",
+      "title": "Company of Heroes: Definitive Edition",
+      "date": "2027-02-11",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/company-of-heroes-definitive-edition"
+    },
+    {
+      "id": "igdb-game-369843-2027-02-11",
+      "title": "Demi and the Fractured Dream",
+      "date": "2027-02-11",
+      "platforms": [
+        "Windows PC",
+        "PlayStation 5",
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/demi-and-the-fractured-dream"
+    },
+    {
+      "id": "igdb-game-347288-2027-02-11",
+      "title": "Gunny Ascend",
+      "date": "2027-02-11",
+      "platforms": [
+        "Windows PC",
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/gunny-ascend"
+    },
+    {
       "id": "igdb-game-314389-2027-02-11",
       "title": "Let's Build a Dungeon",
       "date": "2027-02-11",
@@ -2824,6 +2965,16 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/lets-build-a-dungeon"
+    },
+    {
+      "id": "igdb-game-433695-2027-02-11",
+      "title": "Sleeping Yeti Shave",
+      "date": "2027-02-11",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/sleeping-yeti-shave"
     },
     {
       "id": "igdb-game-405412-2027-02-11",
@@ -2838,6 +2989,16 @@
       "igdbUrl": "https://www.igdb.com/games/spyder-agent-8"
     },
     {
+      "id": "igdb-game-347841-2027-02-11",
+      "title": "There Are No Ghosts at the Grand",
+      "date": "2027-02-11",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/there-are-no-ghosts-at-the-grand"
+    },
+    {
       "id": "igdb-game-381235-2027-02-12",
       "title": "Tomb Raider: Legacy of Atlantis",
       "date": "2027-02-12",
@@ -2850,6 +3011,16 @@
       "igdbUrl": "https://www.igdb.com/games/tomb-raider-legacy-of-atlantis"
     },
     {
+      "id": "igdb-game-240657-2027-02-15",
+      "title": "Midnight Horde",
+      "date": "2027-02-15",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/midnight-horde"
+    },
+    {
       "id": "igdb-game-262865-2027-02-15",
       "title": "Paper Perjury",
       "date": "2027-02-15",
@@ -2859,6 +3030,36 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/paper-perjury"
+    },
+    {
+      "id": "igdb-game-410042-2027-02-16",
+      "title": "Hearts Gone Black",
+      "date": "2027-02-16",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/hearts-gone-black"
+    },
+    {
+      "id": "igdb-game-334033-2027-02-16",
+      "title": "Monsterest",
+      "date": "2027-02-16",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/monsterest"
+    },
+    {
+      "id": "igdb-game-76880-2027-02-16",
+      "title": "Witchfire",
+      "date": "2027-02-16",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/witchfire"
     },
     {
       "id": "igdb-game-417178-2027-02-16",
@@ -2881,6 +3082,27 @@
       "igdbUrl": "https://www.igdb.com/games/among-us-story-on-guard"
     },
     {
+      "id": "igdb-game-387496-2027-02-17",
+      "title": "WheelMates",
+      "date": "2027-02-17",
+      "platforms": [
+        "PlayStation 5",
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/wheelmates"
+    },
+    {
+      "id": "igdb-game-376201-2027-02-17",
+      "title": "Zeverland",
+      "date": "2027-02-17",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/zeverland"
+    },
+    {
       "id": "igdb-game-92550-2027-02-18",
       "title": "Fable",
       "date": "2027-02-18",
@@ -2891,6 +3113,18 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/fable--1"
+    },
+    {
+      "id": "igdb-game-434304-2027-02-18",
+      "title": "Monster Jam Mania",
+      "date": "2027-02-18",
+      "platforms": [
+        "Windows PC",
+        "Xbox Series X/S",
+        "PlayStation 5"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/monster-jam-mania"
     },
     {
       "id": "igdb-game-349047-2027-02-18",
@@ -2927,6 +3161,29 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/persona-4-revival-digital-deluxe-edition"
+    },
+    {
+      "id": "igdb-game-158636-2027-02-18",
+      "title": "Tales of War",
+      "date": "2027-02-18",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/tales-of-war"
+    },
+    {
+      "id": "igdb-game-385020-2027-02-18",
+      "title": "Whisk",
+      "date": "2027-02-18",
+      "platforms": [
+        "Windows PC",
+        "PlayStation 4",
+        "Xbox Series X/S",
+        "PlayStation 5"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/whisk"
     },
     {
       "id": "igdb-game-399337-2027-02-19",
@@ -2991,6 +3248,28 @@
       "igdbUrl": "https://www.igdb.com/games/atelier-karia-the-night-kingdom-and-the-guide-of-memories"
     },
     {
+      "id": "igdb-game-82370-2027-02-25",
+      "title": "The Liar Princess and the Blind Prince",
+      "date": "2027-02-25",
+      "platforms": [
+        "PlayStation 5"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/the-liar-princess-and-the-blind-prince"
+    },
+    {
+      "id": "igdb-game-344655-2027-02-25",
+      "title": "Warhammer 40,000: Dark Heresy",
+      "date": "2027-02-25",
+      "platforms": [
+        "Windows PC",
+        "PlayStation 5",
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/warhammer-40000-dark-heresy"
+    },
+    {
       "id": "igdb-game-351562-2027-02-26",
       "title": "Coven: All Powerful",
       "date": "2027-02-26",
@@ -3001,14 +3280,16 @@
       "igdbUrl": "https://www.igdb.com/games/coven-all-powerful"
     },
     {
-      "id": "igdb-game-432276-2027-03-01",
-      "title": "Hexstead",
-      "date": "2027-03-01",
+      "id": "igdb-game-347840-2027-03-02",
+      "title": "A Heavy Morning",
+      "date": "2027-03-02",
       "platforms": [
-        "Windows PC"
+        "Windows PC",
+        "Xbox One",
+        "Xbox Series X/S"
       ],
       "source": "IGDB",
-      "igdbUrl": "https://www.igdb.com/games/hexstead"
+      "igdbUrl": "https://www.igdb.com/games/a-heavy-morning"
     },
     {
       "id": "igdb-game-135993-2027-03-02",
@@ -3019,6 +3300,37 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/state-of-decay-3"
+    },
+    {
+      "id": "igdb-game-348268-2027-03-03",
+      "title": "Arcane Eats",
+      "date": "2027-03-03",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/arcane-eats"
+    },
+    {
+      "id": "igdb-game-403990-2027-03-03",
+      "title": "Clutch",
+      "date": "2027-03-03",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/clutch--1"
+    },
+    {
+      "id": "igdb-game-196906-2027-03-03",
+      "title": "Matcho",
+      "date": "2027-03-03",
+      "platforms": [
+        "Windows PC",
+        "PlayStation 5"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/matcho"
     },
     {
       "id": "igdb-game-383844-2027-03-03",
@@ -3100,6 +3412,16 @@
       "igdbUrl": "https://www.igdb.com/games/trine-6-together-in-time"
     },
     {
+      "id": "igdb-game-279617-2027-03-04",
+      "title": "Windblown",
+      "date": "2027-03-04",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/windblown"
+    },
+    {
       "id": "igdb-game-405070-2027-03-04",
       "title": "Wo Long 2: Wings of Ember",
       "date": "2027-03-04",
@@ -3132,6 +3454,300 @@
       ],
       "source": "IGDB",
       "igdbUrl": "https://www.igdb.com/games/gundam-rogue-orbit"
+    },
+    {
+      "id": "igdb-game-403990-2027-03-08",
+      "title": "Clutch",
+      "date": "2027-03-08",
+      "platforms": [
+        "Windows PC",
+        "PlayStation 5",
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/clutch--1"
+    },
+    {
+      "id": "igdb-game-357272-2027-03-08",
+      "title": "Frieda is Changing",
+      "date": "2027-03-08",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/frieda-is-changing"
+    },
+    {
+      "id": "igdb-game-305031-2027-03-08",
+      "title": "Petal Runner",
+      "date": "2027-03-08",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/petal-runner"
+    },
+    {
+      "id": "igdb-game-251059-2027-03-09",
+      "title": "Grave Seasons",
+      "date": "2027-03-09",
+      "platforms": [
+        "Windows PC",
+        "PlayStation 5",
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/grave-seasons"
+    },
+    {
+      "id": "igdb-game-360552-2027-03-10",
+      "title": "Ghost Haunting",
+      "date": "2027-03-10",
+      "platforms": [
+        "Windows PC",
+        "PlayStation 5"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/ghost-haunting--1"
+    },
+    {
+      "id": "igdb-game-230366-2027-03-10",
+      "title": "Into the Dead: Our Darkest Days",
+      "date": "2027-03-10",
+      "platforms": [
+        "Windows PC",
+        "PlayStation 5",
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/into-the-dead-our-darkest-days"
+    },
+    {
+      "id": "igdb-game-124209-2027-03-10",
+      "title": "Shadow of the Road",
+      "date": "2027-03-10",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/shadow-of-the-road"
+    },
+    {
+      "id": "igdb-game-355613-2027-03-10",
+      "title": "Trainwatch",
+      "date": "2027-03-10",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/trainwatch"
+    },
+    {
+      "id": "igdb-game-366227-2027-03-11",
+      "title": "Frutiger Space",
+      "date": "2027-03-11",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/frutiger-space"
+    },
+    {
+      "id": "igdb-game-318887-2027-03-11",
+      "title": "My Arms Are Longer Now",
+      "date": "2027-03-11",
+      "platforms": [
+        "Windows PC",
+        "PlayStation 5"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/my-arms-are-longer-now"
+    },
+    {
+      "id": "igdb-game-414355-2027-03-11",
+      "title": "Nautus",
+      "date": "2027-03-11",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/nautus"
+    },
+    {
+      "id": "igdb-game-335684-2027-03-11",
+      "title": "Phase Zero",
+      "date": "2027-03-11",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/phase-zero--1"
+    },
+    {
+      "id": "igdb-game-361840-2027-03-11",
+      "title": "Road Kings",
+      "date": "2027-03-11",
+      "platforms": [
+        "Windows PC",
+        "PlayStation 5",
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/road-kings"
+    },
+    {
+      "id": "igdb-game-401496-2027-03-11",
+      "title": "The Talos Principle III",
+      "date": "2027-03-11",
+      "platforms": [
+        "Windows PC",
+        "PlayStation 5",
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/the-talos-principle-iii"
+    },
+    {
+      "id": "igdb-game-349664-2027-03-16",
+      "title": "Ash and Flame",
+      "date": "2027-03-16",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/ash-and-flame"
+    },
+    {
+      "id": "igdb-game-414961-2027-03-16",
+      "title": "Humankind II",
+      "date": "2027-03-16",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/humankind-ii"
+    },
+    {
+      "id": "igdb-game-414910-2027-03-18",
+      "title": "Earth Defense Force 6.2: Invaders from Another World",
+      "date": "2027-03-18",
+      "platforms": [
+        "PlayStation 5"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/earth-defense-force-6-dot-2-invaders-from-another-world"
+    },
+    {
+      "id": "igdb-game-417180-2027-03-18",
+      "title": "The Apothecary Diaries: The False Imperial Brother",
+      "date": "2027-03-18",
+      "platforms": [
+        "Windows PC",
+        "PlayStation 5"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/the-apothecary-diaries-the-false-imperial-brother"
+    },
+    {
+      "id": "igdb-game-364273-2027-03-18",
+      "title": "Xplorite",
+      "date": "2027-03-18",
+      "platforms": [
+        "Windows PC",
+        "PlayStation 5",
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/xplorite"
+    },
+    {
+      "id": "igdb-game-434476-2027-03-19",
+      "title": "Resident Evil Requiem: Echoes of Spencer",
+      "date": "2027-03-19",
+      "platforms": [
+        "PlayStation 5",
+        "Xbox Series X/S",
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/resident-evil-requiem-echoes-of-spencer"
+    },
+    {
+      "id": "igdb-game-424007-2027-03-22",
+      "title": "Rex Summons a Meteor",
+      "date": "2027-03-22",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/rex-summons-a-meteor"
+    },
+    {
+      "id": "igdb-game-341134-2027-03-24",
+      "title": "Scale the Depths",
+      "date": "2027-03-24",
+      "platforms": [
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/scale-the-depths"
+    },
+    {
+      "id": "igdb-game-332314-2027-03-25",
+      "title": "Baptiste",
+      "date": "2027-03-25",
+      "platforms": [
+        "Windows PC",
+        "PlayStation 5",
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/baptiste"
+    },
+    {
+      "id": "igdb-game-370130-2027-03-25",
+      "title": "Gungrave G.O.R.E: Blood Heat",
+      "date": "2027-03-25",
+      "platforms": [
+        "Windows PC",
+        "PlayStation 5",
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/gungrave-g-dot-o-r-dot-e-blood-heat"
+    },
+    {
+      "id": "igdb-game-404712-2027-03-25",
+      "title": "Mr. Records",
+      "date": "2027-03-25",
+      "platforms": [
+        "Windows PC",
+        "PlayStation 5",
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/mr-records"
+    },
+    {
+      "id": "igdb-game-387070-2027-03-25",
+      "title": "Super Battle Golf",
+      "date": "2027-03-25",
+      "platforms": [
+        "PlayStation 5",
+        "Xbox Series X/S"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/super-battle-golf"
+    },
+    {
+      "id": "igdb-game-431104-2027-03-26",
+      "title": "Smash Hit",
+      "date": "2027-03-26",
+      "platforms": [
+        "Windows PC"
+      ],
+      "source": "IGDB",
+      "igdbUrl": "https://www.igdb.com/games/smash-hit--1"
     }
   ],
   "undated": [

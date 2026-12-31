@@ -72,8 +72,8 @@ test('scheduled file refresh preserves the last good calendar when acquisition i
   const tokenUrl = 'https://id.twitch.tv/oauth2/token';
   const releaseUrl = 'https://api.igdb.com/v4/release_dates';
   for (const scenario of [
-    {name:'normal', respond:()=>Response.json(fullPage.slice(0,100).concat(datedRelease))},
-    {name:'technically valid but unexpectedly short reply', respond:()=>Response.json([datedRelease]), error:/release count fell to 1 from 129/},
+    {name:'normal', respond:()=>Response.json(fullPage.slice(0,300).concat(datedRelease))},
+    {name:'technically valid but unexpectedly short reply', respond:()=>Response.json([datedRelease]), error:/release count fell to 1 from \d+/},
     {name:'empty', respond:()=>Response.json([]), error:/no publishable releases/},
     {name:'sign-in refused', refused:true, error:/Twitch token endpoint returned HTTP 401/},
     {name:'rate-limited after a complete first page', respond:index=>index === 1 ? Response.json(fullPage) : new Response(null,{status:429}), error:/IGDB release dates returned HTTP 429/},
