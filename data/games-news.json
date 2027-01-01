@@ -1,11 +1,92 @@
 {
-  "generated": "2026-12-31T11:57:54.000Z",
+  "generated": "2027-01-01T10:00:00.000Z",
   "feeds": [
     {
       "id": "gaming",
       "title": "Gaming News",
-      "generatedAt": "2026-12-31T11:57:54.000Z",
+      "generatedAt": "2027-01-01T10:00:00.000Z",
       "items": [
+        {
+          "title": "The final RPS Christmas Cracker 2026",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-final-rps-christmas-cracker-2026",
+          "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
+          "publishedAt": "2027-01-01T10:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Biggest New Game Releases Of January 2027",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/the-biggest-new-game-releases-of-january-2027/",
+          "summary": "It's the start of a new year, and typically, January is a sparse month when it comes to new releases. With the festive dust settling and a number of big games lined up for February and March releases, this is the month for smaller titles to shine before things get hectic. That doesn't mean that there aren't any big games arriving, but if there's one trend that you'll spot below, it's that publishers are banking on nostalgia to attract audiences in January. Between a reimagining of Danganronpa 2 with a completely new killing-game scenario, the revival of a Sega Saturn classic, and the return of",
+          "publishedAt": "2027-01-01T09:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Pragmata Looks Like Yet Another Dad Game, But It Ends Up Being So Much More",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/pragmata-looks-like-yet-another-dad-game-but-it-ends-up-being-so-much-more/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Pragmata is one of my favorite games of the year, and an experience that really surprised me. It appeared to be one&nbsp;of those \"Sad Dad\" games about reluctant but well-meaning father figures. It's a type of story that isn't overdone in video games yet, but that feels looming due to some of the most notable and critically acclaimed games using this style of storytelling, The Last of Us and God of War (2018), having such a large impact. But Pragmata resonated",
+          "publishedAt": "2026-12-31T22:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+          "summary": "Thick as Thieves will live on through the community.",
+          "publishedAt": "2026-12-31T22:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
+          "summary": "Eric Berger thinks the world needs more survival action games and he's not wrong.",
+          "publishedAt": "2026-12-31T20:43:37.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The Biggest Video Game Secrets And Easter Eggs: 2026 Edition",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/articles/best-video-game-secrets-easter-eggs-2026-edition/",
+          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Every video game has its own hook--something that keeps players engaged, something that drives you to finish a task, something that makes you log back on for one more match or one more turn. This hook could be a challenging boss that you need to defeat, a puzzle that’s left you perplexed for hours, a hidden path that you’ve yet to chance upon, or even a little clue in the environment that’s actually a nod to a film that you’ve watched.&nbsp; From Easter eggs t",
+          "publishedAt": "2026-12-31T17:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Jeremy's most anticipated PC games for 2027",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/jeremys-most-anticipated-pc-games-for-2027",
+          "summary": "2027 has a lot that I'm looking forward to, both in terms of big-name drops and lesser-known indies. I'll hopefully be able to cover at least some of these for my work, as I have no idea how I'll find the extra hours to play all of them otherwise. (If only half of 'em would work on the Steam Deck - then I could lie awake in bed like the deviant I am, glued to the glow of my Valve-constructed handheld machine!) Read more",
+          "publishedAt": "2026-12-31T17:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "Our Biggest 2026 Gaming Obsessions",
+          "source": "GameSpot",
+          "url": "https://www.gamespot.com/videos/our-biggest-2026-gaming-obsessions/",
+          "summary": "The GameSpot staff shares the games they couldn't stop playing this year. We couldn't stop playing GTA 6, The Blood of Dawnwalker and more. Tell us what games you couldn't put down this year.",
+          "publishedAt": "2026-12-31T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
+        {
+          "title": "The RPS Selection Box: Edwin's bonus games of the year 2026",
+          "source": "Rock Paper Shotgun",
+          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-edwins-bonus-games-of-the-year-2026",
+          "summary": "Dear reader: please find enclosed a box containing no fewer than three cool videogames, together with an infernal mechanism. The infernal mechanism is a Geiger counter with a morsel of radioactive material that has an equal possibility of experiencing or not experiencing atomic decay, over the hour to come. If an atom does decay, the radiation will trigger a hammer on a spring, shattering a small flask of hydrocyanic acid and - wait, how does Andrew Wilson like to phrase these things. Ah yes, sunsetting the games in the box. As such, we cannot say for sure whether the games in the box are live",
+          "publishedAt": "2026-12-31T16:00:00.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "I&#8217;ve Spent A Decade Playing VR Games, And This $20 Bundle Is Ridiculously Good",
           "source": "GameSpot",
@@ -151,15 +232,6 @@
           "_example": false
         },
         {
-          "title": "The Catchiest Gaming Songs Of 2026",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/videos/the-catchiest-gaming-songs-of-2026/",
-          "summary": "The GameSpot crew weighs in on their favorite gaming songs from 2026. From Ocarina of Time, to Grand Theft Auto VI, and more. Comment below on what video game songs you had on repeat this year.",
-          "publishedAt": "2026-12-29T16:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
           "title": "The RPS Selection Box: James' bonus games of the year 2026",
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/the-rps-selection-box-james-bonus-games-of-the-year-2026",
@@ -169,38 +241,11 @@
           "_example": false
         },
         {
-          "title": "Ghost Of Tsushima Is So Good I Got A Tattoo Of It, And Now It’s Cheaper Than Ever",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/ghost-of-tsushima-is-so-good-i-got-a-tattoo-of-it-and-now-its-cheaper-than-ever/",
-          "summary": "In 2020, PlayStation finally released an exclusive I had been waiting for. Over half a decade of waiting since Sucker Punch’s last game, alongside years of trailers, had led to this exact moment. You might think I’m talking about The Last of Us Part 2 (unless you read the headline, you little spoilsport), but in fact, I’m talking about Ghost of Tsushima . To this day, it remains one of my favorite PlayStation exclusives ever made, and now that it’s on PC, you can’t skip it while it’s cheaper than ever. Or you’ll find yourself breaking the samurai code. All jokes aside, I love this game. I even",
-          "publishedAt": "2026-12-29T14:32:08.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
           "title": "The fifth RPS Christmas Cracker 2026",
           "source": "Rock Paper Shotgun",
           "url": "https://www.rockpapershotgun.com/the-fifth-rps-christmas-cracker-2026",
           "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
           "publishedAt": "2026-12-29T10:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Here Are The Games We&#8217;re Looking Forward To In 2027",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/most-anticipated-games-2027/",
-          "summary": "2026's release calendar was dominated by one huge name, but despite Grand Theft Auto 6 feeling like it would overshadow many other releases, especially in the later months of the calendar, there were still some outstanding titles that we got our hands on throughout the year. From exhilarating racing games like Forza Horizon 6 and Star Wars: Galactic Racer to immersive RPGs like The Blood of Dawnwalker and impressive indie titles like The Incident at Galley House, there's been no shortage of really high-quality titles to get lost in.&nbsp; Looking ahead to 2027, there are some obvious heavy hit",
-          "publishedAt": "2026-12-29T09:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "One Of The Year&#8217;s Best Scares Comes From A Game You Would Never Expect",
-          "source": "GameSpot",
-          "url": "https://www.gamespot.com/articles/one-of-the-years-best-scares-comes-from-a-game-you-would-never-expect/",
-          "summary": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Mina the Hollower is not particularly horrifying. The streets of Ossex, its central city, have an eerie and spooky atmosphere, but it's undercut by the darkly comedic personas of its various citizens, not to mention how cute all of these animals look in the game's distinct pixel style. Peering into what makes Ossex tick made me quite complacent when exploring its various avenues and alleyways, ultimately setting me up for one of the most surprising and terrify",
-          "publishedAt": "2026-12-29T00:00:00.000Z",
           "tag": "News",
           "_example": false
         },
@@ -230,58 +275,13 @@
           "publishedAt": "2026-12-28T16:00:00.000Z",
           "tag": "News",
           "_example": false
-        },
-        {
-          "title": "The fourth RPS Christmas Cracker 2026",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-fourth-rps-christmas-cracker-2026",
-          "summary": "In this strange twilight. 'twixt Yuletide and the next star voyage, the RPS treehouse hurriedly conspires. Quills scratch and parchments spill as its panicked denizens roll up their explosive-laced gambits: Christmas Crackers. This year's last, desperate chance to be funny. Time to enjoy your lovely joke! Read more",
-          "publishedAt": "2026-12-28T10:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Doja Cat has spoken: 'Square Enix your website is so garbage'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/",
-          "summary": "It's not the first time she's expressed her gaming frustrations on social media.",
-          "publishedAt": "2026-12-27T18:03:36.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
-          "summary": "The virtual hangout tool continues its tradition of smashing records right around the new year.",
-          "publishedAt": "2026-12-27T18:01:35.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "Julian's most anticipated PC games for 2027",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/julians-most-anticipated-pc-games-for-2027",
-          "summary": "Looking through last year's list of my most anticipated games, I'm beginning to wonder if my spotlight has a cursed withering effect. Of my mainline picks, only Ace Combat 8 was actually released. My secondary inclusions &ndash; Iron Nest and Wandeburg &ndash; did see the light of day, but I'm still waiting for Total War: Warhammer 40,000, Castle Come, Garbage County, and PVKK: Planetenverteidigungskanonenkommandant . While they all still have a place in my heart and I could just roll them over into this year's picks, I'm throwing them all out in favour of a new crop. (Incidentally, Crop very ",
-          "publishedAt": "2026-12-27T17:00:00.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "The RPS Selection Box: Mark's bonus games of the year 2026",
-          "source": "Rock Paper Shotgun",
-          "url": "https://www.rockpapershotgun.com/the-rps-selection-box-marks-bonus-games-of-the-year-2026",
-          "summary": "Being RPS' resident Boring Boris, a lot of my picks made it into this year&rsquo;s Advent Calendar . What can I say, I&rsquo;ve just got impeccable taste and the ability to pick out bangers from a mile away. Or, I just pick really obvious stuff that clearly has a strong chance of being good-to-great. That said, there were still a few games which I enjoyed within the past year which didn&rsquo;t make the cut. In fitting with my established blokey tastes, two of them are about riding around in or on a thing, while the third&rsquo;s an Assassin&rsquo;s Creed remake. So, this article&rsquo;s not t",
-          "publishedAt": "2026-12-27T16:00:00.000Z",
-          "tag": "News",
-          "_example": false
         }
       ]
     },
     {
       "id": "review",
       "title": "Reviews",
-      "generatedAt": "2026-12-31T11:57:54.000Z",
+      "generatedAt": "2027-01-01T10:00:00.000Z",
       "items": [
         {
           "title": "Tanuki: Pon’s Summer review – an adorable raccoon mends the world, one parcel at a time",
@@ -351,14 +351,23 @@
     {
       "id": "preview",
       "title": "Previews",
-      "generatedAt": "2026-12-31T11:57:54.000Z",
+      "generatedAt": "2027-01-01T10:00:00.000Z",
       "items": []
     },
     {
       "id": "dev",
       "title": "Game Dev",
-      "generatedAt": "2026-12-31T11:57:54.000Z",
+      "generatedAt": "2027-01-01T10:00:00.000Z",
       "items": [
+        {
+          "title": "Bryant Francis' top 10 games of 2026",
+          "source": "Game Developer",
+          "url": "https://www.gamedeveloper.com/design/bryant-francis-top-10-games-of-the-year-2026-wrap-up",
+          "summary": "Mature protagonist and surprising systems defined senior editor Bryant Francis' favorite games of 2026.",
+          "publishedAt": "2026-12-31T23:19:25.000Z",
+          "tag": "News",
+          "_example": false
+        },
         {
           "title": "The five major events that shaped the game industry in 2026",
           "source": "Game Developer",
@@ -374,15 +383,6 @@
           "url": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development",
           "summary": "Paradox Interactive, the developer behind games like Crusader Kings, reportedly told staff that they have to use AI in development or face consequences for refusing.",
           "publishedAt": "2026-12-29T16:17:28.000Z",
-          "tag": "News",
-          "_example": false
-        },
-        {
-          "title": "GDC Side Quest - What Wordle and Connections Taught the New York Times about making Crossplay",
-          "source": "Game Developer",
-          "url": "https://www.gamedeveloper.com/mobile/gdc-side-quest-what-wordle-and-connections-taught-the-new-york-times-about-making-crossplay",
-          "summary": "From Wordle to Connections to Crossplay, the New York Times has made brain games a part of their media business.",
-          "publishedAt": "2026-12-24T15:34:00.000Z",
           "tag": "News",
           "_example": false
         }
